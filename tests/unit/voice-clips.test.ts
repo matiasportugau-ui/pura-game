@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import crypto from 'node:crypto';
-import { execFileSync, spawnSync } from 'node:child_process';
+import { spawnSync } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
 import { voiceClipFile } from '../../apps/web/src/audio/voice-clip.ts';
@@ -14,8 +14,21 @@ const gates: ReadonlyArray<readonly [string, number]> = [
 ];
 
 function durationSeconds(filePath: string): number {
-  const info = execFileSync('afinfo', [filePath], { encoding: 'utf8' });
-  const duration = Number(info.match(/estimated duration:\s+([0-9.]+)/)?.[1]);
+  const af = spawnSync('afinfo', [filePath], { encoding: 'utf8' });
+  if (af.status === 0) {
+    const duration = Number(`${af.stdout ?? ''}`.match(/estimated duration:\s+([0-9.]+)/)?.[1]);
+    assert.ok(Number.isFinite(duration), `no duration for ${filePath}`);
+    return duration;
+  }
+  const missing = (af.error as NodeJS.ErrnoException | undefined)?.code === 'ENOENT';
+  if (!missing) assert.fail(`afinfo failed for ${filePath}`);
+  const probe = spawnSync(
+    'ffprobe',
+    ['-v', 'error', '-show_entries', 'format=duration', '-of', 'default=nw=1:nk=1', filePath],
+    { encoding: 'utf8' }
+  );
+  assert.equal(probe.status, 0, `ffprobe failed for ${filePath}`);
+  const duration = Number(`${probe.stdout ?? ''}`.trim());
   assert.ok(Number.isFinite(duration), `no duration for ${filePath}`);
   return duration;
 }
