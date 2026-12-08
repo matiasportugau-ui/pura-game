@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="PURA carrot cake slice demo">
+  <defs>
+    <linearGradient id="carrotSponge" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e38632"/>
+      <stop offset="100%" stop-color="#a84e14"/>
+    </linearGradient>
+    <linearGradient id="cakeFrosting" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fffdf8"/>
+      <stop offset="100%" stop-color="#f2e2ce"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="128" cy="204" rx="94" ry="20" fill="#f8e8d8" stroke="#781808" stroke-width="4"/>
+  <polygon points="56,120 184,82 204,116 56,134" fill="url(#cakeFrosting)" stroke="#bfa48b" stroke-width="3.5" stroke-linejoin="round"/>
+  <polygon points="56,134 204,116 204,180 56,192" fill="url(#carrotSponge)" stroke="#6e2e07" stroke-width="4" stroke-linejoin="round"/>
+  <polygon points="56,154 204,140 204,154 56,168" fill="url(#cakeFrosting)" stroke="#bfa48b" stroke-width="2.5"/>
+  <g fill="#7a3208" opacity="0.55">
+    <circle cx="92" cy="144" r="3"/>
+    <circle cx="132" cy="138" r="3.5"/>
+    <circle cx="168" cy="132" r="3"/>
+    <circle cx="108" cy="174" r="3.5"/>
+    <circle cx="154" cy="168" r="3"/>
+  </g>
+  <ellipse cx="144" cy="96" rx="14" ry="10" fill="#c28344" stroke="#6a4018" stroke-width="2.5"/>
+  <path d="M126 78 C118 68, 134 62, 138 76 C140 86, 130 90, 126 78 Z" fill="#f26716" stroke="#8c2b06" stroke-width="2.5"/>
+  <path d="M132 68 C134 58, 144 56, 144 64" fill="none" stroke="#2b8532" stroke-width="3" stroke-linecap="round"/>
+</svg>

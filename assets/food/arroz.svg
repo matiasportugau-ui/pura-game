@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="Bowl of cooked white rice">
+  <defs>
+    <linearGradient id="riceBowl" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#8b2919"/>
+      <stop offset="100%" stop-color="#581208"/>
+    </linearGradient>
+    <radialGradient id="riceMound" cx="45%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="70%" stop-color="#f6efe6"/>
+      <stop offset="100%" stop-color="#dfd3c3"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="128" cy="212" rx="74" ry="14" fill="#3c1006" opacity="0.18"/>
+  <path d="M46 116 C52 72, 92 52, 128 52 C164 52, 204 72, 210 116 Z" fill="url(#riceMound)" stroke="#c7b8a5" stroke-width="3.5"/>
+  <g fill="#ffffff" stroke="#d5c6b4" stroke-width="1.5">
+    <ellipse cx="104" cy="88" rx="7" ry="4" transform="rotate(-22 104 88)"/>
+    <ellipse cx="126" cy="76" rx="7" ry="4" transform="rotate(14 126 76)"/>
+    <ellipse cx="148" cy="86" rx="7" ry="4" transform="rotate(-12 148 86)"/>
+    <ellipse cx="92" cy="106" rx="7" ry="4" transform="rotate(20 92 106)"/>
+    <ellipse cx="118" cy="100" rx="7" ry="4" transform="rotate(-8 118 100)"/>
+    <ellipse cx="142" cy="104" rx="7" ry="4" transform="rotate(26 142 104)"/>
+    <ellipse cx="166" cy="102" rx="7" ry="4" transform="rotate(-18 166 102)"/>
+    <ellipse cx="130" cy="114" rx="7" ry="4" transform="rotate(5 130 114)"/>
+  </g>
+  <path d="M36 116 L220 116 C214 172, 180 200, 128 200 C76 200, 42 172, 36 116 Z" fill="url(#riceBowl)" stroke="#3e0b05" stroke-width="4"/>
+  <rect x="86" y="198" width="84" height="12" rx="5" fill="#460e06" stroke="#300804" stroke-width="3"/>
+  <ellipse cx="128" cy="116" rx="92" ry="12" fill="none" stroke="#f8e8d8" stroke-width="4" opacity="0.65"/>
+  <path d="M58 136 C68 164, 88 180, 114 186" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" opacity="0.22"/>
+</svg>

@@ -1,0 +1,110 @@
+{
+  "food.manzana.name": "Fresh apple",
+  "food.zanahoria.name": "Fresh carrot",
+  "food.arroz.name": "Plain cooked white rice",
+  "food.pan_trigo.name": "Wheat bread",
+  "food.empanada_trigo.name": "Traditional wheat empanada",
+  "food.brownie_trigo.name": "Classic brownie (with wheat)",
+  "food.brownie_sg.name": "Gluten-free brownie (verified recipe)",
+  "food.alfajor_sin_datos.name": "Unlabeled alfajor",
+  "food.salsa_trigo.name": "Wheat-thickened sauce",
+  "food.papas_aceite_compartido.name": "Fries cooked in shared oil",
+  "food.envasado_sin_etiqueta.name": "Packaged food without label",
+  "food.plato_estrella_pura.name": "PURA brownie cake (demo)",
+  "food.maiz_choclo.name": "Fresh sweet corn",
+  "food.polenta_certificada.name": "Labeled gluten-free polenta",
+  "food.milanesa_trigo.name": "Wheat-breaded milanesa",
+  "food.carrot_cake_pura_demo.name": "PURA carrot cake (demo)",
+  "food.empanada_sg_demo.name": "Gluten-free empanada (verified scenario)",
+  "food.snacks_sin_rotulo.name": "Snacks with conflicting info",
+
+  "case.manzana.natural.ingredients": "Whole fresh apple, no additives.",
+  "case.manzana.natural.preparation": "Washed with clean water on a flour-free surface.",
+  "case.manzana.natural.clue": "Whole fresh fruit, washed and free of sauces or coatings.",
+  "case.manzana.natural.explanation": "Whole fresh fruit is naturally gluten-free. When washed in a clean area, it is safe in this scenario.",
+
+  "case.zanahoria.natural.ingredients": "Whole fresh carrot, no dressings.",
+  "case.zanahoria.natural.preparation": "Washed and peeled with a clean tool away from flour.",
+  "case.zanahoria.natural.clue": "Whole fresh vegetable without breading or sauces.",
+  "case.zanahoria.natural.explanation": "Unprocessed fresh vegetables are naturally gluten-free and remain safe when prepared on a clean surface.",
+
+  "case.arroz.coccion_limpia.ingredients": "White rice, water, and salt.",
+  "case.arroz.coccion_limpia.preparation": "Cooked in a clean dedicated pot with no wheat-based broths or shared spoons.",
+  "case.arroz.coccion_limpia.clue": "Only rice, water, and salt in a dedicated clean pot.",
+  "case.arroz.coccion_limpia.explanation": "Rice is naturally gluten-free. Using a dedicated pot, clean water, and a clean utensil avoids cross-contact.",
+
+  "case.pan_trigo.gluten.ingredients": "Wheat flour, water, yeast, and salt.",
+  "case.pan_trigo.gluten.preparation": "Traditional bakery loaf made with wheat flour.",
+  "case.pan_trigo.gluten.clue": "Made primarily with wheat flour.",
+  "case.pan_trigo.gluten.explanation": "Wheat contains gluten. It is a common everyday food for many people, yet in this scenario it should be avoided because it contains gluten.",
+
+  "case.empanada.wheat_recipe.ingredients": "Wheat-flour pastry and seasoned beef filling.",
+  "case.empanada.wheat_recipe.preparation": "Folded in wheat dough and baked on a shared tray.",
+  "case.empanada.wheat_recipe.clue": "Traditional dough prepared with wheat flour.",
+  "case.empanada.wheat_recipe.explanation": "Even when the filling is simple, traditional empanada dough uses wheat flour and therefore contains gluten.",
+
+  "case.brownie.wheat_recipe.ingredients": "Chocolate, butter, sugar, eggs, walnuts, and wheat flour.",
+  "case.brownie.wheat_recipe.preparation": "Baked in a conventional kitchen using wheat flour.",
+  "case.brownie.wheat_recipe.clue": "Classic pastry recipe that includes wheat flour.",
+  "case.brownie.wheat_recipe.explanation": "The same dessert can be made with or without wheat. This classic version uses wheat flour, so it contains gluten.",
+
+  "case.brownie.verified_gf_recipe.ingredients": "Certified gluten-free dark chocolate, almond flour, eggs, cocoa, and walnuts.",
+  "case.brownie.verified_gf_recipe.preparation": "Prepared on a sanitized counter with dedicated utensils and clean pans.",
+  "case.brownie.verified_gf_recipe.clue": "Verified recipe using almond flour and dedicated clean prep.",
+  "case.brownie.verified_gf_recipe.explanation": "Replacing wheat flour with almond flour, verified ingredients, and clean prep makes it safe in this scenario.",
+
+  "case.alfajor.missing_info.ingredients": "Dark cookie layers and sweet filling; full ingredient list not provided.",
+  "case.alfajor.missing_info.preparation": "Served loose on a tray with no wrapper or preparation card.",
+  "case.alfajor.missing_info.clue": "No wrapper and no details on flours or preparation area.",
+  "case.alfajor.missing_info.explanation": "Visual inspection alone cannot tell wheat flour apart from gluten-free flours. When data is missing, verifying before choosing is the right move.",
+
+  "case.salsa.wheat_thickener.ingredients": "Vegetable stock, milk or cream, seasonings, and wheat flour to thicken.",
+  "case.salsa.wheat_thickener.preparation": "Simmered with a wheat-flour roux.",
+  "case.salsa.wheat_thickener.clue": "Sauce thickened with wheat flour.",
+  "case.salsa.wheat_thickener.explanation": "Many seemingly simple sauces use wheat flour for body. The wheat thickener confirms that this dish contains gluten.",
+
+  "case.papas.shared_oil_cross_contact.ingredients": "Cut potatoes, vegetable oil, and salt.",
+  "case.papas.shared_oil_cross_contact.preparation": "Fried in the same oil used moments earlier for wheat-breaded cutlets.",
+  "case.papas.shared_oil_cross_contact.clue": "Plain potatoes fried in oil shared with wheat breading.",
+  "case.papas.shared_oil_cross_contact.explanation": "Potatoes are naturally gluten-free, but sharing frying oil with wheat breadcrumbs creates explicit cross-contact.",
+
+  "case.envasado.missing_label.ingredients": "Dry mix in a clear bag with no visible ingredient list.",
+  "case.envasado.missing_label.preparation": "Repackaged without a full label, lot code, or allergen statement.",
+  "case.envasado.missing_label.clue": "Sealed bag lacking an ingredient list or gluten-free label.",
+  "case.envasado.missing_label.explanation": "A package without a complete label provides no evidence of its ingredients or trace risks. Verifying is the prudent choice.",
+
+  "case.plato_estrella.pura_demo.ingredients": "Cocoa, almond flour, cashew cream, and berries (demonstration recipe).",
+  "case.plato_estrella.pura_demo.preparation": "Demo scenario inspired by PURA's menu, pending formal kitchen review.",
+  "case.plato_estrella.pura_demo.clue": "PURA demo dish without wheat flour or dairy in this scenario.",
+  "case.plato_estrella.pura_demo.explanation": "Illustrates a verified gluten-free demo recipe scenario. It is not medical advice and does not replace real-world local verification.",
+
+  "case.maiz.natural.ingredients": "Whole fresh sweet corn, no additives.",
+  "case.maiz.natural.preparation": "Boiled in clean water inside a dedicated pot.",
+  "case.maiz.natural.clue": "Natural whole grain cooked in clean water.",
+  "case.maiz.natural.explanation": "Whole corn is naturally gluten-free. Boiled in clean water and a clean pot, it remains safe in this scenario.",
+
+  "case.polenta.verified_label.ingredients": "Packaged cornmeal carrying a legible 'Gluten-Free' label.",
+  "case.polenta.verified_label.preparation": "Factory-sealed package cooked in a clean pot with water.",
+  "case.polenta.verified_label.clue": "Sealed pack with a clear gluten-free label and no trace warning.",
+  "case.polenta.verified_label.explanation": "Even though corn is naturally gluten-free, milling lines can be shared. A verified label on a sealed pack supports safety in this scenario.",
+
+  "case.milanesa.wheat_breadcrumbs.ingredients": "Beef, egg, seasoning, and wheat breadcrumb coating.",
+  "case.milanesa.wheat_breadcrumbs.preparation": "Coated in traditional wheat breadcrumbs and baked.",
+  "case.milanesa.wheat_breadcrumbs.clue": "Classic breading made with wheat breadcrumbs.",
+  "case.milanesa.wheat_breadcrumbs.explanation": "Standard breadcrumbs come from wheat bread and add gluten to the dish, even though the center is meat.",
+
+  "case.carrot_cake.pura_demo.ingredients": "Carrot, walnuts, spices, gluten-free flours, and cashew frosting (demo scenario).",
+  "case.carrot_cake.pura_demo.preparation": "Demo scenario inspired by PURA's menu, pending human review.",
+  "case.carrot_cake.pura_demo.clue": "PURA demo recipe with no wheat and cashew frosting in this scenario.",
+  "case.carrot_cake.pura_demo.explanation": "Demonstrates a declared gluten-free pastry scenario. Menu presence or a game demo does not equal official certification.",
+
+  "case.empanada.verified_gf_recipe.ingredients": "Dough made with certified gluten-free cassava starch and rice flour, filled with vegetables.",
+  "case.empanada.verified_gf_recipe.preparation": "Assembled on a separate clean counter and baked on a dedicated wheat-free tray.",
+  "case.empanada.verified_gf_recipe.clue": "Confirmed gluten-free flours and a dedicated baking tray.",
+  "case.empanada.verified_gf_recipe.explanation": "When both the gluten-free recipe and separate clean baking surfaces are confirmed, the scenario is safe.",
+
+  "case.snacks.conflicting_evidence.ingredients": "Crispy corn snacks with seasoning; counter sign says 'wheat-free' while the bag mentions possible gluten cereals.",
+  "case.snacks.conflicting_evidence.preparation": "Displayed near wheat crackers with contradictory statements.",
+  "case.snacks.conflicting_evidence.clue": "Counter signage contradicts the printed package warning.",
+  "case.snacks.conflicting_evidence.explanation": "When two sources conflict, never guess. Checking or skipping avoids risk without penalizing caution."
+}

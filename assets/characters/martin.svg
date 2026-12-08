@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <ellipse cx="128" cy="232" rx="52" ry="10" fill="#300A03" fill-opacity="0.16"/>
+  <!-- Legs & shoes -->
+  <g stroke="#300A03" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="102" y="180" width="18" height="40" rx="8" fill="#2E2623"/>
+    <rect x="136" y="180" width="18" height="40" rx="8" fill="#2E2623"/>
+    <ellipse cx="109" cy="224" rx="14" ry="7" fill="#5E1306"/>
+    <ellipse cx="147" cy="224" rx="14" ry="7" fill="#5E1306"/>
+    <!-- Torso shirt -->
+    <path d="M90 120 Q128 112 166 120 L170 184 Q128 190 86 184 Z" fill="#F8F8F8"/>
+    <!-- Burgundy apron -->
+    <path d="M98 130 L158 130 L164 196 Q128 202 92 196 Z" fill="#781808"/>
+    <rect x="112" y="156" width="32" height="24" rx="5" fill="#F8E8D8"/>
+    <!-- Left arm -->
+    <path d="M92 126 Q72 146 78 168" fill="none" stroke="#F8F8F8" stroke-width="14" stroke-linecap="round"/>
+    <path d="M92 126 Q72 146 78 168" fill="none" stroke="#300A03" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="78" cy="171" r="8" fill="#F2C7A5"/>
+    <!-- Right arm holding tray -->
+    <path d="M164 126 Q188 136 184 114" fill="none" stroke="#F8F8F8" stroke-width="14" stroke-linecap="round"/>
+    <path d="M164 126 Q188 136 184 114" fill="none" stroke="#300A03" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="184" cy="111" r="8" fill="#F2C7A5"/>
+    <!-- Serving tray -->
+    <ellipse cx="192" cy="102" rx="34" ry="7" fill="#E2DCD8"/>
+    <path d="M174 96 Q192 76 210 96 Z" fill="#F8E8D8"/>
+    <circle cx="192" cy="84" r="4" fill="#781808"/>
+    <!-- Neck & head -->
+    <rect x="118" y="102" width="20" height="18" rx="6" fill="#F2C7A5"/>
+    <circle cx="128" cy="76" r="34" fill="#F2C7A5"/>
+    <!-- Hair -->
+    <path d="M94 72 C92 44 116 32 142 36 C162 40 166 60 160 72 C150 56 122 52 94 72 Z" fill="#4A281A"/>
+    <path d="M116 38 Q128 24 140 36" fill="#4A281A"/>
+    <!-- Face -->
+    <circle cx="116" cy="76" r="3.6" fill="#080808"/>
+    <circle cx="140" cy="76" r="3.6" fill="#080808"/>
+    <path d="M111 66 Q116 62 121 66" fill="none"/>
+    <path d="M135 66 Q140 62 145 66" fill="none"/>
+    <path d="M116 90 Q128 99 140 90" fill="none"/>
+  </g>
+</svg>

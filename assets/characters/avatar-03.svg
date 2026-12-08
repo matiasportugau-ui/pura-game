@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <ellipse cx="128" cy="232" rx="50" ry="10" fill="#300A03" fill-opacity="0.16"/>
+  <g stroke="#300A03" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="102" y="182" width="18" height="40" rx="8" fill="#2E2623"/>
+    <rect x="136" y="182" width="18" height="40" rx="8" fill="#2E2623"/>
+    <ellipse cx="109" cy="224" rx="14" ry="7" fill="#2F5D46"/>
+    <ellipse cx="147" cy="224" rx="14" ry="7" fill="#2F5D46"/>
+    <path d="M90 122 Q128 114 166 122 L170 186 Q128 192 86 186 Z" fill="#F8E8D8"/>
+    <path d="M98 132 L158 132 L162 194 Q128 200 94 194 Z" fill="#2F5D46"/>
+    <rect x="114" y="156" width="28" height="20" rx="5" fill="#F8F8F8"/>
+    <path d="M90 128 Q68 144 74 164" fill="none" stroke="#F8E8D8" stroke-width="13"/>
+    <path d="M90 128 Q68 144 74 164" fill="none" stroke="#300A03" stroke-width="3"/>
+    <circle cx="74" cy="167" r="8" fill="#F4CEB0"/>
+    <path d="M166 128 Q188 144 182 164" fill="none" stroke="#F8E8D8" stroke-width="13"/>
+    <path d="M166 128 Q188 144 182 164" fill="none" stroke="#300A03" stroke-width="3"/>
+    <circle cx="182" cy="167" r="8" fill="#F4CEB0"/>
+    <rect x="118" y="104" width="20" height="16" rx="6" fill="#F4CEB0"/>
+    <circle cx="128" cy="80" r="34" fill="#F4CEB0"/>
+    <!-- Neutral hair + sage bandana -->
+    <path d="M94 74 C92 42 164 42 162 74 C146 60 110 60 94 74 Z" fill="#4A281A"/>
+    <path d="M95 62 Q128 54 161 62 L159 72 Q128 64 97 72 Z" fill="#2F5D46"/>
+    <circle cx="116" cy="82" r="3.6" fill="#080808"/>
+    <circle cx="140" cy="82" r="3.6" fill="#080808"/>
+    <path d="M116 95 Q128 103 140 95" fill="none"/>
+  </g>
+</svg>

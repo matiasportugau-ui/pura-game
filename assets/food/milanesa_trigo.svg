@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="Wheat-breaded milanesa">
+  <defs>
+    <linearGradient id="milaCrust" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e59e42"/>
+      <stop offset="65%" stop-color="#c47120"/>
+      <stop offset="100%" stop-color="#8b4510"/>
+    </linearGradient>
+    <linearGradient id="milaPlate" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#e2d9d0"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="128" cy="148" rx="102" ry="74" fill="url(#milaPlate)" stroke="#9e8e80" stroke-width="4"/>
+  <ellipse cx="128" cy="148" rx="80" ry="54" fill="none" stroke="#d1c4b7" stroke-width="2"/>
+  <path d="M56 142 C48 112, 74 90, 114 94 C144 96, 186 106, 198 134 C208 158, 186 184, 150 186 C112 188, 66 174, 56 142 Z" fill="url(#milaCrust)" stroke="#683109" stroke-width="4"/>
+  <g fill="#f7cb7b" opacity="0.75">
+    <circle cx="96" cy="126" r="4"/>
+    <circle cx="122" cy="116" r="3.5"/>
+    <circle cx="148" cy="128" r="4.5"/>
+    <circle cx="110" cy="152" r="4"/>
+    <circle cx="164" cy="152" r="3.5"/>
+    <circle cx="136" cy="164" r="3.5"/>
+  </g>
+  <path d="M168 86 C188 76, 206 94, 194 114 C182 118, 166 104, 168 86 Z" fill="#ffe659" stroke="#b89814" stroke-width="3"/>
+  <path d="M174 92 L190 108" stroke="#fff7b2" stroke-width="3" stroke-linecap="round"/>
+</svg>

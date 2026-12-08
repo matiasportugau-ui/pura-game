@@ -1,0 +1,110 @@
+{
+  "food.manzana.name": "Свіже яблуко",
+  "food.zanahoria.name": "Свіжа морква",
+  "food.arroz.name": "Варений білий рис",
+  "food.pan_trigo.name": "Пшеничний хліб",
+  "food.empanada_trigo.name": "Традиційна емпанада",
+  "food.brownie_trigo.name": "Класичний брауні (з пшеницею)",
+  "food.brownie_sg.name": "Брауні без глютену (перевірений рецепт)",
+  "food.alfajor_sin_datos.name": "Альфахор без даних",
+  "food.salsa_trigo.name": "Соус на пшеничному борошні",
+  "food.papas_aceite_compartido.name": "Картопля фрі зі спільної олії",
+  "food.envasado_sin_etiqueta.name": "Фасований продукт без етикетки",
+  "food.plato_estrella_pura.name": "Торт-брауні PURA (демо)",
+  "food.maiz_choclo.name": "Свіжа кукурудза",
+  "food.polenta_certificada.name": "Полента з маркуванням без глютену",
+  "food.milanesa_trigo.name": "Міланеса в пшеничних сухарях",
+  "food.carrot_cake_pura_demo.name": "Морквяний торт PURA (демо)",
+  "food.empanada_sg_demo.name": "Емпанада без глютену (перевірений сценарій)",
+  "food.snacks_sin_rotulo.name": "Снеки із суперечливою інформацією",
+
+  "case.manzana.natural.ingredients": "Ціле свіже яблуко без додатків.",
+  "case.manzana.natural.preparation": "Вимите чистою водою на поверхні без борошна.",
+  "case.manzana.natural.clue": "Цілий свіжий фрукт, помитий і без глазурі.",
+  "case.manzana.natural.explanation": "Цілі свіжі фрукти природно не містять глютен. Після миття в чистій зоні продукт безпечний у цьому сценарії.",
+
+  "case.zanahoria.natural.ingredients": "Ціла свіжа морква без заправок.",
+  "case.zanahoria.natural.preparation": "Вимита й очищена чистим приладдям подалі від борошна.",
+  "case.zanahoria.natural.clue": "Цілий свіжий овоч без панірування та соусів.",
+  "case.zanahoria.natural.explanation": "Свіжі необроблені овочі природно без глютену й залишаються безпечними на чистій поверхні.",
+
+  "case.arroz.coccion_limpia.ingredients": "Білий рис, вода та сіль.",
+  "case.arroz.coccion_limpia.preparation": "Зварений у чистій окремій каструлі без пшеничних бульйонів і спільних ложок.",
+  "case.arroz.coccion_limpia.clue": "Лише рис, вода і сіль в окремій чистій каструлі.",
+  "case.arroz.coccion_limpia.explanation": "Рис природно не містить глютен. Окремий чистий посуд і чиста вода запобігають перехресному контакту.",
+
+  "case.pan_trigo.gluten.ingredients": "Пшеничне борошно, вода, пекарські дріжджі та сіль.",
+  "case.pan_trigo.gluten.preparation": "Традиційна випічка з пшеничного борошна.",
+  "case.pan_trigo.gluten.clue": "Приготовано переважно з пшеничного борошна.",
+  "case.pan_trigo.gluten.explanation": "Пшениця містить глютен. Це звична їжа для багатьох людей, але в цьому сценарії її варто уникати через глютен.",
+
+  "case.empanada.wheat_recipe.ingredients": "Тісто з пшеничного борошна та пряна м'ясна начинка.",
+  "case.empanada.wheat_recipe.preparation": "Зліплена з пшеничного тіста та спечена на спільному деку.",
+  "case.empanada.wheat_recipe.clue": "Традиційне тісто на основі пшеничного борошна.",
+  "case.empanada.wheat_recipe.explanation": "Навіть за простої начинки класичне тісто містить пшеничне борошно, а отже й глютен.",
+
+  "case.brownie.wheat_recipe.ingredients": "Шоколад, масло, цукор, яйця, волоські горіхи та пшеничне борошно.",
+  "case.brownie.wheat_recipe.preparation": "Спечений у звичайній кондитерській із пшеничним борошном.",
+  "case.brownie.wheat_recipe.clue": "Класичний рецепт випічки з пшеничним борошном.",
+  "case.brownie.wheat_recipe.explanation": "Один і той самий десерт буває з пшеницею або без неї. Ця класична версія містить пшеничне борошно та глютен.",
+
+  "case.brownie.verified_gf_recipe.ingredients": "Сертифікований безглютеновий темний шоколад, мигдальне борошно, яйця, какао та волоські горіхи.",
+  "case.brownie.verified_gf_recipe.preparation": "Приготований на очищеному столі окремим інвентарем у чистих формах.",
+  "case.brownie.verified_gf_recipe.clue": "Перевірений рецепт на мигдальному борошні з окремою чистою підготовкою.",
+  "case.brownie.verified_gf_recipe.explanation": "Заміна пшениці на мигдальне борошно, перевірена сировина та чиста поверхня роблять сценарій безпечним.",
+
+  "case.alfajor.missing_info.ingredients": "Темне печиво та солодка начинка; повний склад не вказано.",
+  "case.alfajor.missing_info.preparation": "Подається без паковання на таці та без картки складу.",
+  "case.alfajor.missing_info.clue": "Без паковання та відомостей про борошно чи місце приготування.",
+  "case.alfajor.missing_info.explanation": "На око неможливо відрізнити пшеничне борошно від безглютенового. За нестачі даних правильним кроком є перевірка.",
+
+  "case.salsa.wheat_thickener.ingredients": "Овочевий бульйон, молоко або вершки, спеції та пшеничне борошно для загущення.",
+  "case.salsa.wheat_thickener.preparation": "Уварений на загустці з пшеничного борошна.",
+  "case.salsa.wheat_thickener.clue": "Соус загущено пшеничним борошном.",
+  "case.salsa.wheat_thickener.explanation": "До багатьох простих на вигляд соусів додають пшеничне борошно для густоти. Наявність пшениці підтверджує глютен.",
+
+  "case.papas.shared_oil_cross_contact.ingredients": "Нарізана картопля, рослинна олія та сіль.",
+  "case.papas.shared_oil_cross_contact.preparation": "Смажена в тій самій олії, де щойно готувалися шніцелі в пшеничних сухарях.",
+  "case.papas.shared_oil_cross_contact.clue": "Картопля з фритюру, спільного з паніруванням із пшениці.",
+  "case.papas.shared_oil_cross_contact.explanation": "Сама картопля не містить глютен, але спільна олія з пшеничними сухарями створює явний перехресний контакт.",
+
+  "case.envasado.missing_label.ingredients": "Суха суміш у прозорому пакеті без видимого переліку інгредієнтів.",
+  "case.envasado.missing_label.preparation": "Розфасовано без повної етикетки, номера партії та позначки алергенів.",
+  "case.envasado.missing_label.clue": "Закрита упаковка без переліку складу та маркування без глютену.",
+  "case.envasado.missing_label.explanation": "Упаковка без повної етикетки не дає доказів щодо складу чи можливих слідів. Перевірка є обачним вибором.",
+
+  "case.plato_estrella.pura_demo.ingredients": "Какао, мигдальне борошно, крем із кеш'ю та ягоди (демо-рецепт).",
+  "case.plato_estrella.pura_demo.preparation": "Демонстраційний сценарій за мотивами меню PURA до формальної перевірки кухні.",
+  "case.plato_estrella.pura_demo.clue": "Демо-варіант PURA без пшеничного борошна та молочних продуктів у цьому сценарії.",
+  "case.plato_estrella.pura_demo.explanation": "Ілюструє навчальний безглютеновий сценарій із перевіреними складниками. Це не медична порада й не офіційна сертифікація.",
+
+  "case.maiz.natural.ingredients": "Цілі зерна свіжої кукурудзи без додатків.",
+  "case.maiz.natural.preparation": "Зварено в чистій воді в окремій каструлі.",
+  "case.maiz.natural.clue": "Натуральне ціле зерно, зварене в чистій воді.",
+  "case.maiz.natural.explanation": "Ціла кукурудза природно без глютену. Зварена в чистій воді та окремому посуді, вона безпечна в цьому сценарії.",
+
+  "case.polenta.verified_label.ingredients": "Фасована кукурудзяна крупа з чітким маркуванням «Без глютену».",
+  "case.polenta.verified_label.preparation": "Заводська герметична пачка, зварена в чистій каструлі з водою.",
+  "case.polenta.verified_label.clue": "Закрита пачка з читабельним знаком «Без глютену» та без застереження про сліди.",
+  "case.polenta.verified_label.explanation": "Хоча кукурудза природно без глютену, млини можуть ділити лінії. Перевірена етикетка підтверджує безпеку сценарію.",
+
+  "case.milanesa.wheat_breadcrumbs.ingredients": "М'ясо, яйце, спеції та панірування з пшеничних сухарів.",
+  "case.milanesa.wheat_breadcrumbs.preparation": "Запанірована у звичайних пшеничних сухарях і запечена.",
+  "case.milanesa.wheat_breadcrumbs.clue": "Класичне панірування з пшеничних сухарів.",
+  "case.milanesa.wheat_breadcrumbs.explanation": "Звичайні сухарі виготовляють із пшеничного хліба, тому страва містить глютен, навіть якщо всередині чисте м'ясо.",
+
+  "case.carrot_cake.pura_demo.ingredients": "Морква, волоські горіхи, спеції, безглютенове борошно та крем із кеш'ю (демо).",
+  "case.carrot_cake.pura_demo.preparation": "Демонстраційний сценарій за мотивами меню PURA, очікує людської перевірки.",
+  "case.carrot_cake.pura_demo.clue": "Демо-рецепт PURA без пшениці з кремом із кеш'ю в цьому сценарії.",
+  "case.carrot_cake.pura_demo.explanation": "Навчальний приклад безглютенової випічки із зазначеним складом. Наявність у меню не дорівнює офіційній сертифікації.",
+
+  "case.empanada.verified_gf_recipe.ingredients": "Тісто із сертифікованого безглютенового крохмалю маніоки та рисового борошна з овочевою начинкою.",
+  "case.empanada.verified_gf_recipe.preparation": "Сформована на окремому чистому столі та спечена на виділеному деку без контакту з пшеницею.",
+  "case.empanada.verified_gf_recipe.clue": "Підтверджене безглютенове борошно та окреме деко.",
+  "case.empanada.verified_gf_recipe.explanation": "Коли підтверджено як безглютенову рецептуру, так і окреме чисте деко для випікання, сценарій безпечний.",
+
+  "case.snacks.conflicting_evidence.ingredients": "Хрусткі кукурудзяні снеки зі спеціями; табличка вказує «без пшениці», а пакет згадує можливі злаки з глютеном.",
+  "case.snacks.conflicting_evidence.preparation": "Викладено поруч із пшеничним печивом із суперечливими позначками.",
+  "case.snacks.conflicting_evidence.clue": "Вивіска на вітрині суперечить застереженню на самому пакеті.",
+  "case.snacks.conflicting_evidence.explanation": "Коли два джерела суперечать одне одному, не варто вгадувати. Перевірка або пропуск захищають без штрафу за обережність."
+}

@@ -1,0 +1,455 @@
+{
+  "version": "1.0.0",
+  "entries": [
+    {
+      "id": "food.manzana.sprite",
+      "type": "food",
+      "path": "assets/food/manzana.svg",
+      "version": "1.0.0",
+      "mime": "image/svg+xml",
+      "bytes": 1562,
+      "sha256": "6ffc15939a287833d3daeb6197bf83fb0f06ce023b43e81812b6c0fca23f4c90",
+      "width": 256,
+      "height": 256,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "sourceRefs": [
+        "src.guideline.natural_gf_foods",
+        "src.scenario.e1_uncertainty_contrast"
+      ],
+      "license": "PURA-GAME-E1-ORIGINAL-SVG",
+      "rightsStatus": "approved",
+      "status": "ready",
+      "fallbackId": "food.fallback.sprite",
+      "replaceable": true
+    },
+    {
+      "id": "food.zanahoria.sprite",
+      "type": "food",
+      "path": "assets/food/zanahoria.svg",
+      "version": "1.0.0",
+      "mime": "image/svg+xml",
+      "bytes": 1782,
+      "sha256": "12d52b6c40eca3d9d52eeb269ab88ccdd6a671940f54923891804ed9e10dda0c",
+      "width": 256,
+      "height": 256,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "sourceRefs": [
+        "src.guideline.natural_gf_foods",
+        "src.scenario.e1_uncertainty_contrast"
+      ],
+      "license": "PURA-GAME-E1-ORIGINAL-SVG",
+      "rightsStatus": "approved",
+      "status": "ready",
+      "fallbackId": "food.fallback.sprite",
+      "replaceable": true
+    },
+    {
+      "id": "food.arroz.sprite",
+      "type": "food",
+      "path": "assets/food/arroz.svg",
+      "version": "1.0.0",
+      "mime": "image/svg+xml",
+      "bytes": 1951,
+      "sha256": "d435489789ccbde0b13d5845f7bb280b9629c1128361d44442ae173349fa179f",
+      "width": 256,
+      "height": 256,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "sourceRefs": [
+        "src.guideline.natural_gf_foods",
+        "src.scenario.e1_uncertainty_contrast"
+      ],
+      "license": "PURA-GAME-E1-ORIGINAL-SVG",
+      "rightsStatus": "approved",
+      "status": "ready",
+      "fallbackId": "food.fallback.sprite",
+      "replaceable": true
+    },
+    {
+      "id": "food.pan_trigo.sprite",
+      "type": "food",
+      "path": "assets/food/pan_trigo.svg",
+      "version": "1.0.0",
+      "mime": "image/svg+xml",
+      "bytes": 1579,
+      "sha256": "0720debb36172931db995dd26ba072f51d34ec6f322d6fef95b3bb1255718cac",
+      "width": 256,
+      "height": 256,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "sourceRefs": [
+        "src.guideline.gluten_cereals_cross_contact",
+        "src.scenario.e1_uncertainty_contrast"
+      ],
+      "license": "PURA-GAME-E1-ORIGINAL-SVG",
+      "rightsStatus": "approved",
+      "status": "ready",
+      "fallbackId": "food.fallback.sprite",
+      "replaceable": true
+    },
+    {
+      "id": "food.empanada_trigo.sprite",
+      "type": "food",
+      "path": "assets/food/empanada_trigo.svg",
+      "version": "1.0.0",
+      "mime": "image/svg+xml",
+      "bytes": 1348,
+      "sha256": "765b617648b8ab9faed18e081ff70f192a32665e7e1f3de0ef5796a30c054702",
+      "width": 256,
+      "height": 256,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "sourceRefs": [
+        "src.guideline.gluten_cereals_cross_contact",
+        "src.scenario.e1_uncertainty_contrast"
+      ],
+      "license": "PURA-GAME-E1-ORIGINAL-SVG",
+      "rightsStatus": "approved",
+      "status": "ready",
+      "fallbackId": "food.fallback.sprite",
+      "replaceable": true
+    },
+    {
+      "id": "food.brownie_trigo.sprite",
+      "type": "food",
+      "path": "assets/food/brownie_trigo.svg",
+      "version": "1.0.0",
+      "mime": "image/svg+xml",
+      "bytes": 1386,
+      "sha256": "c0150e9ad6fc850fb51e9a1b93d0b732fd7cfc51e19df1c8063f124324a4d5ba",
+      "width": 256,
+      "height": 256,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "sourceRefs": [
+        "src.guideline.gluten_cereals_cross_contact",
+        "src.scenario.e1_uncertainty_contrast"
+      ],
+      "license": "PURA-GAME-E1-ORIGINAL-SVG",
+      "rightsStatus": "approved",
+      "status": "ready",
+      "fallbackId": "food.fallback.sprite",
+      "replaceable": true
+    },
+    {
+      "id": "food.brownie_sg.sprite",
+      "type": "food",
+      "path": "assets/food/brownie_sg.svg",
+      "version": "1.0.0",
+      "mime": "image/svg+xml",
+      "bytes": 1745,
+      "sha256": "23d3a77001289ef2643d729380dc999f0bd767d698578a5ffc4657184f4d8e5a",
+      "width": 256,
+      "height": 256,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "sourceRefs": [
+        "src.scenario.e1_uncertainty_contrast"
+      ],
+      "license": "PURA-GAME-E1-ORIGINAL-SVG",
+      "rightsStatus": "approved",
+      "status": "ready",
+      "fallbackId": "food.fallback.sprite",
+      "replaceable": true
+    },
+    {
+      "id": "food.alfajor_sin_datos.sprite",
+      "type": "food",
+      "path": "assets/food/alfajor_sin_datos.svg",
+      "version": "1.0.0",
+      "mime": "image/svg+xml",
+      "bytes": 1512,
+      "sha256": "f0d191330d7d455df2173774649cc76e97b1acdffc1259424abd5484348d8406",
+      "width": 256,
+      "height": 256,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "sourceRefs": [
+        "src.scenario.e1_uncertainty_contrast"
+      ],
+      "license": "PURA-GAME-E1-ORIGINAL-SVG",
+      "rightsStatus": "approved",
+      "status": "ready",
+      "fallbackId": "food.fallback.sprite",
+      "replaceable": true
+    },
+    {
+      "id": "food.salsa_trigo.sprite",
+      "type": "food",
+      "path": "assets/food/salsa_trigo.svg",
+      "version": "1.0.0",
+      "mime": "image/svg+xml",
+      "bytes": 1549,
+      "sha256": "db24643e7b7d6e8c7d7a729d230ab6c9a80723f02a125ea45fb7a25a8723852e",
+      "width": 256,
+      "height": 256,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "sourceRefs": [
+        "src.guideline.gluten_cereals_cross_contact",
+        "src.scenario.e1_uncertainty_contrast"
+      ],
+      "license": "PURA-GAME-E1-ORIGINAL-SVG",
+      "rightsStatus": "approved",
+      "status": "ready",
+      "fallbackId": "food.fallback.sprite",
+      "replaceable": true
+    },
+    {
+      "id": "food.papas_aceite_compartido.sprite",
+      "type": "food",
+      "path": "assets/food/papas_aceite_compartido.svg",
+      "version": "1.0.0",
+      "mime": "image/svg+xml",
+      "bytes": 1703,
+      "sha256": "e99669664ec5e7f23e5978a705a0c634f53929fd408141cf93dce03b4eb6942d",
+      "width": 256,
+      "height": 256,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "sourceRefs": [
+        "src.guideline.gluten_cereals_cross_contact",
+        "src.scenario.e1_uncertainty_contrast"
+      ],
+      "license": "PURA-GAME-E1-ORIGINAL-SVG",
+      "rightsStatus": "approved",
+      "status": "ready",
+      "fallbackId": "food.fallback.sprite",
+      "replaceable": true
+    },
+    {
+      "id": "food.envasado_sin_etiqueta.sprite",
+      "type": "food",
+      "path": "assets/food/envasado_sin_etiqueta.svg",
+      "version": "1.0.0",
+      "mime": "image/svg+xml",
+      "bytes": 1189,
+      "sha256": "43676f927ea35aa15190f0db214ebec529a4896350c7310a70ac16c76435cd48",
+      "width": 256,
+      "height": 256,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "sourceRefs": [
+        "src.scenario.e1_uncertainty_contrast"
+      ],
+      "license": "PURA-GAME-E1-ORIGINAL-SVG",
+      "rightsStatus": "approved",
+      "status": "ready",
+      "fallbackId": "food.fallback.sprite",
+      "replaceable": true
+    },
+    {
+      "id": "food.plato_estrella_pura.sprite",
+      "type": "food",
+      "path": "assets/food/plato_estrella_pura.svg",
+      "version": "1.0.0",
+      "mime": "image/svg+xml",
+      "bytes": 1672,
+      "sha256": "6fc5acc64ad8590bd153b26679bc18ac27348da7b49c7d6ce6051271c6deabfd",
+      "width": 256,
+      "height": 256,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "sourceRefs": [
+        "src.pura.catalog_whatsapp_ref",
+        "src.scenario.e1_uncertainty_contrast"
+      ],
+      "license": "PURA-GAME-E1-ORIGINAL-SVG",
+      "rightsStatus": "approved",
+      "status": "ready",
+      "fallbackId": "food.fallback.sprite",
+      "replaceable": true
+    },
+    {
+      "id": "food.maiz_choclo.sprite",
+      "type": "food",
+      "path": "assets/food/maiz_choclo.svg",
+      "version": "1.0.0",
+      "mime": "image/svg+xml",
+      "bytes": 1649,
+      "sha256": "629e7e3ddefe6150a0d1c7dbce75964af10858cdeca80103d848169d7fd2a58d",
+      "width": 256,
+      "height": 256,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "sourceRefs": [
+        "src.guideline.natural_gf_foods",
+        "src.scenario.e1_uncertainty_contrast"
+      ],
+      "license": "PURA-GAME-E1-ORIGINAL-SVG",
+      "rightsStatus": "approved",
+      "status": "ready",
+      "fallbackId": "food.fallback.sprite",
+      "replaceable": true
+    },
+    {
+      "id": "food.polenta_certificada.sprite",
+      "type": "food",
+      "path": "assets/food/polenta_certificada.svg",
+      "version": "1.0.0",
+      "mime": "image/svg+xml",
+      "bytes": 1250,
+      "sha256": "2b549968adf43fa4aedc588f7ad3b1c701eaedd08005cfa983c7e82871eeea04",
+      "width": 256,
+      "height": 256,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "sourceRefs": [
+        "src.label.demo_polenta_uy",
+        "src.guideline.natural_gf_foods"
+      ],
+      "license": "PURA-GAME-E1-ORIGINAL-SVG",
+      "rightsStatus": "approved",
+      "status": "ready",
+      "fallbackId": "food.fallback.sprite",
+      "replaceable": true
+    },
+    {
+      "id": "food.milanesa_trigo.sprite",
+      "type": "food",
+      "path": "assets/food/milanesa_trigo.svg",
+      "version": "1.0.0",
+      "mime": "image/svg+xml",
+      "bytes": 1457,
+      "sha256": "0e92235b70c6b313e0ee32e7131bbb47c917e6fe0482a8e333f344504e76f059",
+      "width": 256,
+      "height": 256,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "sourceRefs": [
+        "src.guideline.gluten_cereals_cross_contact",
+        "src.scenario.e1_uncertainty_contrast"
+      ],
+      "license": "PURA-GAME-E1-ORIGINAL-SVG",
+      "rightsStatus": "approved",
+      "status": "ready",
+      "fallbackId": "food.fallback.sprite",
+      "replaceable": true
+    },
+    {
+      "id": "food.carrot_cake_pura_demo.sprite",
+      "type": "food",
+      "path": "assets/food/carrot_cake_pura_demo.svg",
+      "version": "1.0.0",
+      "mime": "image/svg+xml",
+      "bytes": 1604,
+      "sha256": "d1922762a8d8a87356ceb3b307f239ffec201d6a67a5b4b921975abc88651808",
+      "width": 256,
+      "height": 256,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "sourceRefs": [
+        "src.pura.catalog_whatsapp_ref",
+        "src.scenario.e1_uncertainty_contrast"
+      ],
+      "license": "PURA-GAME-E1-ORIGINAL-SVG",
+      "rightsStatus": "approved",
+      "status": "ready",
+      "fallbackId": "food.fallback.sprite",
+      "replaceable": true
+    },
+    {
+      "id": "food.empanada_sg_demo.sprite",
+      "type": "food",
+      "path": "assets/food/empanada_sg_demo.svg",
+      "version": "1.0.0",
+      "mime": "image/svg+xml",
+      "bytes": 1593,
+      "sha256": "3b3fa632ae8c557e5e45074e3d7020ae1310134c1a063932dfdea048e7eb5fbd",
+      "width": 256,
+      "height": 256,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "sourceRefs": [
+        "src.scenario.e1_uncertainty_contrast"
+      ],
+      "license": "PURA-GAME-E1-ORIGINAL-SVG",
+      "rightsStatus": "approved",
+      "status": "ready",
+      "fallbackId": "food.fallback.sprite",
+      "replaceable": true
+    },
+    {
+      "id": "food.snacks_sin_rotulo.sprite",
+      "type": "food",
+      "path": "assets/food/snacks_sin_rotulo.svg",
+      "version": "1.0.0",
+      "mime": "image/svg+xml",
+      "bytes": 1095,
+      "sha256": "57344013909632418a1b9766034cd658cb7b3e6209764f38d48dba60fd9cf9b9",
+      "width": 256,
+      "height": 256,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "sourceRefs": [
+        "src.scenario.e1_uncertainty_contrast"
+      ],
+      "license": "PURA-GAME-E1-ORIGINAL-SVG",
+      "rightsStatus": "approved",
+      "status": "ready",
+      "fallbackId": "food.fallback.sprite",
+      "replaceable": true
+    },
+    {
+      "id": "food.fallback.sprite",
+      "type": "food",
+      "path": "assets/food/fallback_food.svg",
+      "version": "1.0.0",
+      "mime": "image/svg+xml",
+      "bytes": 406,
+      "sha256": "5a77c990969de8120d8322cc93d1b4931f1faa7b43bd25a133d7f51a7abeb4b1",
+      "width": 256,
+      "height": 256,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "sourceRefs": [
+        "src.scenario.e1_uncertainty_contrast"
+      ],
+      "license": "PURA-GAME-E1-ORIGINAL-SVG",
+      "rightsStatus": "approved",
+      "status": "ready",
+      "fallbackId": "food.fallback.sprite",
+      "replaceable": true
+    }
+  ]
+}

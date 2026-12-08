@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="Verified gluten-free empanada scenario">
+  <defs>
+    <linearGradient id="gfEmpBody" x1="20%" y1="10%" x2="80%" y2="90%">
+      <stop offset="0%" stop-color="#ffdfa0"/>
+      <stop offset="60%" stop-color="#e5aa4e"/>
+      <stop offset="100%" stop-color="#b5741e"/>
+    </linearGradient>
+    <linearGradient id="gfTray" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#e6dcd2"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="128" cy="186" rx="96" ry="30" fill="url(#gfTray)" stroke="#8b7a6c" stroke-width="4"/>
+  <path d="M46 146 C54 88, 100 72, 144 76 C188 80, 212 112, 208 150 C192 178, 156 184, 118 180 C82 176, 54 166, 46 146 Z" fill="url(#gfEmpBody)" stroke="#7d4a10" stroke-width="4"/>
+  <g fill="#f5c673" stroke="#7d4a10" stroke-width="2.5">
+    <circle cx="58" cy="146" r="9"/>
+    <circle cx="74" cy="158" r="9"/>
+    <circle cx="94" cy="168" r="9"/>
+    <circle cx="116" cy="172" r="9"/>
+    <circle cx="138" cy="172" r="9"/>
+    <circle cx="160" cy="168" r="9"/>
+    <circle cx="180" cy="160" r="9"/>
+    <circle cx="196" cy="148" r="9"/>
+  </g>
+  <path d="M96 106 C118 96, 144 98, 162 110" fill="none" stroke="#fff2cc" stroke-width="5" stroke-linecap="round" opacity="0.7"/>
+  <circle cx="192" cy="76" r="22" fill="#2b8532" stroke="#ffffff" stroke-width="4"/>
+  <path d="M180 76 L188 84 L204 67" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

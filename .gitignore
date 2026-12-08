@@ -1,0 +1,32 @@
+node_modules/
+dist/
+.runtime/
+.agents/
+.DS_Store
+*.log
+.env
+.env.*
+
+# Continuidad local y fuentes privadas. Quedan en el disco de trabajo.
+# No forman parte del repo público.
+docs/private-audit/
+docs/sources/
+docs/team/
+docs/production/
+production-reports/
+HANDOFF.md
+HANDOFF_MANIFEST.json
+PROJECT_STATE.md
+PROJECT_MANIFEST.json
+LATEST-HANDOFF.txt
+START_HERE.md
+AGENTS.md
+Agents.md
+DEVELOPMENT_RUNBOOK.md
+REUSABLE_CAPABILITIES.md
+docs/CONTINUATION_PROTOCOL.md
+docs/INDEX.json
+docs/MASTER_BUILD_PROMPT.md
+docs/00-INDEX.md
+docs/ORCHESTRATOR_PREFLIGHT.md
+TASK_GRAPH.json

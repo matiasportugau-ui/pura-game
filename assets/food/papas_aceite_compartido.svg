@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="Fries cooked in shared oil">
+  <defs>
+    <linearGradient id="friesCup" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#b83024"/>
+      <stop offset="100%" stop-color="#781808"/>
+    </linearGradient>
+    <linearGradient id="fryStick" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffdc6b"/>
+      <stop offset="100%" stop-color="#e39d24"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="128" cy="216" rx="68" ry="13" fill="#3c1006" opacity="0.18"/>
+  <g stroke="#9e6312" stroke-width="3" stroke-linejoin="round">
+    <rect x="70" y="54" width="20" height="96" rx="5" transform="rotate(-12 80 102)" fill="url(#fryStick)"/>
+    <rect x="94" y="40" width="20" height="106" rx="5" transform="rotate(-4 104 93)" fill="url(#fryStick)"/>
+    <rect x="118" y="36" width="20" height="110" rx="5" fill="url(#fryStick)"/>
+    <rect x="142" y="44" width="20" height="102" rx="5" transform="rotate(6 152 95)" fill="url(#fryStick)"/>
+    <rect x="164" y="58" width="20" height="92" rx="5" transform="rotate(14 174 104)" fill="url(#fryStick)"/>
+  </g>
+  <path d="M58 112 C86 126, 170 126, 198 112 L182 206 C178 212, 78 212, 74 206 Z" fill="url(#friesCup)" stroke="#4c0d04" stroke-width="4" stroke-linejoin="round"/>
+  <circle cx="96" cy="76" r="4" fill="#8b4d14"/>
+  <circle cx="132" cy="64" r="3.5" fill="#8b4d14"/>
+  <circle cx="154" cy="84" r="4.5" fill="#8b4d14"/>
+  <path d="M196 154 C204 166, 208 174, 208 180 C208 187, 202 192, 196 192 C190 192, 184 187, 184 180 C184 174, 188 166, 196 154 Z" fill="#f3b63f" stroke="#8b5510" stroke-width="3"/>
+</svg>

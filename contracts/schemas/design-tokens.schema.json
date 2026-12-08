@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "DesignTokens",
+  "type": "object",
+  "required": ["version", "logicalViewport", "color", "typography", "spacing", "radius", "motion", "zIndex", "safeArea"],
+  "properties": {
+    "version": { "type": "string" },
+    "logicalViewport": {
+      "type": "object",
+      "required": ["width", "height"],
+      "properties": {
+        "width": { "type": "integer", "const": 540 },
+        "height": { "type": "integer", "const": 960 }
+      }
+    },
+    "color": { "type": "object" },
+    "typography": { "type": "object" },
+    "spacing": { "type": "object" },
+    "radius": { "type": "object" },
+    "motion": { "type": "object" },
+    "zIndex": { "type": "object" },
+    "safeArea": { "type": "object" }
+  }
+}

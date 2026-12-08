@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect x="6" y="6" width="52" height="52" rx="16" fill="#300A03" stroke="#F8E8D8" stroke-width="3"/>
+  <!-- Slow-mo chronometer ring & hands -->
+  <circle cx="32" cy="34" r="16" fill="#781808" stroke="#F8E8D8" stroke-width="2.5"/>
+  <rect x="27" y="12" width="10" height="5" rx="2" fill="#F8E8D8"/>
+  <line x1="32" y1="34" x2="32" y2="23" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+  <line x1="32" y1="34" x2="40" y2="38" stroke="#F8E8D8" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="32" cy="34" r="2.8" fill="#FFFFFF"/>
+  <!-- Spark accent -->
+  <path d="M48 12 L50 16 L54 18 L50 20 L48 24 L46 20 L42 18 L46 16 Z" fill="#F8E8D8"/>
+</svg>

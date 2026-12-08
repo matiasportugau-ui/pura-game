@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="Neutral food plate fallback">
+  <ellipse cx="128" cy="136" rx="92" ry="66" fill="#f8f8f8" stroke="#781808" stroke-width="5"/>
+  <ellipse cx="128" cy="136" rx="64" ry="44" fill="#f8e8d8" stroke="#b5947c" stroke-width="3"/>
+  <circle cx="128" cy="136" r="18" fill="#781808" opacity="0.22"/>
+</svg>

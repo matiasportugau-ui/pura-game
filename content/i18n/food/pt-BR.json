@@ -1,0 +1,110 @@
+{
+  "food.manzana.name": "Maçã fresca",
+  "food.zanahoria.name": "Cenoura fresca",
+  "food.arroz.name": "Arroz branco cozido",
+  "food.pan_trigo.name": "Pão de trigo",
+  "food.empanada_trigo.name": "Empanada tradicional",
+  "food.brownie_trigo.name": "Brownie clássico (com trigo)",
+  "food.brownie_sg.name": "Brownie sem glúten (receita verificada)",
+  "food.alfajor_sin_datos.name": "Alfajor sem dados",
+  "food.salsa_trigo.name": "Molho engrossado com trigo",
+  "food.papas_aceite_compartido.name": "Batatas fritas em óleo compartilhado",
+  "food.envasado_sin_etiqueta.name": "Produto embalado sem rótulo",
+  "food.plato_estrella_pura.name": "Torta brownie PURA (demo)",
+  "food.maiz_choclo.name": "Milho fresco",
+  "food.polenta_certificada.name": "Polenta com rótulo sem glúten",
+  "food.milanesa_trigo.name": "Milanesa com farinha de rosca de trigo",
+  "food.carrot_cake_pura_demo.name": "Carrot Cake PURA (demo)",
+  "food.empanada_sg_demo.name": "Empanada sem glúten (cenário verificado)",
+  "food.snacks_sin_rotulo.name": "Snacks com informação conflitante",
+
+  "case.manzana.natural.ingredients": "Maçã fresca inteira, sem aditivos.",
+  "case.manzana.natural.preparation": "Lavada com água limpa em superfície livre de farinhas.",
+  "case.manzana.natural.clue": "Fruta fresca inteira, lavada e sem coberturas.",
+  "case.manzana.natural.explanation": "Frutas frescas inteiras não contêm glúten naturalmente. Quando lavadas em área limpa, são seguras neste cenário.",
+
+  "case.zanahoria.natural.ingredients": "Cenoura fresca inteira, sem temperos.",
+  "case.zanahoria.natural.preparation": "Lavada e descascada com utensílio limpo, longe de farinhas.",
+  "case.zanahoria.natural.clue": "Legume fresco inteiro, sem empanado nem molhos.",
+  "case.zanahoria.natural.explanation": "Legumes frescos sem processamento não contêm glúten naturalmente e seguem seguros em superfície limpa.",
+
+  "case.arroz.coccion_limpia.ingredients": "Arroz branco, água e sal.",
+  "case.arroz.coccion_limpia.preparation": "Cozido em panela limpa e exclusiva, sem caldos com trigo nem colheres compartilhadas.",
+  "case.arroz.coccion_limpia.clue": "Apenas arroz, água e sal em panela exclusiva limpa.",
+  "case.arroz.coccion_limpia.explanation": "O arroz é naturalmente sem glúten. O uso de panela, água e utensílios limpos evita contato cruzado.",
+
+  "case.pan_trigo.gluten.ingredients": "Farinha de trigo, água, fermento biológico e sal.",
+  "case.pan_trigo.gluten.preparation": "Assado tradicional de padaria com farinha de trigo.",
+  "case.pan_trigo.gluten.clue": "Preparado principalmente com farinha de trigo.",
+  "case.pan_trigo.gluten.explanation": "O trigo contém glúten. É um alimento comum para muitas pessoas, mas neste cenário deve ser evitado por conter glúten.",
+
+  "case.empanada.wheat_recipe.ingredients": "Massa de farinha de trigo e recheio de carne temperada.",
+  "case.empanada.wheat_recipe.preparation": "Fechada com massa de trigo e assada em assadeira comum.",
+  "case.empanada.wheat_recipe.clue": "Massa tradicional feita com farinha de trigo.",
+  "case.empanada.wheat_recipe.explanation": "Mesmo com recheio simples, a massa tradicional leva farinha de trigo e, portanto, contém glúten.",
+
+  "case.brownie.wheat_recipe.ingredients": "Chocolate, manteiga, açúcar, ovos, nozes e farinha de trigo.",
+  "case.brownie.wheat_recipe.preparation": "Assado em confeitaria convencional com farinha de trigo.",
+  "case.brownie.wheat_recipe.clue": "Receita clássica de confeitaria que inclui farinha de trigo.",
+  "case.brownie.wheat_recipe.explanation": "A mesma sobremesa pode ser feita com ou sem trigo. Esta versão clássica usa farinha de trigo e contém glúten.",
+
+  "case.brownie.verified_gf_recipe.ingredients": "Chocolate amargo certificado sem glúten, farinha de amêndoas, ovos, cacau e nozes.",
+  "case.brownie.verified_gf_recipe.preparation": "Preparado em bancada higienizada com utensílios dedicados e fôrmas limpas.",
+  "case.brownie.verified_gf_recipe.clue": "Receita verificada com farinha de amêndoas e bancada limpa.",
+  "case.brownie.verified_gf_recipe.explanation": "Ao substituir o trigo por farinha de amêndoas, usar insumos sem glúten e cuidar do preparo, o cenário é seguro.",
+
+  "case.alfajor.missing_info.ingredients": "Biscoitos escuros e recheio doce; lista completa de ingredientes não informada.",
+  "case.alfajor.missing_info.preparation": "Servido avulso na bandeja, sem embalagem nem ficha de preparo.",
+  "case.alfajor.missing_info.clue": "Sem embalagem nem detalhes sobre farinhas ou local de preparo.",
+  "case.alfajor.missing_info.explanation": "A aparência não diferencia farinha de trigo de farinhas sem glúten. Sem dados suficientes, verificar é a escolha correta.",
+
+  "case.salsa.wheat_thickener.ingredients": "Caldo de legumes, leite ou creme, temperos e farinha de trigo para engrossar.",
+  "case.salsa.wheat_thickener.preparation": "Cozido em fogo baixo com roux de farinha de trigo.",
+  "case.salsa.wheat_thickener.clue": "Molho engrossado com farinha de trigo.",
+  "case.salsa.wheat_thickener.explanation": "Muitos molhos aparentemente simples usam farinha de trigo para dar textura. A presença de trigo confirma glúten.",
+
+  "case.papas.shared_oil_cross_contact.ingredients": "Batatas cortadas, óleo vegetal e sal.",
+  "case.papas.shared_oil_cross_contact.preparation": "Fritas no mesmo óleo usado minutos antes para milanesas empanadas com trigo.",
+  "case.papas.shared_oil_cross_contact.clue": "Batata natural frita em óleo compartilhado com empanados de trigo.",
+  "case.papas.shared_oil_cross_contact.explanation": "A batata não contém glúten, mas compartilhar o óleo com farinha de rosca de trigo gera contato cruzado explícito.",
+
+  "case.envasado.missing_label.ingredients": "Mistura seca em embalagem transparente sem lista de ingredientes visível.",
+  "case.envasado.missing_label.preparation": "Fracionado sem rótulo completo, sem lote nem declaração de alergênicos.",
+  "case.envasado.missing_label.clue": "Pacote fechado sem lista de ingredientes nem rótulo sem glúten.",
+  "case.envasado.missing_label.explanation": "Uma embalagem sem rótulo completo não informa ingredientes nem possíveis traços. Verificar é a decisão prudente.",
+
+  "case.plato_estrella.pura_demo.ingredients": "Cacau, farinha de amêndoas, creme de castanha-de-caju e frutas vermelhas (receita demo).",
+  "case.plato_estrella.pura_demo.preparation": "Cenário demonstrativo inspirado no cardápio PURA, sujeito à revisão formal da cozinha.",
+  "case.plato_estrella.pura_demo.clue": "Proposta demo PURA sem farinha de trigo nem lácteos neste cenário.",
+  "case.plato_estrella.pura_demo.explanation": "Ilustra um cenário demonstrativo sem glúten com ingredientes verificados. Não é conselho médico nem substitui validação real.",
+
+  "case.maiz.natural.ingredients": "Milho fresco em grão inteiro, sem aditivos.",
+  "case.maiz.natural.preparation": "Cozido em água limpa em panela dedicada.",
+  "case.maiz.natural.clue": "Cereal inteiro natural cozido em água limpa.",
+  "case.maiz.natural.explanation": "O milho inteiro é naturalmente sem glúten. Cozido em água e panela limpas, permanece seguro neste cenário.",
+
+  "case.polenta.verified_label.ingredients": "Fubá de milho embalado com selo e declaração legível «Sem Glúten» no rótulo.",
+  "case.polenta.verified_label.preparation": "Embalagem original lacrada e preparada em panela limpa com água.",
+  "case.polenta.verified_label.clue": "Pacote lacrado com rótulo «Sem Glúten» legível e sem alerta de traços.",
+  "case.polenta.verified_label.explanation": "Embora o milho seja naturalmente sem glúten, a moagem industrial pode compartilhar linhas. O rótulo verificado garante este cenário.",
+
+  "case.milanesa.wheat_breadcrumbs.ingredients": "Carne, ovo, temperos e empanamento com farinha de rosca de trigo.",
+  "case.milanesa.wheat_breadcrumbs.preparation": "Empanada com farinha de rosca de trigo tradicional e assada.",
+  "case.milanesa.wheat_breadcrumbs.clue": "Empanamento clássico com farinha de rosca de trigo.",
+  "case.milanesa.wheat_breadcrumbs.explanation": "A farinha de rosca comum vem do pão de trigo e adiciona glúten ao prato, mesmo que o recheio seja carne.",
+
+  "case.carrot_cake.pura_demo.ingredients": "Cenoura, nozes, especiarias, farinhas sem glúten e cobertura de castanha-de-caju (demo).",
+  "case.carrot_cake.pura_demo.preparation": "Cenário demonstrativo baseado na carta PURA, aguardando revisão humana.",
+  "case.carrot_cake.pura_demo.clue": "Receita demo PURA sem trigo e com cobertura de caju neste cenário.",
+  "case.carrot_cake.pura_demo.explanation": "Exemplo demonstrativo de confeitaria sem glúten com ingredientes declarados. Estar na carta não equivale a certificação oficial.",
+
+  "case.empanada.verified_gf_recipe.ingredients": "Massa feita com polvilho e farinha de arroz certificados sem glúten, com recheio de legumes.",
+  "case.empanada.verified_gf_recipe.preparation": "Montada em bancada limpa separada e assada em assadeira exclusiva sem contato com trigo.",
+  "case.empanada.verified_gf_recipe.clue": "Farinhas sem glúten confirmadas e assadeira exclusiva.",
+  "case.empanada.verified_gf_recipe.explanation": "Quando a receita sem glúten e o preparo em superfície e assadeira exclusivas são confirmados, o cenário é seguro.",
+
+  "case.snacks.conflicting_evidence.ingredients": "Salgadinhos crocantes de milho temperados; a placa diz «sem trigo», mas a embalagem cita possível presença de cereais com glúten.",
+  "case.snacks.conflicting_evidence.preparation": "Exposto próximo a biscoitos de trigo com informações contraditórias.",
+  "case.snacks.conflicting_evidence.clue": "A placa do balcão contradiz a advertência impressa na embalagem.",
+  "case.snacks.conflicting_evidence.explanation": "Quando duas fontes se contradizem, nunca se deve adivinhar. Verificar ou evitar protege sem punir a prudência."
+}

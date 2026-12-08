@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="Unlabeled alfajor requiring verification">
+  <defs>
+    <linearGradient id="alfCookie" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6e3a21"/>
+      <stop offset="100%" stop-color="#3c1b0c"/>
+    </linearGradient>
+    <linearGradient id="alfFilling" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#d2873c"/>
+      <stop offset="100%" stop-color="#9e5a1d"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="122" cy="204" rx="78" ry="15" fill="#3c1006" opacity="0.18"/>
+  <path d="M50 154 C50 178, 194 178, 194 154 L194 172 C194 196, 50 196, 50 172 Z" fill="url(#alfCookie)" stroke="#240e05" stroke-width="4"/>
+  <path d="M52 132 C52 154, 192 154, 192 132 L192 154 C192 176, 52 176, 52 154 Z" fill="url(#alfFilling)" stroke="#68360b" stroke-width="3.5"/>
+  <ellipse cx="122" cy="118" rx="72" ry="26" fill="url(#alfCookie)" stroke="#240e05" stroke-width="4"/>
+  <path d="M50 118 L50 132 C50 154, 194 154, 194 132 L194 118 C194 140, 50 140, 50 118 Z" fill="#4f2614" stroke="#240e05" stroke-width="3.5"/>
+  <ellipse cx="102" cy="110" rx="22" ry="7" fill="#8b5236" opacity="0.45"/>
+  <circle cx="188" cy="76" r="24" fill="#d9822b" stroke="#ffffff" stroke-width="4"/>
+  <circle cx="186" cy="74" r="9" fill="none" stroke="#ffffff" stroke-width="4"/>
+  <line x1="193" y1="81" x2="202" y2="90" stroke="#ffffff" stroke-width="4.5" stroke-linecap="round"/>
+</svg>

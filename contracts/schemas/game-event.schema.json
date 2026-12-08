@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "GameEvent",
+  "type": "object",
+  "required": ["id", "tick", "type", "payload"],
+  "properties": {
+    "id": { "type": "string" },
+    "tick": { "type": "integer", "minimum": 0 },
+    "type": { "type": "string" },
+    "character": { "type": "string", "enum": ["martin", "caroina", "diego", "emma", "delivery_d", "avatar"] },
+    "dialogueGroup": { "type": "string" },
+    "audioCueId": { "type": "string" },
+    "payload": { "type": "object" }
+  }
+}

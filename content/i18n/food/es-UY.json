@@ -1,0 +1,110 @@
+{
+  "food.manzana.name": "Manzana fresca",
+  "food.zanahoria.name": "Zanahoria fresca",
+  "food.arroz.name": "Arroz blanco cocido",
+  "food.pan_trigo.name": "Pan de trigo",
+  "food.empanada_trigo.name": "Empanada tradicional",
+  "food.brownie_trigo.name": "Brownie clásico (con trigo)",
+  "food.brownie_sg.name": "Brownie sin gluten (receta verificada)",
+  "food.alfajor_sin_datos.name": "Alfajor sin datos",
+  "food.salsa_trigo.name": "Salsa espesada con trigo",
+  "food.papas_aceite_compartido.name": "Papas fritas en aceite compartido",
+  "food.envasado_sin_etiqueta.name": "Producto envasado sin etiqueta",
+  "food.plato_estrella_pura.name": "Torta brownie PURA (demo)",
+  "food.maiz_choclo.name": "Choclo / maíz fresco",
+  "food.polenta_certificada.name": "Polenta con rótulo sin gluten",
+  "food.milanesa_trigo.name": "Milanesa con pan rallado de trigo",
+  "food.carrot_cake_pura_demo.name": "Carrot Cake PURA (demo)",
+  "food.empanada_sg_demo.name": "Empanada sin gluten (escenario verificado)",
+  "food.snacks_sin_rotulo.name": "Snacks con información contradictoria",
+
+  "case.manzana.natural.ingredients": "Manzana fresca entera, sin agregados.",
+  "case.manzana.natural.preparation": "Lavada con agua limpia sobre superficie libre de harinas.",
+  "case.manzana.natural.clue": "Fruta fresca entera, lavada y sin salsas ni coberturas.",
+  "case.manzana.natural.explanation": "Las frutas frescas enteras no contienen gluten de forma natural. Al lavarse en un área limpia, es segura en este escenario.",
+
+  "case.zanahoria.natural.ingredients": "Zanahoria fresca entera, sin aderezos.",
+  "case.zanahoria.natural.preparation": "Lavada y pelada con utensilio limpio, sin contacto con harinas.",
+  "case.zanahoria.natural.clue": "Hortaliza fresca entera, sin rebozados ni salsas.",
+  "case.zanahoria.natural.explanation": "Las verduras frescas sin procesar no contienen gluten de forma natural y mantienen su aptitud cuando se manipulan en superficie limpia.",
+
+  "case.arroz.coccion_limpia.ingredients": "Arroz blanco, agua y sal.",
+  "case.arroz.coccion_limpia.preparation": "Cocido en olla limpia y exclusiva, sin caldos con trigo ni utensilios compartidos.",
+  "case.arroz.coccion_limpia.clue": "Solo arroz, agua y sal en olla exclusiva limpia.",
+  "case.arroz.coccion_limpia.explanation": "El arroz no contiene gluten de forma natural. Con olla, agua y cucharón limpios se evita el contacto cruzado.",
+
+  "case.pan_trigo.gluten.ingredients": "Harina de trigo, agua, levadura y sal.",
+  "case.pan_trigo.gluten.preparation": "Horneado tradicional de panadería con harina de trigo.",
+  "case.pan_trigo.gluten.clue": "Elaborado con harina de trigo como base principal.",
+  "case.pan_trigo.gluten.explanation": "El trigo contiene gluten. Es un alimento habitual para muchas personas, pero en este escenario conviene esquivarlo porque aporta gluten.",
+
+  "case.empanada.wheat_recipe.ingredients": "Masa de harina de trigo y relleno de carne condimentada.",
+  "case.empanada.wheat_recipe.preparation": "Cerrada con masa de trigo y horneada en bandeja común.",
+  "case.empanada.wheat_recipe.clue": "Masa tradicional preparada con harina de trigo.",
+  "case.empanada.wheat_recipe.explanation": "Aunque el relleno sea simple, la masa tradicional lleva harina de trigo y por eso contiene gluten.",
+
+  "case.brownie.wheat_recipe.ingredients": "Chocolate, manteca, azúcar, huevos, nueces y harina de trigo.",
+  "case.brownie.wheat_recipe.preparation": "Horneado en pastelería convencional con harina de trigo.",
+  "case.brownie.wheat_recipe.clue": "Receta clásica de pastelería que incluye harina de trigo.",
+  "case.brownie.wheat_recipe.explanation": "Un mismo postre puede existir con o sin trigo. Esta versión clásica incluye harina de trigo, así que contiene gluten.",
+
+  "case.brownie.verified_gf_recipe.ingredients": "Chocolate amargo certificado sin gluten, harina de almendras, huevos, cacao y nueces.",
+  "case.brownie.verified_gf_recipe.preparation": "Elaborado en mesada higienizada con utensilios dedicados y moldes limpios.",
+  "case.brownie.verified_gf_recipe.clue": "Receta verificada con harina de almendras y control de mesada.",
+  "case.brownie.verified_gf_recipe.explanation": "Al reemplazar la harina de trigo por almendras, usar insumos sin gluten y cuidar la mesada, es apto dentro de este escenario.",
+
+  "case.alfajor.missing_info.ingredients": "Tapas oscuras y relleno dulce; lista completa de ingredientes no informada.",
+  "case.alfajor.missing_info.preparation": "Entregado suelto en bandeja, sin envoltorio ni ficha de elaboración.",
+  "case.alfajor.missing_info.clue": "Sin envoltorio ni detalle de harinas o lugar de elaboración.",
+  "case.alfajor.missing_info.explanation": "A simple vista no se distingue si lleva harina de trigo o harinas sin gluten. Ante la falta de datos, verificar antes de decidir es la acción correcta.",
+
+  "case.salsa.wheat_thickener.ingredients": "Caldo de verduras, leche o crema, condimentos y harina de trigo para espesar.",
+  "case.salsa.wheat_thickener.preparation": "Cocida a fuego lento con roux de harina de trigo.",
+  "case.salsa.wheat_thickener.clue": "Salsa cocida con harina de trigo como espesante.",
+  "case.salsa.wheat_thickener.explanation": "Muchas salsas aparentemente simples usan harina de trigo para dar cuerpo. La presencia de trigo confirma que contiene gluten.",
+
+  "case.papas.shared_oil_cross_contact.ingredients": "Papas cortadas, aceite vegetal y sal.",
+  "case.papas.shared_oil_cross_contact.preparation": "Fritas en el mismo aceite usado minutos antes para milanesas con pan rallado de trigo.",
+  "case.papas.shared_oil_cross_contact.clue": "Papa natural, pero cocida en freidora compartida con empanados de trigo.",
+  "case.papas.shared_oil_cross_contact.explanation": "La papa no contiene gluten por sí misma, pero el aceite compartido con pan rallado de trigo genera contacto cruzado explícito.",
+
+  "case.envasado.missing_label.ingredients": "Mezcla seca en bolsa transparente; sin lista de ingredientes visible.",
+  "case.envasado.missing_label.preparation": "Fraccionado sin rótulo completo, sin lote ni declaración de alérgenos.",
+  "case.envasado.missing_label.clue": "Envase cerrado pero sin etiqueta de ingredientes ni rótulo sin gluten.",
+  "case.envasado.missing_label.explanation": "Un envase sin etiqueta completa no ofrece respaldo sobre su contenido ni sobre posibles trazas. Verificar o consultar es la decisión prudente.",
+
+  "case.plato_estrella.pura_demo.ingredients": "Cacao, harina de almendras, crema de cajú y frutos rojos (receta de demostración).",
+  "case.plato_estrella.pura_demo.preparation": "Escenario demostrativo basado en la carta PURA, sujeto a validación formal de cocina.",
+  "case.plato_estrella.pura_demo.clue": "Propuesta demo PURA sin harina de trigo ni lácteos en este escenario.",
+  "case.plato_estrella.pura_demo.explanation": "Representa un escenario demostrativo de receta sin gluten con insumos verificados. No sustituye la verificación real del local ni es consejo médico.",
+
+  "case.maiz.natural.ingredients": "Granos de choclo fresco entero, sin agregados.",
+  "case.maiz.natural.preparation": "Hervido en agua limpia dentro de olla dedicada.",
+  "case.maiz.natural.clue": "Cereal entero natural, cocido en agua limpia.",
+  "case.maiz.natural.explanation": "El maíz entero es un cereal naturalmente sin gluten. Cocido en agua y olla limpias, se mantiene seguro en el escenario.",
+
+  "case.polenta.verified_label.ingredients": "Harina de maíz envasada con sello y declaración legible «Sin Gluten» en el rótulo.",
+  "case.polenta.verified_label.preparation": "Envase original cerrado e íntegro, preparado en olla limpia con agua.",
+  "case.polenta.verified_label.clue": "Paquete cerrado con rótulo «Sin Gluten» legible y sin advertencia de trazas.",
+  "case.polenta.verified_label.explanation": "Aunque el maíz es naturalmente sin gluten, la molienda industrial puede compartir líneas. El rótulo verificado en envase cerrado respalda este escenario.",
+
+  "case.milanesa.wheat_breadcrumbs.ingredients": "Carne, huevo, condimentos y rebozado con pan rallado de trigo.",
+  "case.milanesa.wheat_breadcrumbs.preparation": "Empanada con pan rallado de trigo tradicional y cocida al horno.",
+  "case.milanesa.wheat_breadcrumbs.clue": "Rebozado clásico con pan rallado derivado de trigo.",
+  "case.milanesa.wheat_breadcrumbs.explanation": "El pan rallado convencional proviene de pan de trigo y aporta gluten al plato, aunque el centro sea carne.",
+
+  "case.carrot_cake.pura_demo.ingredients": "Zanahoria, nueces, especias, harinas sin gluten y frosting de cajú (escenario demo).",
+  "case.carrot_cake.pura_demo.preparation": "Escenario demostrativo inspirado en la carta PURA, pendiente de revisión humana.",
+  "case.carrot_cake.pura_demo.clue": "Receta demo PURA sin trigo y con cobertura de cajú en este escenario.",
+  "case.carrot_cake.pura_demo.explanation": "Ejemplo demostrativo de pastelería sin gluten con ingredientes declarados. La presencia en carta o juego demo no equivale a certificación oficial.",
+
+  "case.empanada.verified_gf_recipe.ingredients": "Masa elaborada con fécula de mandioca y harina de arroz certificadas sin gluten, con relleno de verduras.",
+  "case.empanada.verified_gf_recipe.preparation": "Armada en mesada limpia separada y horneada en bandeja exclusiva sin contacto con trigo.",
+  "case.empanada.verified_gf_recipe.clue": "Masa con harinas sin gluten confirmadas y bandeja exclusiva.",
+  "case.empanada.verified_gf_recipe.explanation": "Cuando se confirma la receta sin gluten y la cocción en superficie y bandeja exclusivas, el escenario resulta seguro.",
+
+  "case.snacks.conflicting_evidence.ingredients": "Bocados crocantes de maíz y condimentos; el cartel dice «sin trigo» pero el envase menciona posible presencia de cereales con gluten.",
+  "case.snacks.conflicting_evidence.preparation": "Exhibido a granel junto a galletas con trigo y con indicaciones opuestas.",
+  "case.snacks.conflicting_evidence.clue": "El cartel del mostrador contradice la información del paquete.",
+  "case.snacks.conflicting_evidence.explanation": "Cuando dos fuentes se contradicen, nunca hay que asumir aptitud a ciegas. Verificar o dejar pasar protege sin penalizar la prudencia."
+}

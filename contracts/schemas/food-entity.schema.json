@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "FoodEntity",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "kind", "category", "nameKey", "market", "sourceIds", "identityStatus", "imageAssetId"],
+  "properties": {
+    "id": { "type": "string", "pattern": "^food\\.[a-z0-9_]+$" },
+    "kind": { "type": "string", "enum": ["generic", "pura_dish", "market_sku"] },
+    "category": { "type": "string", "minLength": 1 },
+    "nameKey": { "type": "string", "pattern": "^food\\.[a-z0-9_]+\\.name$" },
+    "market": { "type": "string", "const": "UY" },
+    "sourceIds": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+    "identityStatus": { "type": "string", "enum": ["confirmed", "draft"] },
+    "imageAssetId": { "type": "string", "minLength": 1 },
+    "brand": { "type": "string" },
+    "variant": { "type": "string" },
+    "gtin": { "type": "string" }
+  }
+}

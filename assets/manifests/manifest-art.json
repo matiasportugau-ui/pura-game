@@ -1,0 +1,681 @@
+{
+  "version": "1.0.0",
+  "entries": [
+    {
+      "id": "brand.logo",
+      "type": "brand",
+      "path": "assets/brand/logo-pura-placeholder.svg",
+      "version": "1.0.0",
+      "mime": "image/svg+xml",
+      "bytes": 897,
+      "sha256": "01c8ce858e5d6b7b0c4a9909f93d589b989dac24835d4da36a7cdb865113f379",
+      "width": 256,
+      "height": 256,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "sourceRefs": [
+        "PURA-CONTEXT.md#logo",
+        "pura-restaurant/docs/design/BRAND-DECISIONS.md#D-19"
+      ],
+      "license": "PURA-Brand-v2-placeholder",
+      "rightsStatus": "placeholder",
+      "status": "ready",
+      "fallbackId": "brand.logo",
+      "replaceable": true
+    },
+    {
+      "id": "brand.favicon",
+      "type": "brand",
+      "path": "assets/brand/favicon.svg",
+      "version": "1.0.0",
+      "mime": "image/svg+xml",
+      "bytes": 338,
+      "sha256": "7c8e1f7e9c8a516d7ebdd2e6f80c19404147b898de384fbdce92c1c9303f91df",
+      "width": 64,
+      "height": 64,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "sourceRefs": [
+        "PURA-CONTEXT.md#logo"
+      ],
+      "license": "PURA-Brand-v2-placeholder",
+      "rightsStatus": "placeholder",
+      "status": "ready",
+      "fallbackId": "brand.favicon",
+      "replaceable": true
+    },
+    {
+      "id": "badge.sin_gluten",
+      "type": "brand",
+      "path": "assets/brand/badge-sin-gluten.svg",
+      "version": "1.0.0",
+      "mime": "image/svg+xml",
+      "bytes": 929,
+      "sha256": "3df1c7599b13dc15f9c45d7023b17c76aaa009e05700d71cfe4d734ddf602b00",
+      "width": 64,
+      "height": 64,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "sourceRefs": [
+        "PURA-CONTEXT.md#badges",
+        "docs/art/DESIGN_SYSTEM.md#dietary-chips"
+      ],
+      "license": "CC0-PURA-GAME-E1",
+      "rightsStatus": "approved",
+      "status": "ready",
+      "fallbackId": "badge.sin_gluten",
+      "replaceable": true
+    },
+    {
+      "id": "badge.sin_azucar",
+      "type": "brand",
+      "path": "assets/brand/badge-sin-azucar.svg",
+      "version": "1.0.0",
+      "mime": "image/svg+xml",
+      "bytes": 662,
+      "sha256": "29682e0f72bab36cc4d9be8b44743c166baa19519e9a82834e0cfa7b585964e1",
+      "width": 64,
+      "height": 64,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "sourceRefs": [
+        "PURA-CONTEXT.md#badges",
+        "docs/art/DESIGN_SYSTEM.md#dietary-chips"
+      ],
+      "license": "CC0-PURA-GAME-E1",
+      "rightsStatus": "approved",
+      "status": "ready",
+      "fallbackId": "badge.sin_azucar",
+      "replaceable": true
+    },
+    {
+      "id": "badge.sin_lactosa",
+      "type": "brand",
+      "path": "assets/brand/badge-sin-lactosa.svg",
+      "version": "1.0.0",
+      "mime": "image/svg+xml",
+      "bytes": 540,
+      "sha256": "192cc3ed5cfbe6db9b91b9024e93d5a26d90c7bcc854f6815c958565210969c1",
+      "width": 64,
+      "height": 64,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "sourceRefs": [
+        "PURA-CONTEXT.md#badges",
+        "docs/art/DESIGN_SYSTEM.md#dietary-chips"
+      ],
+      "license": "CC0-PURA-GAME-E1",
+      "rightsStatus": "approved",
+      "status": "ready",
+      "fallbackId": "badge.sin_lactosa",
+      "replaceable": true
+    },
+    {
+      "id": "badge.keto",
+      "type": "brand",
+      "path": "assets/brand/badge-keto.svg",
+      "version": "1.0.0",
+      "mime": "image/svg+xml",
+      "bytes": 592,
+      "sha256": "486452072158bdd8f475910dbf2230eade00df77fe57e338118f4a8813b2dce1",
+      "width": 64,
+      "height": 64,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "sourceRefs": [
+        "PURA-CONTEXT.md#badges",
+        "docs/art/DESIGN_SYSTEM.md#dietary-chips"
+      ],
+      "license": "CC0-PURA-GAME-E1",
+      "rightsStatus": "approved",
+      "status": "ready",
+      "fallbackId": "badge.keto",
+      "replaceable": true
+    },
+    {
+      "id": "badge.vegetariano",
+      "type": "brand",
+      "path": "assets/brand/badge-vegetariano.svg",
+      "version": "1.0.0",
+      "mime": "image/svg+xml",
+      "bytes": 636,
+      "sha256": "c0c40433a213fa2a70a3b3d0e2fdbb68ad17609aea2c56ca61f32cf4869cdeb7",
+      "width": 64,
+      "height": 64,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "sourceRefs": [
+        "PURA-CONTEXT.md#badges",
+        "docs/art/DESIGN_SYSTEM.md#dietary-chips"
+      ],
+      "license": "CC0-PURA-GAME-E1",
+      "rightsStatus": "approved",
+      "status": "ready",
+      "fallbackId": "badge.vegetariano",
+      "replaceable": true
+    },
+    {
+      "id": "background.pura.main",
+      "type": "background",
+      "path": "assets/backgrounds/pura-kitchen-main.svg",
+      "version": "1.0.0",
+      "mime": "image/svg+xml",
+      "bytes": 4444,
+      "sha256": "fa8cd8d76eb403f72a96e4399882882ac53c353dd657ab5252ade57ead6ccd0d",
+      "width": 540,
+      "height": 960,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "sourceRefs": [
+        "docs/art/ART_DIRECTION.md#moodboard",
+        "docs/art/DESIGN_SYSTEM.md#geometry"
+      ],
+      "license": "CC0-PURA-GAME-E1",
+      "rightsStatus": "approved",
+      "status": "ready",
+      "fallbackId": "background.pura.main",
+      "replaceable": true
+    },
+    {
+      "id": "background.pura.service",
+      "type": "background",
+      "path": "assets/backgrounds/pura-kitchen-service.svg",
+      "version": "1.0.0",
+      "mime": "image/svg+xml",
+      "bytes": 3852,
+      "sha256": "b1d964f977cddfd371701b5487214b7726bcdb42737d16d414e31df37a04022a",
+      "width": 540,
+      "height": 960,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "sourceRefs": [
+        "docs/art/ART_DIRECTION.md#moodboard",
+        "docs/art/DESIGN_SYSTEM.md#geometry"
+      ],
+      "license": "CC0-PURA-GAME-E1",
+      "rightsStatus": "approved",
+      "status": "ready",
+      "fallbackId": "background.pura.main",
+      "replaceable": true
+    },
+    {
+      "id": "background.pura.close",
+      "type": "background",
+      "path": "assets/backgrounds/pura-kitchen-close.svg",
+      "version": "1.0.0",
+      "mime": "image/svg+xml",
+      "bytes": 3855,
+      "sha256": "c52d359318942e703c1b4a7491cc5e59fd87c0598af36ae395227b1d675b3541",
+      "width": 540,
+      "height": 960,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "sourceRefs": [
+        "docs/art/ART_DIRECTION.md#moodboard",
+        "docs/art/DESIGN_SYSTEM.md#geometry"
+      ],
+      "license": "CC0-PURA-GAME-E1",
+      "rightsStatus": "approved",
+      "status": "ready",
+      "fallbackId": "background.pura.main",
+      "replaceable": true
+    },
+    {
+      "id": "character.martin.idle",
+      "type": "character",
+      "path": "assets/characters/martin.svg",
+      "version": "1.0.0",
+      "mime": "image/svg+xml",
+      "bytes": 2257,
+      "sha256": "c8d0a5b67ca9fa4b82ae7a0a698dd2baba70b73e2a1497e483083ed993f20121",
+      "width": 256,
+      "height": 256,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9
+      },
+      "sourceRefs": [
+        "docs/art/CHARACTER_BIBLE.md#martin"
+      ],
+      "license": "PURA-GAME-E1-placeholder",
+      "rightsStatus": "placeholder",
+      "status": "ready",
+      "fallbackId": "avatar.01.idle",
+      "replaceable": true
+    },
+    {
+      "id": "character.martin.trip",
+      "type": "character",
+      "path": "assets/characters/martin-trip.svg",
+      "version": "1.0.0",
+      "mime": "image/svg+xml",
+      "bytes": 2220,
+      "sha256": "a07e8909264c39bd26703c0deec5126f03223ca1c42edaab806a6444af9af0dc",
+      "width": 256,
+      "height": 256,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9
+      },
+      "sourceRefs": [
+        "docs/art/CHARACTER_BIBLE.md#martin"
+      ],
+      "license": "PURA-GAME-E1-placeholder",
+      "rightsStatus": "placeholder",
+      "status": "ready",
+      "fallbackId": "character.martin.idle",
+      "replaceable": true
+    },
+    {
+      "id": "character.caroina.idle",
+      "type": "character",
+      "path": "assets/characters/caroina.svg",
+      "version": "1.0.0",
+      "mime": "image/svg+xml",
+      "bytes": 2323,
+      "sha256": "cdb55eaf60d828501c9de408e52954578c583614b5dd4873e6e26ebe7869f910",
+      "width": 256,
+      "height": 256,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9
+      },
+      "sourceRefs": [
+        "docs/art/CHARACTER_BIBLE.md#caroina"
+      ],
+      "license": "PURA-GAME-E1-placeholder",
+      "rightsStatus": "placeholder",
+      "status": "ready",
+      "fallbackId": "character.caroina.idle",
+      "replaceable": true
+    },
+    {
+      "id": "character.caroina.call",
+      "type": "character",
+      "path": "assets/characters/caroina-call.svg",
+      "version": "1.0.0",
+      "mime": "image/svg+xml",
+      "bytes": 2216,
+      "sha256": "9432d817e8fd0d4df470654d1081fb2e9f388d6b34fd343dd7f482d1d5023ea8",
+      "width": 256,
+      "height": 256,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9
+      },
+      "sourceRefs": [
+        "docs/art/CHARACTER_BIBLE.md#caroina"
+      ],
+      "license": "PURA-GAME-E1-placeholder",
+      "rightsStatus": "placeholder",
+      "status": "ready",
+      "fallbackId": "character.caroina.idle",
+      "replaceable": true
+    },
+    {
+      "id": "character.diego.idle",
+      "type": "character",
+      "path": "assets/characters/diego.svg",
+      "version": "1.0.0",
+      "mime": "image/svg+xml",
+      "bytes": 2159,
+      "sha256": "d6add3938e7fa4e7c0cb24755e04995260b9b2b3f655fc0dd71e7b44d79cf570",
+      "width": 256,
+      "height": 256,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9
+      },
+      "sourceRefs": [
+        "docs/art/CHARACTER_BIBLE.md#diego"
+      ],
+      "license": "PURA-GAME-E1-placeholder",
+      "rightsStatus": "placeholder",
+      "status": "ready",
+      "fallbackId": "character.diego.idle",
+      "replaceable": true
+    },
+    {
+      "id": "character.diego.throw",
+      "type": "character",
+      "path": "assets/characters/diego-throw.svg",
+      "version": "1.0.0",
+      "mime": "image/svg+xml",
+      "bytes": 2126,
+      "sha256": "5fd1c58584af2febc572b3e230e673277d21f240c05d48152de2a8054e3016de",
+      "width": 256,
+      "height": 256,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9
+      },
+      "sourceRefs": [
+        "docs/art/CHARACTER_BIBLE.md#diego"
+      ],
+      "license": "PURA-GAME-E1-placeholder",
+      "rightsStatus": "placeholder",
+      "status": "ready",
+      "fallbackId": "character.diego.idle",
+      "replaceable": true
+    },
+    {
+      "id": "character.emma.peek",
+      "type": "character",
+      "path": "assets/characters/emma.svg",
+      "version": "1.0.0",
+      "mime": "image/svg+xml",
+      "bytes": 2104,
+      "sha256": "95d339c5f9fddc7271e1703cdf97a04a14ebcd025721a820895e420e0cb9ea69",
+      "width": 256,
+      "height": 256,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.85
+      },
+      "sourceRefs": [
+        "docs/art/CHARACTER_BIBLE.md#emma"
+      ],
+      "license": "PURA-GAME-E1-placeholder-guardian-pending",
+      "rightsStatus": "placeholder",
+      "status": "ready",
+      "fallbackId": "ui.emma.basket",
+      "replaceable": true
+    },
+    {
+      "id": "character.delivery.pass",
+      "type": "character",
+      "path": "assets/characters/delivery-d.svg",
+      "version": "1.0.0",
+      "mime": "image/svg+xml",
+      "bytes": 1863,
+      "sha256": "22c27d8d16d5f7b432ef9df9e4ffadccc8b6364944926bb38682ab963b2a496e",
+      "width": 320,
+      "height": 200,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.85
+      },
+      "sourceRefs": [
+        "docs/art/CHARACTER_BIBLE.md#delivery-d"
+      ],
+      "license": "CC0-PURA-GAME-E1",
+      "rightsStatus": "approved",
+      "status": "ready",
+      "fallbackId": "character.delivery.pass",
+      "replaceable": true
+    },
+    {
+      "id": "avatar.01.idle",
+      "type": "character",
+      "path": "assets/characters/avatar-01.svg",
+      "version": "1.0.0",
+      "mime": "image/svg+xml",
+      "bytes": 1712,
+      "sha256": "f0bf69c6b8ab04c984e4c9266cfb4130fc9adbfd1cc224d102fb07a2c40e7d20",
+      "width": 256,
+      "height": 256,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9
+      },
+      "sourceRefs": [
+        "docs/art/CHARACTER_BIBLE.md#avatars"
+      ],
+      "license": "CC0-PURA-GAME-E1",
+      "rightsStatus": "approved",
+      "status": "ready",
+      "fallbackId": "avatar.01.idle",
+      "replaceable": true
+    },
+    {
+      "id": "avatar.02.idle",
+      "type": "character",
+      "path": "assets/characters/avatar-02.svg",
+      "version": "1.0.0",
+      "mime": "image/svg+xml",
+      "bytes": 1733,
+      "sha256": "e96a77d3365e8d7cc832ad1aba5d52b157738a20c5d172dcc85d44d463937b4b",
+      "width": 256,
+      "height": 256,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9
+      },
+      "sourceRefs": [
+        "docs/art/CHARACTER_BIBLE.md#avatars"
+      ],
+      "license": "CC0-PURA-GAME-E1",
+      "rightsStatus": "approved",
+      "status": "ready",
+      "fallbackId": "avatar.01.idle",
+      "replaceable": true
+    },
+    {
+      "id": "avatar.03.idle",
+      "type": "character",
+      "path": "assets/characters/avatar-03.svg",
+      "version": "1.0.0",
+      "mime": "image/svg+xml",
+      "bytes": 1713,
+      "sha256": "44d4a7ab33d64aa40462a2ebb7a02ca62fa65f2f5e3ac93ae5841779833f7e63",
+      "width": 256,
+      "height": 256,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9
+      },
+      "sourceRefs": [
+        "docs/art/CHARACTER_BIBLE.md#avatars"
+      ],
+      "license": "CC0-PURA-GAME-E1",
+      "rightsStatus": "approved",
+      "status": "ready",
+      "fallbackId": "avatar.01.idle",
+      "replaceable": true
+    },
+    {
+      "id": "avatar.04.idle",
+      "type": "character",
+      "path": "assets/characters/avatar-04.svg",
+      "version": "1.0.0",
+      "mime": "image/svg+xml",
+      "bytes": 1792,
+      "sha256": "19b35e73671301de652739adfe11654e8ae7e6a2f1625c4be2d318e33e34ef70",
+      "width": 256,
+      "height": 256,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9
+      },
+      "sourceRefs": [
+        "docs/art/CHARACTER_BIBLE.md#avatars"
+      ],
+      "license": "CC0-PURA-GAME-E1",
+      "rightsStatus": "approved",
+      "status": "ready",
+      "fallbackId": "avatar.01.idle",
+      "replaceable": true
+    },
+    {
+      "id": "ui.aura.icon",
+      "type": "ui",
+      "path": "assets/ui/aura.svg",
+      "version": "1.0.0",
+      "mime": "image/svg+xml",
+      "bytes": 361,
+      "sha256": "4d49d43e87703f4fc8d6abf454331014dcf56392d437541b59b557be0be6e6ad",
+      "width": 64,
+      "height": 64,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "sourceRefs": [
+        "docs/art/DESIGN_SYSTEM.md#aura-meter"
+      ],
+      "license": "CC0-PURA-GAME-E1",
+      "rightsStatus": "approved",
+      "status": "ready",
+      "fallbackId": "ui.aura.icon",
+      "replaceable": true
+    },
+    {
+      "id": "ui.combo.x2",
+      "type": "ui",
+      "path": "assets/ui/combo-x2.svg",
+      "version": "1.0.0",
+      "mime": "image/svg+xml",
+      "bytes": 429,
+      "sha256": "4447eb6942a74dca7df89492a37bfbe269e6c87daffc357e79056aa4c45b3248",
+      "width": 96,
+      "height": 64,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "sourceRefs": [
+        "docs/art/DESIGN_SYSTEM.md#score-counter"
+      ],
+      "license": "CC0-PURA-GAME-E1",
+      "rightsStatus": "approved",
+      "status": "ready",
+      "fallbackId": "ui.combo.x2",
+      "replaceable": true
+    },
+    {
+      "id": "ui.power.pura",
+      "type": "ui",
+      "path": "assets/ui/power-pura.svg",
+      "version": "1.0.0",
+      "mime": "image/svg+xml",
+      "bytes": 751,
+      "sha256": "ca2fecfe182ade0c3bb7e9ce8a931c7536a3d13048fbc2df4b310ba56080b823",
+      "width": 64,
+      "height": 64,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "sourceRefs": [
+        "docs/art/DESIGN_SYSTEM.md#power-pura-button"
+      ],
+      "license": "CC0-PURA-GAME-E1",
+      "rightsStatus": "approved",
+      "status": "ready",
+      "fallbackId": "ui.power.pura",
+      "replaceable": true
+    },
+    {
+      "id": "ui.action.safe",
+      "type": "ui",
+      "path": "assets/ui/safe.svg",
+      "version": "1.0.0",
+      "mime": "image/svg+xml",
+      "bytes": 375,
+      "sha256": "dcba972c1ef99078fa256994af1f396258dc83cdf3c4662030cd430cb7afebd4",
+      "width": 64,
+      "height": 64,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "sourceRefs": [
+        "docs/art/DESIGN_SYSTEM.md#verification-modal"
+      ],
+      "license": "CC0-PURA-GAME-E1",
+      "rightsStatus": "approved",
+      "status": "ready",
+      "fallbackId": "ui.action.safe",
+      "replaceable": true
+    },
+    {
+      "id": "ui.action.gluten",
+      "type": "ui",
+      "path": "assets/ui/gluten.svg",
+      "version": "1.0.0",
+      "mime": "image/svg+xml",
+      "bytes": 792,
+      "sha256": "ffa6a234d3859cc4bfe167791277a74ebded0ff8f8f2d021b8395023f7d3000a",
+      "width": 64,
+      "height": 64,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "sourceRefs": [
+        "docs/art/DESIGN_SYSTEM.md#verification-modal"
+      ],
+      "license": "CC0-PURA-GAME-E1",
+      "rightsStatus": "approved",
+      "status": "ready",
+      "fallbackId": "ui.action.gluten",
+      "replaceable": true
+    },
+    {
+      "id": "ui.action.verify",
+      "type": "ui",
+      "path": "assets/ui/verify.svg",
+      "version": "1.0.0",
+      "mime": "image/svg+xml",
+      "bytes": 929,
+      "sha256": "cd69620c1715151e09ae61b89e001bebf9d967fa493269da25b9cdc9cf0fe25a",
+      "width": 64,
+      "height": 64,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "sourceRefs": [
+        "docs/art/DESIGN_SYSTEM.md#verification-modal"
+      ],
+      "license": "CC0-PURA-GAME-E1",
+      "rightsStatus": "approved",
+      "status": "ready",
+      "fallbackId": "ui.action.verify",
+      "replaceable": true
+    },
+    {
+      "id": "ui.emma.basket",
+      "type": "ui",
+      "path": "assets/ui/basket-gold.svg",
+      "version": "1.0.0",
+      "mime": "image/svg+xml",
+      "bytes": 1653,
+      "sha256": "e3501b144941f54efa9d7b160d56f94187d421709d2a675e00beaf9d80494d35",
+      "width": 128,
+      "height": 128,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "sourceRefs": [
+        "docs/art/CHARACTER_BIBLE.md#emma"
+      ],
+      "license": "CC0-PURA-GAME-E1",
+      "rightsStatus": "approved",
+      "status": "ready",
+      "fallbackId": "ui.emma.basket",
+      "replaceable": true
+    }
+  ]
+}

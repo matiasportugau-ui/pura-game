@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 960" width="540" height="960">
+  <defs>
+    <linearGradient id="s2wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFDF8"/>
+      <stop offset="48%" stop-color="#FFE4C2"/>
+      <stop offset="100%" stop-color="#F3C48A"/>
+    </linearGradient>
+    <linearGradient id="s2sun" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#FFE4C2" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="s2counter" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F0CBA4"/>
+      <stop offset="20%" stop-color="#E0A56A"/>
+      <stop offset="100%" stop-color="#C47A3E"/>
+    </linearGradient>
+    <linearGradient id="s2awning" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E07A3A"/>
+      <stop offset="100%" stop-color="#C4522A"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="540" height="960" fill="url(#s2wall)"/>
+  <g stroke="#E7D2B4" stroke-width="1" stroke-opacity="0.45">
+    <line x1="0" y1="220" x2="540" y2="220"/>
+    <line x1="0" y1="280" x2="540" y2="280"/>
+    <line x1="0" y1="340" x2="540" y2="340"/>
+    <line x1="0" y1="400" x2="540" y2="400"/>
+    <line x1="0" y1="460" x2="540" y2="460"/>
+    <line x1="0" y1="520" x2="540" y2="520"/>
+    <line x1="0" y1="580" x2="540" y2="580"/>
+    <line x1="0" y1="640" x2="540" y2="640"/>
+    <line x1="0" y1="700" x2="540" y2="700"/>
+    <line x1="90" y1="148" x2="90" y2="760"/>
+    <line x1="270" y1="148" x2="270" y2="760"/>
+    <line x1="450" y1="148" x2="450" y2="760"/>
+  </g>
+  <polygon points="0,148 380,148 240,760 0,760" fill="url(#s2sun)"/>
+  <rect x="34" y="152" width="152" height="608" rx="18" fill="#FFFFFF" fill-opacity="0.5"/>
+  <rect x="194" y="152" width="152" height="608" rx="18" fill="#FFFFFF" fill-opacity="0.62"/>
+  <rect x="354" y="152" width="152" height="608" rx="18" fill="#FFFFFF" fill-opacity="0.5"/>
+  <line x1="190" y1="164" x2="190" y2="748" stroke="#C4522A" stroke-width="2" stroke-dasharray="10 10" stroke-opacity="0.28"/>
+  <line x1="350" y1="164" x2="350" y2="748" stroke="#C4522A" stroke-width="2" stroke-dasharray="10 10" stroke-opacity="0.28"/>
+  <ellipse cx="110" cy="788" rx="44" ry="10" fill="#C4522A" fill-opacity="0.16"/>
+  <ellipse cx="270" cy="788" rx="44" ry="10" fill="#C4522A" fill-opacity="0.2"/>
+  <ellipse cx="430" cy="788" rx="44" ry="10" fill="#C4522A" fill-opacity="0.16"/>
+  <rect x="0" y="140" width="22" height="650" fill="#F0D2B0" fill-opacity="0.7"/>
+  <rect x="518" y="140" width="22" height="650" fill="#F0D2B0" fill-opacity="0.7"/>
+  <rect x="0" y="0" width="540" height="128" fill="url(#s2awning)"/>
+  <g fill="#FFF6EA" fill-opacity="0.28">
+    <rect x="36" y="0" width="54" height="128"/>
+    <rect x="144" y="0" width="54" height="128"/>
+    <rect x="252" y="0" width="54" height="128"/>
+    <rect x="360" y="0" width="54" height="128"/>
+    <rect x="468" y="0" width="54" height="128"/>
+  </g>
+  <path d="M0,128 Q27,150 54,128 Q81,150 108,128 Q135,150 162,128 Q189,150 216,128 Q243,150 270,128 Q297,150 324,128 Q351,150 378,128 Q405,150 432,128 Q459,150 486,128 Q513,150 540,128 L540,124 L0,124 Z" fill="#C4522A"/>
+  <path d="M0,128 Q27,150 54,128 Q81,150 108,128 Q135,150 162,128 Q189,150 216,128 Q243,150 270,128 Q297,150 324,128 Q351,150 378,128 Q405,150 432,128 Q459,150 486,128 Q513,150 540,128" fill="none" stroke="#FFF6EA" stroke-width="2.5" stroke-opacity="0.85"/>
+  <rect x="0" y="776" width="540" height="18" fill="#F6D7B4"/>
+  <rect x="0" y="794" width="540" height="166" fill="url(#s2counter)"/>
+  <line x1="0" y1="776" x2="540" y2="776" stroke="#8A4E22" stroke-width="2" stroke-opacity="0.3"/>
+  <line x1="0" y1="794" x2="540" y2="794" stroke="#8A4E22" stroke-width="2.5" stroke-opacity="0.4"/>
+</svg>

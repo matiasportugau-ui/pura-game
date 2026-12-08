@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="Fresh red apple">
+  <defs>
+    <radialGradient id="appleBody" cx="38%" cy="34%" r="62%">
+      <stop offset="0%" stop-color="#ff6b5b"/>
+      <stop offset="55%" stop-color="#d92b2b"/>
+      <stop offset="100%" stop-color="#8c1418"/>
+    </radialGradient>
+    <linearGradient id="appleLeaf" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6dd45b"/>
+      <stop offset="100%" stop-color="#2b8532"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="128" cy="222" rx="64" ry="14" fill="#3c1006" opacity="0.16"/>
+  <path d="M128 66 C100 50, 56 62, 52 114 C48 164, 82 214, 114 214 C122 214, 125 210, 128 210 C131 210, 134 214, 142 214 C174 214, 208 164, 204 114 C200 62, 156 50, 128 66 Z" fill="url(#appleBody)" stroke="#681014" stroke-width="4"/>
+  <path d="M104 72 C116 82, 140 82, 152 72" fill="none" stroke="#681014" stroke-width="3.5" stroke-linecap="round" opacity="0.45"/>
+  <path d="M126 74 C124 52, 132 34, 142 26" fill="none" stroke="#5b3419" stroke-width="8" stroke-linecap="round"/>
+  <path d="M132 46 C152 24, 184 30, 190 50 C170 62, 146 60, 132 46 Z" fill="url(#appleLeaf)" stroke="#1f5c23" stroke-width="3"/>
+  <path d="M136 46 C154 44, 168 46, 180 49" fill="none" stroke="#b9f2aa" stroke-width="2.5" stroke-linecap="round" opacity="0.7"/>
+  <ellipse cx="88" cy="108" rx="12" ry="24" transform="rotate(-18 88 108)" fill="#ffffff" opacity="0.28"/>
+  <circle cx="80" cy="138" r="5" fill="#ffffff" opacity="0.24"/>
+</svg>

@@ -1,0 +1,67 @@
+[
+  {
+    "id": "src.guideline.natural_gf_foods",
+    "urlOrPrivateRef": "pending-verification://uy/msp-codex-natural-gf-foods",
+    "title": "Criterio técnico sobre alimentos frescos naturalmente sin gluten",
+    "publisher": "Referencia bromatológica Uruguay / Codex STAN 118-1979 (pendiente de cita exacta)",
+    "sourceType": "official_guideline",
+    "accessedAt": "2026-12-05",
+    "market": "UY",
+    "productVariant": "Frutas, verduras y granos enteros sin aditivos ni contacto cruzado",
+    "evidenceSummary": "Frutas frescas, hortalizas y cereales naturalmente libres de prolaminas tóxicas (como arroz y maíz) no contienen gluten en su estado natural cuando se manipulan sin contaminación cruzada.",
+    "limitations": "Sin consulta web en vivo durante el build offline E1. Sujeto a validación bromatológica humana (Puerta R1) antes de publicación.",
+    "rightsStatus": "public_reference"
+  },
+  {
+    "id": "src.guideline.gluten_cereals_cross_contact",
+    "urlOrPrivateRef": "pending-verification://uy/msp-tacc-gluten-y-contacto-cruzado",
+    "title": "Criterio técnico sobre cereales con gluten y contacto cruzado en elaboración",
+    "publisher": "Referencia bromatológica Uruguay (pendiente de validación R1)",
+    "sourceType": "official_guideline",
+    "accessedAt": "2026-12-05",
+    "market": "UY",
+    "productVariant": "Harina de trigo, pan rallado, espesantes y aceites de fritura compartidos",
+    "evidenceSummary": "El trigo y sus derivados (harina, masa, pan rallado, espesantes) contienen gluten. Un alimento naturalmente sin gluten pasa a contener gluten por contacto cruzado explícito cuando se fríe en aceite compartido con productos empanados con trigo.",
+    "limitations": "Sin consulta web en vivo durante el build offline E1. Aplica a escenarios educativos declarados; requiere revisión profesional en Puerta R1.",
+    "rightsStatus": "public_reference"
+  },
+  {
+    "id": "src.label.demo_polenta_uy",
+    "urlOrPrivateRef": "scenario://demo/uy/polenta-rotulo-sin-gluten",
+    "title": "Plantilla demostrativa de rótulo 'Sin Gluten' en harina de maíz (Uruguay)",
+    "publisher": "PURA GAME — Plantilla de escenario de fabricante E1",
+    "sourceType": "manufacturer_label",
+    "accessedAt": "2026-12-05",
+    "market": "UY",
+    "productVariant": "Harina de maíz envasada con declaración explícita y lote verificado en escenario",
+    "evidenceSummary": "Ilustra la lectura correcta de un envase cerrado con declaración legible sin gluten y sin advertencia de trazas, diferenciándolo de productos a granel o sin rótulo.",
+    "limitations": "No corresponde a una marca comercial real auditada ni a un GTIN vigente. Una etiqueta válida hoy no garantiza formulaciones futuras ni otras variantes de la marca.",
+    "rightsStatus": "pending"
+  },
+  {
+    "id": "src.pura.catalog_whatsapp_ref",
+    "urlOrPrivateRef": "../pura-restaurant/extensions/pura/ops/data/catalog-whatsapp.php",
+    "title": "Carta oficial de WhatsApp y contexto de marca PURA (solo lectura)",
+    "publisher": "PURA — Postres & Panes inclusivos (Maldonado, Uruguay)",
+    "sourceType": "pura_internal_reference",
+    "accessedAt": "2026-12-05",
+    "market": "UY",
+    "productVariant": "Torta brownie y Carrot Cake de referencia en carta v1",
+    "evidenceSummary": "Describe las propuestas sin gluten publicadas en la carta de PURA (torta brownie con cajú y frutos rojos; carrot cake con nueces y frosting de cajú) usadas como inspiración para los platos estrella demo de E1.",
+    "limitations": "La presencia en el sitio web o carta de WhatsApp NO equivale a certificación oficial sin gluten. Requiere verificación de receta, insumos y cocina por el responsable del local (Puerta R2) y cierre de bloqueos B1-B9 / D-24.",
+    "rightsStatus": "pending"
+  },
+  {
+    "id": "src.scenario.e1_uncertainty_contrast",
+    "urlOrPrivateRef": "docs/sources/reference/PURA_GAME_Especificacion_v1.0.md#7",
+    "title": "Escenarios educativos de contraste, receta verificada e incertidumbre (E1)",
+    "publisher": "PURA GAME — Especificación v1.0",
+    "sourceType": "educational_scenario",
+    "accessedAt": "2026-12-05",
+    "market": "UY",
+    "productVariant": "18 casos demostrativos E1 (isDemo: true, status: draft)",
+    "evidenceSummary": "Define escenarios cerrados e hipotéticos para entrenar la distinción entre alimentos naturales, recetas contrastantes con/sin gluten, contacto cruzado confirmado e información insuficiente o contradictoria.",
+    "limitations": "Contenido estrictamente demostrativo para E1 privado; no constituye recomendación médica ni certificación de productos reales.",
+    "rightsStatus": "approved"
+  }
+]

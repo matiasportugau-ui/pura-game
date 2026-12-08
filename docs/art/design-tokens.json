@@ -1,0 +1,195 @@
+{
+  "version": "1.0.0",
+  "logicalViewport": {
+    "width": 540,
+    "height": 960,
+    "aspectRatio": "9:16",
+    "referenceCanvas": {
+      "width": 1080,
+      "height": 1920
+    },
+    "lanes": {
+      "count": 3,
+      "centersX": [110, 270, 430],
+      "widthPx": 160,
+      "marginX": 30,
+      "corridorTopY": 148,
+      "corridorBottomY": 760,
+      "avatarY": 820
+    }
+  },
+  "color": {
+    "brand": {
+      "bgBase": "#F8F8F8",
+      "surface": "#FFFFFF",
+      "surfaceCarta": "#F8E8D8",
+      "textPrimary": "#080808",
+      "titleWine": "#781808",
+      "actionWine": "#781808",
+      "actionWineHover": "#5E1306",
+      "actionText": "#F8F8F8",
+      "textSecondaryWhiteOnly": "#6B6B6B",
+      "textSecondaryGlass": "#575757",
+      "borderSubtle": "#E2DCD8",
+      "logoYellowOnly": "#E8E898"
+    },
+    "semantic": {
+      "safeBg": "#E8F4ED",
+      "safeBorder": "#1D6B44",
+      "safeText": "#124A2E",
+      "glutenBg": "#FCECEB",
+      "glutenBorder": "#B01C18",
+      "glutenText": "#781808",
+      "verifyBg": "#FFF5E0",
+      "verifyBorder": "#995A00",
+      "verifyText": "#5C3600",
+      "auraFill": "#781808",
+      "auraHighFill": "#1D6B44",
+      "auraLowFill": "#B01C18",
+      "auraTrackBg": "#E2DCD8",
+      "comboGoldBg": "#FFF4CC",
+      "comboGoldBorder": "#A67400",
+      "comboGoldText": "#4D3400",
+      "powerPuraBg": "#300A03",
+      "powerPuraAccent": "#F8E8D8",
+      "focusRingLight": "#080808",
+      "focusRingWine": "#781808",
+      "focusRingDark": "#F8F8F8"
+    },
+    "glass": {
+      "lightBg": "rgba(255, 255, 255, 0.64)",
+      "lightFallback": "rgba(255, 255, 255, 0.94)",
+      "lightReducedTransparency": "#FFFFFF",
+      "strongBg": "rgba(255, 255, 255, 0.76)",
+      "strongFallback": "rgba(255, 255, 255, 0.95)",
+      "strongReducedTransparency": "#FFFFFF",
+      "darkBg": "rgba(18, 8, 5, 0.58)",
+      "darkFallback": "rgba(18, 8, 5, 0.88)",
+      "darkReducedTransparency": "#120805",
+      "wineBg": "rgba(120, 24, 8, 0.86)",
+      "wineFallback": "rgba(120, 24, 8, 0.96)",
+      "wineReducedTransparency": "#781808",
+      "borderLight": "rgba(255, 255, 255, 0.75)",
+      "borderDark": "rgba(255, 255, 255, 0.22)",
+      "blurLightPx": 26,
+      "blurStrongPx": 30,
+      "blurDarkPx": 22,
+      "blurWinePx": 20,
+      "saturateLightPct": 180,
+      "saturateStrongPct": 190
+    },
+    "shadow": {
+      "card": "0 8px 24px rgba(120, 24, 8, 0.08)",
+      "glass": "inset 0 1px 0 rgba(255, 255, 255, 0.85), 0 10px 36px rgba(60, 16, 6, 0.16)",
+      "glassStrong": "inset 0 1px 0 rgba(255, 255, 255, 0.90), 0 18px 50px rgba(60, 16, 6, 0.18)",
+      "hover": "0 14px 32px rgba(120, 24, 8, 0.14)"
+    },
+    "rules": {
+      "d28LogoYellowStrictlyLogoOnly": true,
+      "d29ForbidSecondaryGreyOnCartaCrema": true,
+      "forbidColorOnlyStatus": true
+    }
+  },
+  "typography": {
+    "families": {
+      "display": "\"Bodoni Moda\", \"Noto Serif\", \"Noto Serif SC\", \"Iowan Old Style\", Georgia, serif",
+      "ui": "\"Figtree\", \"Noto Sans\", \"Noto Sans SC\", system-ui, -apple-system, \"Segoe UI\", sans-serif"
+    },
+    "scriptCoverage": ["Latin", "Cyrillic", "Simplified-Chinese"],
+    "constraints": {
+      "displayMinPx": 24,
+      "bodyMinPx": 16
+    },
+    "scale": {
+      "heroTitle": { "family": "display", "sizePx": 40, "lineHeight": 1.02, "weight": 600 },
+      "screenTitle": { "family": "display", "sizePx": 28, "lineHeight": 1.12, "weight": 600 },
+      "sectionTitle": { "family": "display", "sizePx": 24, "lineHeight": 1.18, "weight": 500 },
+      "hudScore": { "family": "ui", "sizePx": 24, "lineHeight": 1.1, "weight": 700, "tabularNums": true },
+      "bodyLead": { "family": "ui", "sizePx": 18, "lineHeight": 1.4, "weight": 500 },
+      "bodyBase": { "family": "ui", "sizePx": 16, "lineHeight": 1.45, "weight": 400 },
+      "button": { "family": "ui", "sizePx": 16, "lineHeight": 1.2, "weight": 600 },
+      "hudLabel": { "family": "ui", "sizePx": 16, "lineHeight": 1.2, "weight": 600 },
+      "captionAccessible": { "family": "ui", "sizePx": 16, "lineHeight": 1.35, "weight": 500 }
+    }
+  },
+  "spacing": {
+    "unitPx": 4,
+    "xs": 4,
+    "sm": 8,
+    "md": 12,
+    "base": 16,
+    "lg": 20,
+    "xl": 24,
+    "xxl": 32,
+    "section": 40,
+    "touchTargetMinPx": 48,
+    "touchButtonHeightPx": 52,
+    "focusOutlineWidthPx": 2,
+    "focusOutlineOffsetPx": 3
+  },
+  "radius": {
+    "pill": 999,
+    "field": 16,
+    "cardSm": 20,
+    "card": 24,
+    "glassBlock": 28,
+    "heroCard": 32,
+    "section": 40
+  },
+  "motion": {
+    "durationsMs": {
+      "fast": 180,
+      "elevation": 250,
+      "laneSwitch": 110,
+      "toastIn": 200,
+      "toastOut": 180,
+      "auraPulse": 600,
+      "comboPop": 240,
+      "reduced": 0
+    },
+    "easings": {
+      "standard": "cubic-bezier(0.2, 0.7, 0.2, 1)",
+      "easeOut": "cubic-bezier(0.16, 1, 0.3, 1)",
+      "linear": "linear"
+    },
+    "pressScale": 0.97,
+    "reducedMotion": {
+      "disableBounce": true,
+      "disableParallax": true,
+      "disableMarquee": true,
+      "disableFloatingParticles": true,
+      "replaceFlashWithStaticBadge": true,
+      "laneSwitchInstant": true
+    }
+  },
+  "zIndex": {
+    "background": 0,
+    "laneGuides": 10,
+    "characterCameo": 20,
+    "fallingItems": 30,
+    "avatar": 40,
+    "worldFx": 50,
+    "touchZones": 60,
+    "hudTop": 100,
+    "dialogueToast": 120,
+    "countdownOverlay": 200,
+    "modalBackdrop": 300,
+    "modalCard": 310,
+    "criticalAlert": 400,
+    "skipLink": 500
+  },
+  "safeArea": {
+    "logicalTopPx": 16,
+    "logicalBottomPx": 16,
+    "logicalHorizontalPx": 16,
+    "hudZoneHeightPx": 144,
+    "bottomControlZoneHeightPx": 112,
+    "responsiveReferenceViewports": [
+      { "name": "mobile_compact", "width": 360, "height": 640, "topInsetPx": 12, "bottomInsetPx": 12 },
+      { "name": "mobile_modern", "width": 390, "height": 844, "topInsetPx": 47, "bottomInsetPx": 34 },
+      { "name": "logical_base", "width": 540, "height": 960, "topInsetPx": 16, "bottomInsetPx": 16 },
+      { "name": "reference_hd", "width": 1080, "height": 1920, "topInsetPx": 32, "bottomInsetPx": 32 },
+      { "name": "desktop_wide", "width": 1440, "height": 900, "mode": "centered_9_16_with_neutral_margins" }
+    ]
+  }
+}

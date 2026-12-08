@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="Fresh carrot">
+  <defs>
+    <linearGradient id="carrotBody" x1="20%" y1="15%" x2="85%" y2="85%">
+      <stop offset="0%" stop-color="#ff9d42"/>
+      <stop offset="55%" stop-color="#f26716"/>
+      <stop offset="100%" stop-color="#b83b0a"/>
+    </linearGradient>
+    <linearGradient id="carrotTop" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2b7a2c"/>
+      <stop offset="100%" stop-color="#69c94f"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="122" cy="222" rx="68" ry="12" fill="#3c1006" opacity="0.16"/>
+  <g transform="rotate(38 128 128)">
+    <path d="M128 42 C110 20, 96 14, 88 22 C96 36, 108 46, 124 52 Z" fill="url(#carrotTop)" stroke="#1f5820" stroke-width="3"/>
+    <path d="M128 46 C128 18, 122 8, 128 6 C136 8, 134 22, 132 46 Z" fill="url(#carrotTop)" stroke="#1f5820" stroke-width="3"/>
+    <path d="M132 52 C148 44, 162 34, 168 20 C158 14, 144 22, 128 42 Z" fill="url(#carrotTop)" stroke="#1f5820" stroke-width="3"/>
+    <path d="M98 62 C98 48, 158 48, 158 62 C158 98, 144 196, 128 220 C112 196, 98 98, 98 62 Z" fill="url(#carrotBody)" stroke="#8c2b06" stroke-width="4"/>
+    <path d="M106 86 C116 88, 124 88, 132 86" fill="none" stroke="#8c2b06" stroke-width="3" stroke-linecap="round" opacity="0.45"/>
+    <path d="M122 118 C132 120, 142 119, 149 116" fill="none" stroke="#8c2b06" stroke-width="3" stroke-linecap="round" opacity="0.45"/>
+    <path d="M112 152 C122 154, 130 153, 136 151" fill="none" stroke="#8c2b06" stroke-width="3" stroke-linecap="round" opacity="0.45"/>
+    <path d="M110 72 C109 102, 114 142, 120 176" fill="none" stroke="#ffd29d" stroke-width="6" stroke-linecap="round" opacity="0.45"/>
+  </g>
+</svg>

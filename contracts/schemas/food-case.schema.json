@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "FoodCase",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id", "foodId", "version", "nameKey", "imageAssetId", "ingredientsKey",
+    "preparationKey", "clueKey", "class", "reasonCode", "mode", "correctAction",
+    "explanationKey", "difficulty", "baseRewardId", "audioCueId", "sourceIds",
+    "source", "status", "reviewedAt", "reviewer", "isDemo"
+  ],
+  "properties": {
+    "id": { "type": "string", "pattern": "^case\\.[a-z0-9_]+\\.[a-z0-9_]+$" },
+    "foodId": { "type": "string", "pattern": "^food\\.[a-z0-9_]+$" },
+    "version": { "type": "integer", "minimum": 1 },
+    "nameKey": { "type": "string" },
+    "imageAssetId": { "type": "string" },
+    "ingredientsKey": { "type": "string" },
+    "preparationKey": { "type": "string" },
+    "clueKey": { "type": "string" },
+    "class": { "type": "string", "enum": ["safe_in_scenario", "contains_gluten", "insufficient_info"] },
+    "reasonCode": {
+      "type": "string",
+      "enum": [
+        "natural",
+        "verified_recipe",
+        "verified_label",
+        "gluten_ingredient",
+        "explicit_cross_contact",
+        "missing_info",
+        "conflicting_evidence"
+      ]
+    },
+    "mode": { "type": "string", "enum": ["falling", "verification"] },
+    "correctAction": { "type": "string", "enum": ["collect", "avoid", "verify"] },
+    "explanationKey": { "type": "string" },
+    "difficulty": { "type": "integer", "minimum": 1, "maximum": 5 },
+    "baseRewardId": {
+      "type": "string",
+      "enum": ["reward_simple", "reward_hard", "reward_pura_star", "reward_avoid", "reward_verify", "reward_bonus"]
+    },
+    "audioCueId": { "type": "string" },
+    "sourceIds": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+    "source": { "type": "string" },
+    "status": { "type": "string", "enum": ["draft", "reviewed", "published", "retired"] },
+    "reviewedAt": { "type": ["string", "null"] },
+    "reviewer": { "type": ["string", "null"] },
+    "isDemo": { "type": "boolean" }
+  }
+}

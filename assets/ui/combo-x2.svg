@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 64" width="96" height="64">
+  <rect x="4" y="8" width="88" height="48" rx="24" fill="#FFF4CC" stroke="#A67400" stroke-width="3.5"/>
+  <path d="M18 20 L21 25 L26 27 L21 29 L18 34 L15 29 L10 27 L15 25 Z" fill="#A67400"/>
+  <text x="54" y="42" text-anchor="middle" font-family="Figtree, system-ui, sans-serif" font-size="28" font-weight="800" fill="#4D3400">×2</text>
+</svg>

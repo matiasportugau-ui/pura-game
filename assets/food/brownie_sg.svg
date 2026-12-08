@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="Gluten-free almond brownie">
+  <defs>
+    <linearGradient id="gfBrownieTop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#582c1a"/>
+      <stop offset="100%" stop-color="#35170b"/>
+    </linearGradient>
+    <linearGradient id="gfPlate" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#ead7c5"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="128" cy="196" rx="98" ry="30" fill="url(#gfPlate)" stroke="#9e826d" stroke-width="4"/>
+  <ellipse cx="128" cy="194" rx="74" ry="18" fill="none" stroke="#d4baa4" stroke-width="2"/>
+  <polygon points="58,120 128,84 198,120 128,156" fill="url(#gfBrownieTop)" stroke="#1e0b04" stroke-width="4" stroke-linejoin="round"/>
+  <polygon points="58,120 128,156 128,188 58,152" fill="#421d0e" stroke="#1e0b04" stroke-width="4" stroke-linejoin="round"/>
+  <polygon points="198,120 128,156 128,188 198,152" fill="#2d1207" stroke="#1e0b04" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M92 122 C108 112, 124 114, 134 124 C146 116, 162 118, 174 126" fill="none" stroke="#260e05" stroke-width="5" stroke-linecap="round"/>
+  <ellipse cx="114" cy="108" rx="10" ry="6" transform="rotate(-15 114 108)" fill="#f3dcb8" stroke="#9e7442" stroke-width="2"/>
+  <ellipse cx="144" cy="116" rx="10" ry="6" transform="rotate(20 144 116)" fill="#f3dcb8" stroke="#9e7442" stroke-width="2"/>
+  <circle cx="192" cy="74" r="20" fill="#2b8532" stroke="#ffffff" stroke-width="3.5"/>
+  <path d="M182 74 L189 81 L203 66" fill="none" stroke="#ffffff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

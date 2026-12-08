@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="Wheat-thickened sauce boat">
+  <defs>
+    <linearGradient id="sauceBoat" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#ded6ce"/>
+    </linearGradient>
+    <linearGradient id="sauceCream" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f7dfb3"/>
+      <stop offset="100%" stop-color="#dfa95d"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="128" cy="206" rx="84" ry="14" fill="#3c1006" opacity="0.16"/>
+  <path d="M186 116 C214 112, 224 134, 206 150 C196 158, 184 156, 178 148" fill="none" stroke="#b9aba0" stroke-width="10" stroke-linecap="round"/>
+  <path d="M34 114 C56 106, 78 106, 98 110 L182 110 C186 148, 162 184, 118 184 C74 184, 46 154, 34 114 Z" fill="url(#sauceBoat)" stroke="#7a685b" stroke-width="4" stroke-linejoin="round"/>
+  <ellipse cx="116" cy="112" rx="64" ry="16" fill="url(#sauceCream)" stroke="#a37033" stroke-width="3"/>
+  <path d="M40 116 C42 132, 40 144, 46 154 C52 146, 52 130, 56 120 Z" fill="#e5b46b" stroke="#a37033" stroke-width="2.5"/>
+  <rect x="78" y="182" width="76" height="14" rx="7" fill="#d3c8be" stroke="#7a685b" stroke-width="3.5"/>
+  <path d="M104 82 C100 68, 110 58, 106 44" fill="none" stroke="#c89f68" stroke-width="4" stroke-linecap="round" opacity="0.7"/>
+  <path d="M132 82 C128 68, 138 58, 134 44" fill="none" stroke="#c89f68" stroke-width="4" stroke-linecap="round" opacity="0.7"/>
+</svg>

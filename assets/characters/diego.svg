@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <ellipse cx="128" cy="232" rx="56" ry="10" fill="#300A03" fill-opacity="0.16"/>
+  <g stroke="#300A03" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Legs -->
+    <rect x="100" y="182" width="20" height="40" rx="8" fill="#2E2623"/>
+    <rect x="136" y="182" width="20" height="40" rx="8" fill="#2E2623"/>
+    <ellipse cx="109" cy="224" rx="14" ry="7" fill="#080808"/>
+    <ellipse cx="147" cy="224" rx="14" ry="7" fill="#080808"/>
+    <!-- Chef jacket -->
+    <path d="M84 118 Q128 110 172 118 L174 188 Q128 194 82 188 Z" fill="#FFFFFF"/>
+    <path d="M116 116 L140 116 L136 130 L120 130 Z" fill="#781808"/>
+    <circle cx="122" cy="144" r="3" fill="#781808"/>
+    <circle cx="122" cy="160" r="3" fill="#781808"/>
+    <path d="M96 164 L160 164 L164 196 Q128 202 92 196 Z" fill="#F8E8D8"/>
+    <!-- Arms & wooden spatula -->
+    <path d="M86 126 Q68 144 82 164" fill="none" stroke="#FFFFFF" stroke-width="14"/>
+    <path d="M86 126 Q68 144 82 164" fill="none" stroke="#300A03" stroke-width="3"/>
+    <circle cx="84" cy="166" r="8" fill="#ECC19C"/>
+    <path d="M170 126 Q192 142 182 118" fill="none" stroke="#FFFFFF" stroke-width="14"/>
+    <path d="M170 126 Q192 142 182 118" fill="none" stroke="#300A03" stroke-width="3"/>
+    <rect x="179" y="76" width="8" height="44" rx="3" fill="#C9966B"/>
+    <rect x="174" y="64" width="18" height="16" rx="4" fill="#E2B991"/>
+    <circle cx="182" cy="116" r="8" fill="#ECC19C"/>
+    <!-- Neck & head -->
+    <rect x="118" y="102" width="20" height="16" rx="6" fill="#ECC19C"/>
+    <circle cx="128" cy="76" r="34" fill="#ECC19C"/>
+    <!-- Chef toque -->
+    <path d="M98 52 C92 30 116 20 128 24 C140 20 164 30 158 52 Z" fill="#FFFFFF"/>
+    <rect x="98" y="48" width="60" height="12" rx="4" fill="#F8E8D8"/>
+    <!-- Face -->
+    <circle cx="116" cy="78" r="3.6" fill="#080808"/>
+    <circle cx="140" cy="78" r="3.6" fill="#080808"/>
+    <path d="M110 68 Q116 64 122 68" fill="none"/>
+    <path d="M134 68 Q140 64 146 68" fill="none"/>
+    <path d="M116 92 Q128 100 140 92" fill="none"/>
+  </g>
+</svg>

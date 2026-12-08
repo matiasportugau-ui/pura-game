@@ -1,0 +1,201 @@
+[
+  {
+    "id": "food.manzana",
+    "kind": "generic",
+    "category": "fruta",
+    "nameKey": "food.manzana.name",
+    "market": "UY",
+    "sourceIds": ["src.guideline.natural_gf_foods", "src.scenario.e1_uncertainty_contrast"],
+    "identityStatus": "confirmed",
+    "imageAssetId": "food.manzana.sprite"
+  },
+  {
+    "id": "food.zanahoria",
+    "kind": "generic",
+    "category": "verdura",
+    "nameKey": "food.zanahoria.name",
+    "market": "UY",
+    "sourceIds": ["src.guideline.natural_gf_foods", "src.scenario.e1_uncertainty_contrast"],
+    "identityStatus": "confirmed",
+    "imageAssetId": "food.zanahoria.sprite"
+  },
+  {
+    "id": "food.arroz",
+    "kind": "generic",
+    "category": "cereal",
+    "nameKey": "food.arroz.name",
+    "market": "UY",
+    "sourceIds": ["src.guideline.natural_gf_foods", "src.scenario.e1_uncertainty_contrast"],
+    "identityStatus": "confirmed",
+    "imageAssetId": "food.arroz.sprite",
+    "variant": "coccion_limpia_en_olla_exclusiva"
+  },
+  {
+    "id": "food.pan_trigo",
+    "kind": "generic",
+    "category": "panificado",
+    "nameKey": "food.pan_trigo.name",
+    "market": "UY",
+    "sourceIds": ["src.guideline.gluten_cereals_cross_contact", "src.scenario.e1_uncertainty_contrast"],
+    "identityStatus": "confirmed",
+    "imageAssetId": "food.pan_trigo.sprite"
+  },
+  {
+    "id": "food.empanada_trigo",
+    "kind": "generic",
+    "category": "comida_preparada",
+    "nameKey": "food.empanada_trigo.name",
+    "market": "UY",
+    "sourceIds": ["src.guideline.gluten_cereals_cross_contact", "src.scenario.e1_uncertainty_contrast"],
+    "identityStatus": "confirmed",
+    "imageAssetId": "food.empanada_trigo.sprite",
+    "variant": "masa_tradicional_harina_trigo"
+  },
+  {
+    "id": "food.brownie_trigo",
+    "kind": "generic",
+    "category": "pasteleria",
+    "nameKey": "food.brownie_trigo.name",
+    "market": "UY",
+    "sourceIds": ["src.guideline.gluten_cereals_cross_contact", "src.scenario.e1_uncertainty_contrast"],
+    "identityStatus": "confirmed",
+    "imageAssetId": "food.brownie_trigo.sprite",
+    "variant": "receta_clasica_harina_trigo"
+  },
+  {
+    "id": "food.brownie_sg",
+    "kind": "generic",
+    "category": "pasteleria",
+    "nameKey": "food.brownie_sg.name",
+    "market": "UY",
+    "sourceIds": ["src.scenario.e1_uncertainty_contrast"],
+    "identityStatus": "draft",
+    "imageAssetId": "food.brownie_sg.sprite",
+    "variant": "receta_sin_gluten_verificada_demo"
+  },
+  {
+    "id": "food.alfajor_sin_datos",
+    "kind": "generic",
+    "category": "pasteleria",
+    "nameKey": "food.alfajor_sin_datos.name",
+    "market": "UY",
+    "sourceIds": ["src.scenario.e1_uncertainty_contrast"],
+    "identityStatus": "draft",
+    "imageAssetId": "food.alfajor_sin_datos.sprite",
+    "variant": "sin_datos_de_elaboracion"
+  },
+  {
+    "id": "food.salsa_trigo",
+    "kind": "generic",
+    "category": "salsa",
+    "nameKey": "food.salsa_trigo.name",
+    "market": "UY",
+    "sourceIds": ["src.guideline.gluten_cereals_cross_contact", "src.scenario.e1_uncertainty_contrast"],
+    "identityStatus": "confirmed",
+    "imageAssetId": "food.salsa_trigo.sprite",
+    "variant": "espesada_con_harina_de_trigo"
+  },
+  {
+    "id": "food.papas_aceite_compartido",
+    "kind": "generic",
+    "category": "guarnicion",
+    "nameKey": "food.papas_aceite_compartido.name",
+    "market": "UY",
+    "sourceIds": ["src.guideline.gluten_cereals_cross_contact", "src.scenario.e1_uncertainty_contrast"],
+    "identityStatus": "draft",
+    "imageAssetId": "food.papas_aceite_compartido.sprite",
+    "variant": "fritura_en_aceite_compartido"
+  },
+  {
+    "id": "food.envasado_sin_etiqueta",
+    "kind": "market_sku",
+    "category": "envasado",
+    "nameKey": "food.envasado_sin_etiqueta.name",
+    "market": "UY",
+    "sourceIds": ["src.scenario.e1_uncertainty_contrast"],
+    "identityStatus": "draft",
+    "imageAssetId": "food.envasado_sin_etiqueta.sprite",
+    "brand": "Demo Generico",
+    "variant": "envase_sin_rotulo_ni_ingredientes"
+  },
+  {
+    "id": "food.plato_estrella_pura",
+    "kind": "pura_dish",
+    "category": "pasteleria",
+    "nameKey": "food.plato_estrella_pura.name",
+    "market": "UY",
+    "sourceIds": ["src.pura.catalog_whatsapp_ref", "src.scenario.e1_uncertainty_contrast"],
+    "identityStatus": "draft",
+    "imageAssetId": "food.plato_estrella_pura.sprite",
+    "brand": "PURA",
+    "variant": "demo_torta_brownie_caju_frutos_rojos"
+  },
+  {
+    "id": "food.maiz_choclo",
+    "kind": "generic",
+    "category": "cereal",
+    "nameKey": "food.maiz_choclo.name",
+    "market": "UY",
+    "sourceIds": ["src.guideline.natural_gf_foods", "src.scenario.e1_uncertainty_contrast"],
+    "identityStatus": "confirmed",
+    "imageAssetId": "food.maiz_choclo.sprite"
+  },
+  {
+    "id": "food.polenta_certificada",
+    "kind": "market_sku",
+    "category": "cereal",
+    "nameKey": "food.polenta_certificada.name",
+    "market": "UY",
+    "sourceIds": ["src.label.demo_polenta_uy", "src.guideline.natural_gf_foods"],
+    "identityStatus": "draft",
+    "imageAssetId": "food.polenta_certificada.sprite",
+    "brand": "Demo Mercado UY",
+    "variant": "harina_de_maiz_rotulo_verificado_demo"
+  },
+  {
+    "id": "food.milanesa_trigo",
+    "kind": "generic",
+    "category": "comida_preparada",
+    "nameKey": "food.milanesa_trigo.name",
+    "market": "UY",
+    "sourceIds": ["src.guideline.gluten_cereals_cross_contact", "src.scenario.e1_uncertainty_contrast"],
+    "identityStatus": "confirmed",
+    "imageAssetId": "food.milanesa_trigo.sprite",
+    "variant": "empanada_con_pan_rallado_de_trigo"
+  },
+  {
+    "id": "food.carrot_cake_pura_demo",
+    "kind": "pura_dish",
+    "category": "pasteleria",
+    "nameKey": "food.carrot_cake_pura_demo.name",
+    "market": "UY",
+    "sourceIds": ["src.pura.catalog_whatsapp_ref", "src.scenario.e1_uncertainty_contrast"],
+    "identityStatus": "draft",
+    "imageAssetId": "food.carrot_cake_pura_demo.sprite",
+    "brand": "PURA",
+    "variant": "demo_carrot_cake_frosting_caju"
+  },
+  {
+    "id": "food.empanada_sg_demo",
+    "kind": "generic",
+    "category": "comida_preparada",
+    "nameKey": "food.empanada_sg_demo.name",
+    "market": "UY",
+    "sourceIds": ["src.scenario.e1_uncertainty_contrast"],
+    "identityStatus": "draft",
+    "imageAssetId": "food.empanada_sg_demo.sprite",
+    "variant": "receta_sin_gluten_horno_exclusivo_demo"
+  },
+  {
+    "id": "food.snacks_sin_rotulo",
+    "kind": "market_sku",
+    "category": "snack",
+    "nameKey": "food.snacks_sin_rotulo.name",
+    "market": "UY",
+    "sourceIds": ["src.scenario.e1_uncertainty_contrast"],
+    "identityStatus": "draft",
+    "imageAssetId": "food.snacks_sin_rotulo.sprite",
+    "brand": "Demo Generico",
+    "variant": "evidencia_contradictoria_en_punto_de_venta"
+  }
+]

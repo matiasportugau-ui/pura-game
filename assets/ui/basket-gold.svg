@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <circle cx="64" cy="66" r="56" fill="#FFF4CC" fill-opacity="0.72"/>
+  <!-- Golden sparkles -->
+  <g fill="#D4A13B">
+    <path d="M24 34 L27 42 L35 45 L27 48 L24 56 L21 48 L13 45 L21 42 Z"/>
+    <path d="M104 30 L106 36 L112 38 L106 40 L104 46 L102 40 L96 38 L102 36 Z"/>
+  </g>
+  <g stroke="#5E1306" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Handle -->
+    <path d="M34 58 C34 22 94 22 94 58" fill="none" stroke="#A67400" stroke-width="8"/>
+    <path d="M34 58 C34 22 94 22 94 58" fill="none" stroke="#5E1306" stroke-width="2.5"/>
+    <!-- Pastries / stars inside basket -->
+    <circle cx="48" cy="54" r="12" fill="#F8E8D8"/>
+    <circle cx="80" cy="54" r="12" fill="#F8E8D8"/>
+    <path d="M64 36 L69 48 L82 49 L72 57 L75 70 L64 63 L53 70 L56 57 L46 49 L59 48 Z" fill="#D4A13B"/>
+    <!-- Woven golden basket body -->
+    <path d="M22 60 L106 60 L94 102 C92 108 86 110 64 110 C42 110 36 108 34 102 Z" fill="#E6B84C"/>
+    <rect x="18" y="56" width="92" height="12" rx="6" fill="#D4A13B"/>
+    <!-- Weave lines -->
+    <line x1="32" y1="80" x2="96" y2="80" stroke="#781808" stroke-width="2" stroke-opacity="0.5"/>
+    <line x1="36" y1="94" x2="92" y2="94" stroke="#781808" stroke-width="2" stroke-opacity="0.5"/>
+    <line x1="48" y1="68" x2="50" y2="108" stroke="#781808" stroke-width="2" stroke-opacity="0.45"/>
+    <line x1="64" y1="68" x2="64" y2="110" stroke="#781808" stroke-width="2" stroke-opacity="0.45"/>
+    <line x1="80" y1="68" x2="78" y2="108" stroke="#781808" stroke-width="2" stroke-opacity="0.45"/>
+  </g>
+</svg>

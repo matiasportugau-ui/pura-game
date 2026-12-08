@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AssetManifest",
+  "type": "object",
+  "required": ["version", "entries"],
+  "properties": {
+    "version": { "type": "string" },
+    "entries": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "type", "path", "version", "mime", "bytes", "sha256", "sourceRefs", "license", "rightsStatus", "status", "fallbackId", "replaceable"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9_.]+$" },
+          "type": { "type": "string", "enum": ["brand", "background", "character", "food", "ui", "audio"] },
+          "path": { "type": "string" },
+          "version": { "type": "string" },
+          "mime": { "type": "string" },
+          "bytes": { "type": "integer", "minimum": 1 },
+          "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+          "width": { "type": "integer", "minimum": 1 },
+          "height": { "type": "integer", "minimum": 1 },
+          "pivot": {
+            "type": "object",
+            "required": ["x", "y"],
+            "properties": {
+              "x": { "type": "number", "minimum": 0, "maximum": 1 },
+              "y": { "type": "number", "minimum": 0, "maximum": 1 }
+            }
+          },
+          "durationMs": { "type": "integer", "minimum": 0 },
+          "sourceRefs": { "type": "array", "items": { "type": "string" } },
+          "license": { "type": "string" },
+          "rightsStatus": { "type": "string", "enum": ["approved", "pending", "placeholder"] },
+          "status": { "type": "string", "enum": ["ready", "draft"] },
+          "fallbackId": { "type": "string" },
+          "replaceable": { "type": "boolean" }
+        }
+      }
+    }
+  }
+}

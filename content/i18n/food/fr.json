@@ -1,0 +1,110 @@
+{
+  "food.manzana.name": "Pomme fraîche",
+  "food.zanahoria.name": "Carotte fraîche",
+  "food.arroz.name": "Riz blanc cuit",
+  "food.pan_trigo.name": "Pain de blé",
+  "food.empanada_trigo.name": "Empanada traditionnelle",
+  "food.brownie_trigo.name": "Brownie classique (au blé)",
+  "food.brownie_sg.name": "Brownie sans gluten (recette vérifiée)",
+  "food.alfajor_sin_datos.name": "Alfajor sans données",
+  "food.salsa_trigo.name": "Sauce épaissie au blé",
+  "food.papas_aceite_compartido.name": "Frites cuites dans une huile partagée",
+  "food.envasado_sin_etiqueta.name": "Produit emballé sans étiquette",
+  "food.plato_estrella_pura.name": "Gâteau brownie PURA (démo)",
+  "food.maiz_choclo.name": "Maïs doux frais",
+  "food.polenta_certificada.name": "Polenta étiquetée sans gluten",
+  "food.milanesa_trigo.name": "Milanesa panée au blé",
+  "food.carrot_cake_pura_demo.name": "Carrot Cake PURA (démo)",
+  "food.empanada_sg_demo.name": "Empanada sans gluten (scénario vérifié)",
+  "food.snacks_sin_rotulo.name": "Snacks à informations contradictoires",
+
+  "case.manzana.natural.ingredients": "Pomme fraîche entière, sans additifs.",
+  "case.manzana.natural.preparation": "Lavée à l'eau propre sur un plan de travail sans farine.",
+  "case.manzana.natural.clue": "Fruit frais entier, lavé et sans nappage.",
+  "case.manzana.natural.explanation": "Les fruits frais entiers sont naturellement sans gluten. Lavés dans une zone propre, ils sont sûrs dans ce scénario.",
+
+  "case.zanahoria.natural.ingredients": "Carotte fraîche entière, sans assaisonnement.",
+  "case.zanahoria.natural.preparation": "Lavée et épluchée avec un ustensile propre, loin des farines.",
+  "case.zanahoria.natural.clue": "Légume frais entier, sans panure ni sauce.",
+  "case.zanahoria.natural.explanation": "Les légumes frais non transformés sont naturellement sans gluten et restent sûrs sur une surface propre.",
+
+  "case.arroz.coccion_limpia.ingredients": "Riz blanc, eau et sel.",
+  "case.arroz.coccion_limpia.preparation": "Cuit dans une casserole propre et dédiée, sans bouillon au blé ni ustensile partagé.",
+  "case.arroz.coccion_limpia.clue": "Uniquement du riz, de l'eau et du sel dans une casserole dédiée.",
+  "case.arroz.coccion_limpia.explanation": "Le riz est naturellement sans gluten. Utiliser une casserole, de l'eau et des ustensiles propres évite tout contact croisé.",
+
+  "case.pan_trigo.gluten.ingredients": "Farine de blé, eau, levure boulangère et sel.",
+  "case.pan_trigo.gluten.preparation": "Pain de boulangerie traditionnel à la farine de blé.",
+  "case.pan_trigo.gluten.clue": "Préparé principalement avec de la farine de blé.",
+  "case.pan_trigo.gluten.explanation": "Le blé contient du gluten. C'est un aliment courant pour beaucoup de personnes, mais il faut l'éviter ici car il apporte du gluten.",
+
+  "case.empanada.wheat_recipe.ingredients": "Pâte à la farine de blé et garniture de viande assaisonnée.",
+  "case.empanada.wheat_recipe.preparation": "Façonnée avec une pâte de blé et cuite sur une plaque commune.",
+  "case.empanada.wheat_recipe.clue": "Pâte traditionnelle préparée avec de la farine de blé.",
+  "case.empanada.wheat_recipe.explanation": "Même avec une garniture simple, la pâte traditionnelle contient de la farine de blé et donc du gluten.",
+
+  "case.brownie.wheat_recipe.ingredients": "Chocolat, beurre, sucre, œufs, noix et farine de blé.",
+  "case.brownie.wheat_recipe.preparation": "Cuit en pâtisserie conventionnelle avec de la farine de blé.",
+  "case.brownie.wheat_recipe.clue": "Recette classique de pâtisserie incluant de la farine de blé.",
+  "case.brownie.wheat_recipe.explanation": "Un même dessert peut exister avec ou sans blé. Cette version classique contient de la farine de blé, donc du gluten.",
+
+  "case.brownie.verified_gf_recipe.ingredients": "Chocolat noir certifié sans gluten, poudre d'amandes, œufs, cacao et noix.",
+  "case.brownie.verified_gf_recipe.preparation": "Préparé sur un plan désinfecté avec des ustensiles dédiés et des moules propres.",
+  "case.brownie.verified_gf_recipe.clue": "Recette vérifiée à la poudre d'amandes avec plan de travail propre.",
+  "case.brownie.verified_gf_recipe.explanation": "En remplaçant le blé par de la poudre d'amandes et en assurant une préparation propre, ce scénario est sûr.",
+
+  "case.alfajor.missing_info.ingredients": "Biscuits foncés et garniture sucrée ; liste complète d'ingrédients non fournie.",
+  "case.alfajor.missing_info.preparation": "Servi en vrac sur un plateau sans emballage ni fiche de fabrication.",
+  "case.alfajor.missing_info.clue": "Sans emballage ni précision sur les farines ou le lieu de préparation.",
+  "case.alfajor.missing_info.explanation": "À l'œil nu, il est impossible de distinguer la farine de blé d'une farine sans gluten. Sans données, vérifier est le bon réflexe.",
+
+  "case.salsa.wheat_thickener.ingredients": "Bouillon de légumes, lait ou crème, épices et farine de blé pour épaissir.",
+  "case.salsa.wheat_thickener.preparation": "Mijotée avec un roux à la farine de blé.",
+  "case.salsa.wheat_thickener.clue": "Sauce liée avec de la farine de blé.",
+  "case.salsa.wheat_thickener.explanation": "De nombreuses sauces simples utilisent de la farine de blé comme liant. La présence de blé confirme le gluten.",
+
+  "case.papas.shared_oil_cross_contact.ingredients": "Pommes de terre coupées, huile végétale et sel.",
+  "case.papas.shared_oil_cross_contact.preparation": "Frites dans la même huile que des escalopes panées au blé quelques minutes plus tôt.",
+  "case.papas.shared_oil_cross_contact.clue": "Pommes de terre nature frites dans une huile partagée avec de la panure de blé.",
+  "case.papas.shared_oil_cross_contact.explanation": "La pomme de terre est naturellement sans gluten, mais l'huile partagée avec de la chapelure de blé crée un contact croisé explicite.",
+
+  "case.envasado.missing_label.ingredients": "Mélange sec en sachet transparent sans liste d'ingrédients visible.",
+  "case.envasado.missing_label.preparation": "Reconditionné sans étiquette complète, ni numéro de lot ni mention d'allergènes.",
+  "case.envasado.missing_label.clue": "Sachet fermé sans liste d'ingrédients ni mention sans gluten.",
+  "case.envasado.missing_label.explanation": "Un emballage sans étiquette complète ne fournit aucune garantie sur le contenu ni sur les traces possibles. Vérifier est prudent.",
+
+  "case.plato_estrella.pura_demo.ingredients": "Cacao, farine d'amandes, crème de noix de cajou et fruits rouges (recette démo).",
+  "case.plato_estrella.pura_demo.preparation": "Scénario démonstratif inspiré de la carte PURA, soumis à validation formelle en cuisine.",
+  "case.plato_estrella.pura_demo.clue": "Proposition démo PURA sans farine de blé ni produits laitiers dans ce scénario.",
+  "case.plato_estrella.pura_demo.explanation": "Illustre un scénario démonstratif sans gluten aux ingrédients vérifiés. Ce n'est ni un avis médical ni une certification officielle.",
+
+  "case.maiz.natural.ingredients": "Grains de maïs doux frais entiers, sans additifs.",
+  "case.maiz.natural.preparation": "Bouilli dans de l'eau propre dans une casserole dédiée.",
+  "case.maiz.natural.clue": "Céréale entière naturelle cuite à l'eau propre.",
+  "case.maiz.natural.explanation": "Le maïs entier est naturellement sans gluten. Cuit dans une eau et une casserole propres, il reste sûr ici.",
+
+  "case.polenta.verified_label.ingredients": "Semoule de maïs emballée portant une mention lisible « Sans gluten ».",
+  "case.polenta.verified_label.preparation": "Paquet scellé d'origine préparé dans une casserole propre avec de l'eau.",
+  "case.polenta.verified_label.clue": "Paquet scellé avec étiquette « Sans gluten » lisible et sans avertissement de traces.",
+  "case.polenta.verified_label.explanation": "Même si le maïs est naturellement sans gluten, la mouture peut partager des lignes. L'étiquette vérifiée sécurise ce scénario.",
+
+  "case.milanesa.wheat_breadcrumbs.ingredients": "Viande, œuf, assaisonnement et panure de chapelure de blé.",
+  "case.milanesa.wheat_breadcrumbs.preparation": "Panée avec de la chapelure de blé traditionnelle et cuite au four.",
+  "case.milanesa.wheat_breadcrumbs.clue": "Panure classique à base de chapelure de blé.",
+  "case.milanesa.wheat_breadcrumbs.explanation": "La chapelure ordinaire provient du pain de blé et apporte du gluten au plat, même si le cœur est de la viande.",
+
+  "case.carrot_cake.pura_demo.ingredients": "Carotte, noix, épices, farines sans gluten et glaçage aux noix de cajou (démo).",
+  "case.carrot_cake.pura_demo.preparation": "Scénario démonstratif inspiré de la carte PURA, en attente de validation humaine.",
+  "case.carrot_cake.pura_demo.clue": "Recette démo PURA sans blé avec glaçage aux noix de cajou dans ce scénario.",
+  "case.carrot_cake.pura_demo.explanation": "Exemple démonstratif de pâtisserie sans gluten aux ingrédients déclarés. Figurer au menu n'équivaut pas à une certification.",
+
+  "case.empanada.verified_gf_recipe.ingredients": "Pâte à la fécule de manioc et farine de riz certifiées sans gluten, garnie de légumes.",
+  "case.empanada.verified_gf_recipe.preparation": "Façonnée sur un plan propre séparé et cuite sur une plaque dédiée sans contact avec du blé.",
+  "case.empanada.verified_gf_recipe.clue": "Farines sans gluten confirmées et plaque de cuisson dédiée.",
+  "case.empanada.verified_gf_recipe.explanation": "Lorsque la recette sans gluten et la cuisson sur plaque dédiée sont confirmées, le scénario est sûr.",
+
+  "case.snacks.conflicting_evidence.ingredients": "Bouchées croquantes au maïs assaisonnées ; l'affiche indique « sans blé » tandis que le sachet mentionne une présence possible de céréales avec gluten.",
+  "case.snacks.conflicting_evidence.preparation": "Présenté près de biscuits au blé avec des indications contradictoires.",
+  "case.snacks.conflicting_evidence.clue": "L'affichage en rayon contredit l'avertissement imprimé sur le sachet.",
+  "case.snacks.conflicting_evidence.explanation": "Lorsque deux sources se contredisent, il ne faut jamais deviner. Vérifier ou écarter protège sans pénaliser la prudence."
+}

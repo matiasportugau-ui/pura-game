@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <ellipse cx="128" cy="232" rx="52" ry="10" fill="#300A03" fill-opacity="0.16"/>
+  <g stroke="#300A03" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Legs -->
+    <rect x="104" y="182" width="17" height="40" rx="8" fill="#2E2623"/>
+    <rect x="135" y="182" width="17" height="40" rx="8" fill="#2E2623"/>
+    <ellipse cx="111" cy="224" rx="13" ry="7" fill="#080808"/>
+    <ellipse cx="145" cy="224" rx="13" ry="7" fill="#080808"/>
+    <!-- Cream blouse + burgundy guardian blazer/vest -->
+    <path d="M90 120 Q128 112 166 120 L170 188 Q128 194 86 188 Z" fill="#F8E8D8"/>
+    <path d="M90 120 L118 120 L122 190 L88 188 Z" fill="#781808"/>
+    <path d="M166 120 L138 120 L134 190 L168 188 Z" fill="#781808"/>
+    <!-- Arms (one hand on hip, one holding clipboard) -->
+    <path d="M90 128 Q68 148 86 168" fill="none" stroke="#781808" stroke-width="13"/>
+    <path d="M90 128 Q68 148 86 168" fill="none" stroke="#300A03" stroke-width="3"/>
+    <circle cx="88" cy="170" r="8" fill="#F2C7A5"/>
+    <path d="M166 128 Q186 144 176 164" fill="none" stroke="#781808" stroke-width="13"/>
+    <path d="M166 128 Q186 144 176 164" fill="none" stroke="#300A03" stroke-width="3"/>
+    <rect x="166" y="142" width="26" height="34" rx="4" fill="#FFFFFF"/>
+    <rect x="173" y="138" width="12" height="6" rx="2" fill="#781808"/>
+    <line x1="172" y1="154" x2="186" y2="154" stroke="#781808" stroke-width="2.5"/>
+    <line x1="172" y1="162" x2="184" y2="162" stroke="#6B6B6B" stroke-width="2"/>
+    <circle cx="172" cy="166" r="7.5" fill="#F2C7A5"/>
+    <!-- Hair back -->
+    <path d="M90 72 C88 38 168 38 166 72 L168 112 Q128 118 88 112 Z" fill="#3D1E14"/>
+    <!-- Neck & head -->
+    <rect x="119" y="102" width="18" height="18" rx="6" fill="#F2C7A5"/>
+    <circle cx="128" cy="76" r="33" fill="#F2C7A5"/>
+    <!-- Hair bangs -->
+    <path d="M94 68 C102 42 154 42 162 68 C144 54 114 54 94 68 Z" fill="#3D1E14"/>
+    <!-- Watchful kind face -->
+    <circle cx="116" cy="76" r="3.6" fill="#080808"/>
+    <circle cx="140" cy="76" r="3.6" fill="#080808"/>
+    <path d="M110 64 Q116 61 122 65" fill="none"/>
+    <path d="M134 66 Q140 60 146 64" fill="none"/>
+    <path d="M118 90 Q128 96 138 89" fill="none"/>
+  </g>
+</svg>

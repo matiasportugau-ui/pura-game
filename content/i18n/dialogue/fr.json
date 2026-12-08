@@ -1,0 +1,183 @@
+{
+  "locale": "fr",
+  "version": "1.0.0",
+  "groups": {
+    "streak.3": [
+      "Bien joué !",
+      "Bon début !",
+      "On garde le cap !",
+      "Quel rythme !"
+    ],
+    "streak.5": [
+      "Pure série !",
+      "Quelle lancée !",
+      "Très prometteur !",
+      "Inarrêtable !"
+    ],
+    "streak.10": [
+      "On farme de l'aura en grand !",
+      "Aura au sommet !",
+      "Dix sur dix !",
+      "L'aura crève le plafond !",
+      "Quel niveau de jeu !",
+      "Mode légende en approche !"
+    ],
+    "streak.15": [
+      "Maîtrise totale !",
+      "Niveau supérieur !",
+      "Précision parfaite !",
+      "As du sans gluten !",
+      "On change de dimension !"
+    ],
+    "streak.20": [
+      "Légende PURA !",
+      "Aura infinie !",
+      "Niveau légendaire !",
+      "Une partie mémorable !",
+      "Pour l'histoire !",
+      "Purement épique !"
+    ],
+    "capture.correct": [
+      "Bien vu !",
+      "Excellent choix !",
+      "C'est comme ça qu'on joue !",
+      "Beau point marqué !"
+    ],
+    "capture.error": [
+      "Oups !",
+      "Attention à celui-là !",
+      "Presque !",
+      "On relance la série !"
+    ],
+    "avoid.gluten": [
+      "Bonne décision !",
+      "Gluten esquivé !",
+      "Quels réflexes !",
+      "Juste à temps !"
+    ],
+    "aura.low": [
+      "Besoin de renforts !",
+      "Il reste encore du temps !",
+      "Allons récupérer de l'aura !",
+      "L'aura réclame des renforts !"
+    ],
+    "aura.recovered": [
+      "Aura récupérée !",
+      "De retour en piste !",
+      "Quelle remontée !",
+      "Plus d'aura, plus de jeu !"
+    ],
+    "food.pura": [
+      "Un pur délice !",
+      "Tout droit de notre cuisine !",
+      "Récompense spéciale !",
+      "Superbe prise !"
+    ],
+    "food.uncertain": [
+      "Mieux vaut vérifier.",
+      "L'apparence ne suffit pas.",
+      "Regardez les ingrédients.",
+      "Il manquait des informations ici."
+    ],
+    "verify.correct": [
+      "Mystère résolu !",
+      "Excellente déduction !",
+      "Savoir débloqué !",
+      "Indice bien interprété !"
+    ],
+    "verify.incorrect": [
+      "Relisons l'indice.",
+      "Vérifiez la préparation.",
+      "Regardons les données disponibles.",
+      "La clé est dans les détails."
+    ],
+    "power.pura": [
+      "Pouvoir PURA activé !",
+      "Contrôle total !",
+      "Le temps joue en votre faveur !",
+      "Mode PURA en action !"
+    ],
+    "martin.trip": [
+      "Tout sous contrôle ! Enfin… presque.",
+      "Ce n'était pas au menu !",
+      "Alerte plateau !",
+      "La gravité frappe encore !",
+      "Service aérien de Martín !",
+      "Sauvez les assiettes !"
+    ],
+    "caroina.warning": [
+      "Avez-vous vérifié les ingrédients ?",
+      "Voyons voir… vérifions ça.",
+      "Les apparences sont trompeuses.",
+      "La recette compte, la cuisine aussi !",
+      "Une seconde… quelque chose cloche ici.",
+      "Moins de hâte, plus d'attention."
+    ],
+    "caroina.call": [
+      "Diego, urgence en cuisine !",
+      "Diego ! Il nous faut des renforts !",
+      "Activation du protocole PURA !",
+      "Diego, à toi de sauver la partie !",
+      "Envoie ce plat signature !"
+    ],
+    "diego.rescue": [
+      "La cuisine à la rescousse !",
+      "Un plat spécial en préparation !",
+      "Renforts tout juste dressés !",
+      "Que la partie continue !",
+      "Spécialité de la maison !",
+      "Ce n'est pas encore fini !"
+    ],
+    "emma.miracle": [
+      "Le miracle d'Emma !",
+      "Pluie de bonheur !",
+      "Magie dorée !",
+      "Une surprise en or !",
+      "Instant magique !",
+      "Emma porte chance !"
+    ],
+    "delivery.start": [
+      "La livraison arrive !",
+      "Pluie de commandes !",
+      "Effervescence en cuisine !",
+      "Des commandes de tous les côtés !",
+      "Ne laissez échapper aucun plat !"
+    ],
+    "delivery.end": [
+      "Commandes en route !",
+      "Service terminé !",
+      "Quelle cadence !",
+      "Retour en cuisine !"
+    ],
+    "round.new_record": [
+      "Record pulvérisé !",
+      "Nouveau record personnel !",
+      "Moment historique !",
+      "Quel score !"
+    ],
+    "round.complete": [
+      "Pure gloire !",
+      "Quelle belle partie !",
+      "Objectif atteint !",
+      "Performance spectaculaire !"
+    ],
+    "round.end_aura": [
+      "On remet ça !",
+      "Place à la revanche !",
+      "Il reste encore de l'aura à gagner !",
+      "Nouvel essai, nouveau record !"
+    ],
+    "progress.unlock": [
+      "Surprise débloquée !",
+      "Nouvelle récompense !",
+      "Du nouveau dans la collection !",
+      "La collection s'agrandit !"
+    ],
+    "session.return": [
+      "Quel plaisir de se retrouver !",
+      "De retour dans l'action !",
+      "La cuisine vous attend !",
+      "Encore une manche de PURA !"
+    ]
+  }
+}

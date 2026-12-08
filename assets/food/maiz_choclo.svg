@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="Fresh sweet corn cob">
+  <defs>
+    <linearGradient id="cornGold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffe066"/>
+      <stop offset="55%" stop-color="#f5b82e"/>
+      <stop offset="100%" stop-color="#c98816"/>
+    </linearGradient>
+    <linearGradient id="cornHusk" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6cc955"/>
+      <stop offset="100%" stop-color="#2c7a32"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="128" cy="218" rx="68" ry="13" fill="#3c1006" opacity="0.16"/>
+  <g transform="rotate(24 128 128)">
+    <ellipse cx="128" cy="110" rx="34" ry="74" fill="url(#cornGold)" stroke="#9e680c" stroke-width="4"/>
+    <g stroke="#b87b12" stroke-width="2" opacity="0.55">
+      <line x1="112" y1="48" x2="112" y2="170"/>
+      <line x1="128" y1="40" x2="128" y2="176"/>
+      <line x1="144" y1="48" x2="144" y2="170"/>
+      <line x1="98" y1="76" x2="158" y2="76"/>
+      <line x1="94" y1="100" x2="162" y2="100"/>
+      <line x1="94" y1="124" x2="162" y2="124"/>
+      <line x1="98" y1="148" x2="158" y2="148"/>
+    </g>
+    <path d="M96 110 C78 138, 86 196, 128 214 C116 178, 108 144, 96 110 Z" fill="url(#cornHusk)" stroke="#1f5823" stroke-width="3.5"/>
+    <path d="M160 110 C178 138, 170 196, 128 214 C140 178, 148 144, 160 110 Z" fill="url(#cornHusk)" stroke="#1f5823" stroke-width="3.5"/>
+    <path d="M104 146 C114 178, 142 178, 152 146 C146 184, 138 206, 128 214 C118 206, 110 184, 104 146 Z" fill="#46a340" stroke="#1f5823" stroke-width="3.5"/>
+  </g>
+</svg>

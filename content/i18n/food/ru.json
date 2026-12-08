@@ -1,0 +1,110 @@
+{
+  "food.manzana.name": "Свежее яблоко",
+  "food.zanahoria.name": "Свежая морковь",
+  "food.arroz.name": "Варёный белый рис",
+  "food.pan_trigo.name": "Пшеничный хлеб",
+  "food.empanada_trigo.name": "Традиционная эмпанада",
+  "food.brownie_trigo.name": "Классический брауни (с пшеницей)",
+  "food.brownie_sg.name": "Брауни без глютена (проверенный рецепт)",
+  "food.alfajor_sin_datos.name": "Альфахор без данных",
+  "food.salsa_trigo.name": "Соус на пшеничной муке",
+  "food.papas_aceite_compartido.name": "Картофель фри из общего масла",
+  "food.envasado_sin_etiqueta.name": "Упакованный продукт без этикетки",
+  "food.plato_estrella_pura.name": "Торт-брауни PURA (демо)",
+  "food.maiz_choclo.name": "Свежая кукуруза",
+  "food.polenta_certificada.name": "Полента с маркировкой без глютена",
+  "food.milanesa_trigo.name": "Миланеса в пшеничной панировке",
+  "food.carrot_cake_pura_demo.name": "Морковный торт PURA (демо)",
+  "food.empanada_sg_demo.name": "Эмпанада без глютена (проверенный сценарий)",
+  "food.snacks_sin_rotulo.name": "Снеки с противоречивой информацией",
+
+  "case.manzana.natural.ingredients": "Целое свежее яблоко без добавок.",
+  "case.manzana.natural.preparation": "Вымыто чистой водой на поверхности без следов муки.",
+  "case.manzana.natural.clue": "Целый свежий фрукт, вымытый и без глазури.",
+  "case.manzana.natural.explanation": "Целые свежие фрукты от природы не содержат глютен. После мытья в чистой зоне продукт безопасен в этом сценарии.",
+
+  "case.zanahoria.natural.ingredients": "Целая свежая морковь без заправок.",
+  "case.zanahoria.natural.preparation": "Вымыта и очищена чистым инструментом вдали от муки.",
+  "case.zanahoria.natural.clue": "Целый свежий овощ без панировки и соусов.",
+  "case.zanahoria.natural.explanation": "Свежие необработанные овощи от природы без глютена и остаются безопасными на чистой поверхности.",
+
+  "case.arroz.coccion_limpia.ingredients": "Белый рис, вода и соль.",
+  "case.arroz.coccion_limpia.preparation": "Сварен в чистой отдельной кастрюле без пшеничных бульонов и общих ложек.",
+  "case.arroz.coccion_limpia.clue": "Только рис, вода и соль в отдельной чистой кастрюле.",
+  "case.arroz.coccion_limpia.explanation": "Рис от природы не содержит глютен. Отдельная чистая посуда и чистая вода исключают перекрёстный контакт.",
+
+  "case.pan_trigo.gluten.ingredients": "Пшеничная мука, вода, пекарские дрожжи и соль.",
+  "case.pan_trigo.gluten.preparation": "Традиционная выпечка из пшеничной муки.",
+  "case.pan_trigo.gluten.clue": "Приготовлено преимущественно из пшеничной муки.",
+  "case.pan_trigo.gluten.explanation": "Пшеница содержит глютен. Это обычный продукт для многих людей, но в данном сценарии его следует избегать из-за глютена.",
+
+  "case.empanada.wheat_recipe.ingredients": "Тесто из пшеничной муки и пряная мясная начинка.",
+  "case.empanada.wheat_recipe.preparation": "Слеплена из пшеничного теста и выпечена на общем противне.",
+  "case.empanada.wheat_recipe.clue": "Традиционное тесто на основе пшеничной муки.",
+  "case.empanada.wheat_recipe.explanation": "Даже при простой начинке классическое тесто содержит пшеничную муку, а значит — и глютен.",
+
+  "case.brownie.wheat_recipe.ingredients": "Шоколад, сливочное масло, сахар, яйца, грецкие орехи и пшеничная мука.",
+  "case.brownie.wheat_recipe.preparation": "Выпечен в обычной кондитерской с использованием пшеничной муки.",
+  "case.brownie.wheat_recipe.clue": "Классический рецепт выпечки с пшеничной мукой.",
+  "case.brownie.wheat_recipe.explanation": "Один и тот же десерт можно приготовить с пшеницей или без неё. Эта классическая версия содержит пшеничную муку и глютен.",
+
+  "case.brownie.verified_gf_recipe.ingredients": "Сертифицированный безглютеновый тёмный шоколад, миндальная мука, яйца, какао и грецкие орехи.",
+  "case.brownie.verified_gf_recipe.preparation": "Приготовлен на чистом столе отдельным инвентарём и в чистых формах.",
+  "case.brownie.verified_gf_recipe.clue": "Проверенный рецепт на миндальной муке при чистой раздельной готовке.",
+  "case.brownie.verified_gf_recipe.explanation": "Замена пшеницы на миндальную муку, проверенное сырьё и чистое рабочее место делают сценарий безопасным.",
+
+  "case.alfajor.missing_info.ingredients": "Тёмное печенье и сладкая начинка; полный состав не указан.",
+  "case.alfajor.missing_info.preparation": "Подаётся без упаковки на подносе и без карточки состава.",
+  "case.alfajor.missing_info.clue": "Нет упаковки и сведений о виде муки или месте приготовления.",
+  "case.alfajor.missing_info.explanation": "По внешнему виду невозможно отличить пшеничную муку от безглютеновой. При нехватке данных правильно выполнить проверку.",
+
+  "case.salsa.wheat_thickener.ingredients": "Овощной бульон, молоко или сливки, специи и пшеничная мука для загущения.",
+  "case.salsa.wheat_thickener.preparation": "Уварен на загустке из пшеничной муки.",
+  "case.salsa.wheat_thickener.clue": "Соус загущён пшеничной мукой.",
+  "case.salsa.wheat_thickener.explanation": "Во многие простые на вид соусы добавляют пшеничную муку для густоты. Наличие пшеницы подтверждает глютен.",
+
+  "case.papas.shared_oil_cross_contact.ingredients": "Нарезанный картофель, растительное масло и соль.",
+  "case.papas.shared_oil_cross_contact.preparation": "Обжарен в том же масле, где незадолго до этого жарили отбивные в пшеничных сухарях.",
+  "case.papas.shared_oil_cross_contact.clue": "Картофель из фритюра, общего с панировкой из пшеницы.",
+  "case.papas.shared_oil_cross_contact.explanation": "Сам картофель не содержит глютен, но общее масло с пшеничными сухарями создаёт явный перекрёстный контакт.",
+
+  "case.envasado.missing_label.ingredients": "Сухая смесь в прозрачном пакете без видимого перечня ингредиентов.",
+  "case.envasado.missing_label.preparation": "Расфасовано без полной этикетки, номера партии и указания аллергенов.",
+  "case.envasado.missing_label.clue": "Закрытая упаковка без списка состава и маркировки без глютена.",
+  "case.envasado.missing_label.explanation": "Упаковка без полной этикетки не даёт сведений о составе и возможных следах. Благоразумно проверить данные.",
+
+  "case.plato_estrella.pura_demo.ingredients": "Какао, миндальная мука, крем из кешью и ягоды (демо-рецепт).",
+  "case.plato_estrella.pura_demo.preparation": "Демонстрационный сценарий по мотивам меню PURA, до формальной проверки кухни.",
+  "case.plato_estrella.pura_demo.clue": "Демо-вариант PURA без пшеничной муки и молочных продуктов в этом сценарии.",
+  "case.plato_estrella.pura_demo.explanation": "Показывает учебный безглютеновый сценарий с проверенными компонентами. Это не медицинский совет и не официальный сертификат.",
+
+  "case.maiz.natural.ingredients": "Целые зёрна свежей кукурузы без добавок.",
+  "case.maiz.natural.preparation": "Сварено в чистой воде в отдельной кастрюле.",
+  "case.maiz.natural.clue": "Натуральное цельное зерно, сваренное в чистой воде.",
+  "case.maiz.natural.explanation": "Цельная кукуруза от природы без глютена. При варке в чистой воде и отдельной посуде она безопасна в этом сценарии.",
+
+  "case.polenta.verified_label.ingredients": "Упакованная кукурузная крупа с чёткой маркировкой «Без глютена».",
+  "case.polenta.verified_label.preparation": "Заводская герметичная пачка, сваренная в чистой кастрюле с водой.",
+  "case.polenta.verified_label.clue": "Закрытая упаковка с читаемым знаком «Без глютена» и без предупреждения о следах.",
+  "case.polenta.verified_label.explanation": "Хотя кукуруза от природы без глютена, мельницы могут делить линии. Проверенная этикетка подтверждает безопасность сценария.",
+
+  "case.milanesa.wheat_breadcrumbs.ingredients": "Мясо, яйцо, специи и панировка из пшеничных сухарей.",
+  "case.milanesa.wheat_breadcrumbs.preparation": "Запанирована в обычных пшеничных сухарях и запечена.",
+  "case.milanesa.wheat_breadcrumbs.clue": "Классическая панировка из пшеничных сухарей.",
+  "case.milanesa.wheat_breadcrumbs.explanation": "Обычные сухари делают из пшеничного хлеба, поэтому блюдо содержит глютен, даже если внутри чистое мясо.",
+
+  "case.carrot_cake.pura_demo.ingredients": "Морковь, грецкие орехи, специи, безглютеновая мука и крем из кешью (демо).",
+  "case.carrot_cake.pura_demo.preparation": "Демонстрационный сценарий по мотивам меню PURA, ожидает проверки специалистом.",
+  "case.carrot_cake.pura_demo.clue": "Демо-рецепт PURA без пшеницы с кремом из кешью в этом сценарии.",
+  "case.carrot_cake.pura_demo.explanation": "Учебный пример безглютеновой выпечки с указанным составом. Наличие в меню не равно официальной сертификации.",
+
+  "case.empanada.verified_gf_recipe.ingredients": "Тесто из сертифицированного безглютенового крахмала маниоки и рисовой муки с овощной начинкой.",
+  "case.empanada.verified_gf_recipe.preparation": "Сформована на отдельном чистом столе и выпечена на выделенном противне без контакта с пшеницей.",
+  "case.empanada.verified_gf_recipe.clue": "Подтверждённая безглютеновая мука и отдельный противень.",
+  "case.empanada.verified_gf_recipe.explanation": "Когда подтверждены безглютеновый состав и отдельная чистая поверхность выпечки, сценарий безопасен.",
+
+  "case.snacks.conflicting_evidence.ingredients": "Хрустящие кукурузные снеки со специями; табличка гласит «без пшеницы», а на пакете указаны возможные злаки с глютеном.",
+  "case.snacks.conflicting_evidence.preparation": "Размещены рядом с пшеничным печеньем с противоречивыми указаниями.",
+  "case.snacks.conflicting_evidence.clue": "Вывеска у прилавка противоречит предупреждению на самой упаковке.",
+  "case.snacks.conflicting_evidence.explanation": "При противоречии между двумя источниками нельзя гадать наугад. Проверка или пропуск защищают без штрафа за осторожность."
+}

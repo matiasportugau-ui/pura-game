@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "RunResult",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "runId", "rulesVersion", "contentVersion", "seed", "inputs", "score",
+    "finalAura", "elapsedActiveTicks", "maxStreak", "correctCount",
+    "avoidedGlutenCount", "mistakesCount", "verificationsCorrect",
+    "unlockedCaseIds", "terminalReason", "logicalEventsCount", "stateHash"
+  ],
+  "properties": {
+    "runId": { "type": "string" },
+    "rulesVersion": { "type": "string" },
+    "contentVersion": { "type": "string" },
+    "seed": { "type": "integer" },
+    "inputs": { "type": "array" },
+    "score": { "type": "integer", "minimum": 0 },
+    "finalAura": { "type": "number", "minimum": 0, "maximum": 100 },
+    "elapsedActiveTicks": { "type": "integer", "minimum": 0 },
+    "maxStreak": { "type": "integer", "minimum": 0 },
+    "correctCount": { "type": "integer", "minimum": 0 },
+    "avoidedGlutenCount": { "type": "integer", "minimum": 0 },
+    "mistakesCount": { "type": "integer", "minimum": 0 },
+    "verificationsCorrect": { "type": "integer", "minimum": 0 },
+    "unlockedCaseIds": { "type": "array", "items": { "type": "string" } },
+    "terminalReason": { "type": "string", "enum": ["time_up", "aura_depleted"] },
+    "logicalEventsCount": { "type": "integer", "minimum": 0 },
+    "stateHash": { "type": "string", "minLength": 8 }
+  }
+}

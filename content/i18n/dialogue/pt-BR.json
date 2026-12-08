@@ -1,0 +1,183 @@
+{
+  "locale": "pt-BR",
+  "version": "1.0.0",
+  "groups": {
+    "streak.3": [
+      "Mandou bem!",
+      "Ótimo começo!",
+      "Com tudo!",
+      "Que ritmo bom!"
+    ],
+    "streak.5": [
+      "Combinação pura!",
+      "Que sequência!",
+      "Isso promete!",
+      "Imparável!"
+    ],
+    "streak.10": [
+      "Farmando aura em grande estilo!",
+      "Aura no máximo!",
+      "Dez de dez!",
+      "A aura foi às alturas!",
+      "Que nível de jogo!",
+      "Modo lenda a caminho!"
+    ],
+    "streak.15": [
+      "Domínio total!",
+      "Nível superior!",
+      "Precisão absoluta!",
+      "Mestre sem glúten!",
+      "Agora sim é outro patamar!"
+    ],
+    "streak.20": [
+      "Lenda PURA!",
+      "Aura infinita!",
+      "Nível lendário!",
+      "Que partida insana!",
+      "Para entrar na história!",
+      "PURA ÉPICA!"
+    ],
+    "capture.correct": [
+      "Boa leitura!",
+      "Excelente escolha!",
+      "É assim que se joga!",
+      "Ponto garantido!"
+    ],
+    "capture.error": [
+      "Ops!",
+      "Olho vivo nisso!",
+      "Quase!",
+      "Hora de recuperar a sequência!"
+    ],
+    "avoid.gluten": [
+      "Boa decisão!",
+      "Glúten desviado!",
+      "Que reflexos!",
+      "Bem na hora!"
+    ],
+    "aura.low": [
+      "Precisamos de reforços!",
+      "Ainda dá tempo!",
+      "Vamos recuperar a aura!",
+      "A aura pede reforços!"
+    ],
+    "aura.recovered": [
+      "Aura recuperada!",
+      "De volta à ação!",
+      "Que virada!",
+      "Mais aura, mais jogo!"
+    ],
+    "food.pura": [
+      "Pura delícia!",
+      "Direto da nossa cozinha!",
+      "Prêmio especial!",
+      "Grande captura!"
+    ],
+    "food.uncertain": [
+      "Melhor verificar.",
+      "Aparência não basta.",
+      "Veja os ingredientes.",
+      "Aqui faltava informação."
+    ],
+    "verify.correct": [
+      "Mistério resolvido!",
+      "Excelente dedução!",
+      "Conhecimento desbloqueado!",
+      "Pista bem interpretada!"
+    ],
+    "verify.incorrect": [
+      "Vamos revisar a pista.",
+      "Confira o preparo.",
+      "Vamos ver quais dados temos.",
+      "A resposta está nos detalhes."
+    ],
+    "power.pura": [
+      "Poder PURA ativado!",
+      "Assumindo o controle!",
+      "Tempo a favor!",
+      "Modo PURA em ação!"
+    ],
+    "martin.trip": [
+      "Tudo sob controle! Bom… quase.",
+      "Isso não estava no cardápio!",
+      "Problema com a bandeja!",
+      "A gravidade ataca de novo!",
+      "Serviço aéreo do Martín!",
+      "Alguém salve os pratos!"
+    ],
+    "caroina.warning": [
+      "Olhou os ingredientes?",
+      "Calma lá… vamos conferir isso.",
+      "As aparências enganam.",
+      "A receita importa! A cozinha também.",
+      "Um segundo… tem algo estranho aqui.",
+      "Menos pressa, mais atenção."
+    ],
+    "caroina.call": [
+      "Diego, temos uma emergência culinária!",
+      "Diego! Precisamos de reforços!",
+      "Ativando o protocolo PURA!",
+      "Diego, é sua vez de salvar a partida!",
+      "Manda aquele prato estrela!"
+    ],
+    "diego.rescue": [
+      "A cozinha ao resgate!",
+      "Saindo um prato especial!",
+      "Reforços recém-preparados!",
+      "Que a partida continue!",
+      "Especialidade da casa!",
+      "Isso ainda não acabou!"
+    ],
+    "emma.miracle": [
+      "O milagre da Emma!",
+      "Chuva de alegria!",
+      "Magia dourada!",
+      "Uma surpresa de ouro!",
+      "Momento mágico!",
+      "Emma traz sorte!"
+    ],
+    "delivery.start": [
+      "Chegou o delivery!",
+      "Chuva de pedidos!",
+      "Caos na cozinha!",
+      "Pedidos por todos os lados!",
+      "Não deixe nenhum prato escapar!"
+    ],
+    "delivery.end": [
+      "Pedidos a caminho!",
+      "Serviço concluído!",
+      "Que correria!",
+      "De volta à cozinha!"
+    ],
+    "round.new_record": [
+      "Recorde pulverizado!",
+      "Nova marca pessoal!",
+      "Fazendo história!",
+      "Que recorde!"
+    ],
+    "round.complete": [
+      "Pura glória!",
+      "Que partida!",
+      "Objetivo cumprido!",
+      "Atuação espetacular!"
+    ],
+    "round.end_aura": [
+      "Vamos para outra!",
+      "Hora da revanche!",
+      "Ainda tem muita aura para farmar!",
+      "Outra chance, outro recorde!"
+    ],
+    "progress.unlock": [
+      "Surpresa desbloqueada!",
+      "Nova recompensa!",
+      "Novidade na coleção!",
+      "A coleção está crescendo!"
+    ],
+    "session.return": [
+      "Que bom ver você de novo!",
+      "De volta à ação!",
+      "A cozinha espera!",
+      "Mais uma rodada de PURA!"
+    ]
+  }
+}

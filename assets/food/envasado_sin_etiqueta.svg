@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="Packaged food without label">
+  <defs>
+    <linearGradient id="plainBag" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f5efe8"/>
+      <stop offset="100%" stop-color="#d5c9bc"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="128" cy="214" rx="66" ry="13" fill="#3c1006" opacity="0.16"/>
+  <path d="M68 48 L188 48 L178 68 L190 194 C190 202, 184 208, 176 208 L80 208 C72 208, 66 202, 66 194 L78 68 Z" fill="url(#plainBag)" stroke="#7c6e62" stroke-width="4" stroke-linejoin="round"/>
+  <line x1="78" y1="68" x2="178" y2="68" stroke="#998b7e" stroke-width="3"/>
+  <rect x="86" y="96" width="84" height="72" rx="10" fill="#ffffff" stroke="#a69789" stroke-width="3" stroke-dasharray="7 5"/>
+  <circle cx="128" cy="132" r="14" fill="none" stroke="#b5834b" stroke-width="4"/>
+  <line x1="138" y1="142" x2="150" y2="154" stroke="#b5834b" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M74 48 L80 38 L92 48 L104 38 L116 48 L128 38 L140 48 L152 38 L164 48 L176 38 L188 48" fill="none" stroke="#7c6e62" stroke-width="3.5" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <ellipse cx="128" cy="232" rx="50" ry="10" fill="#300A03" fill-opacity="0.16"/>
+  <g stroke="#300A03" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="102" y="182" width="18" height="40" rx="8" fill="#2E2623"/>
+    <rect x="136" y="182" width="18" height="40" rx="8" fill="#2E2623"/>
+    <ellipse cx="109" cy="224" rx="14" ry="7" fill="#5E1306"/>
+    <ellipse cx="147" cy="224" rx="14" ry="7" fill="#5E1306"/>
+    <path d="M90 122 Q128 114 166 122 L170 186 Q128 192 86 186 Z" fill="#F8E8D8"/>
+    <path d="M98 132 L158 132 L162 194 Q128 200 94 194 Z" fill="#781808"/>
+    <rect x="114" y="156" width="28" height="20" rx="5" fill="#FFFFFF"/>
+    <path d="M90 128 Q68 144 74 164" fill="none" stroke="#F8E8D8" stroke-width="13"/>
+    <path d="M90 128 Q68 144 74 164" fill="none" stroke="#300A03" stroke-width="3"/>
+    <circle cx="74" cy="167" r="8" fill="#E8B994"/>
+    <path d="M166 128 Q188 144 182 164" fill="none" stroke="#F8E8D8" stroke-width="13"/>
+    <path d="M166 128 Q188 144 182 164" fill="none" stroke="#300A03" stroke-width="3"/>
+    <circle cx="182" cy="167" r="8" fill="#E8B994"/>
+    <!-- Head mask zone (cx=128, cy=80, r=34) -->
+    <rect x="118" y="104" width="20" height="16" rx="6" fill="#E8B994"/>
+    <circle cx="128" cy="80" r="34" fill="#E8B994"/>
+    <!-- Neutral baker cap -->
+    <path d="M94 68 C94 42 162 42 162 68 Z" fill="#781808"/>
+    <path d="M156 64 L176 68 L156 72 Z" fill="#5E1306"/>
+    <circle cx="116" cy="82" r="3.6" fill="#080808"/>
+    <circle cx="140" cy="82" r="3.6" fill="#080808"/>
+    <path d="M116 95 Q128 103 140 95" fill="none"/>
+  </g>
+</svg>

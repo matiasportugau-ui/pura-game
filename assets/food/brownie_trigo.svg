@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="Classic wheat brownie">
+  <defs>
+    <linearGradient id="brownieTop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6b3b24"/>
+      <stop offset="100%" stop-color="#422011"/>
+    </linearGradient>
+    <linearGradient id="brownieSide" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4e2716"/>
+      <stop offset="100%" stop-color="#2b1208"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="128" cy="204" rx="86" ry="15" fill="#3c1006" opacity="0.18"/>
+  <polygon points="44,122 128,82 212,122 128,162" fill="url(#brownieTop)" stroke="#240e05" stroke-width="4" stroke-linejoin="round"/>
+  <polygon points="44,122 128,162 128,200 44,158" fill="url(#brownieSide)" stroke="#240e05" stroke-width="4" stroke-linejoin="round"/>
+  <polygon points="212,122 128,162 128,200 212,158" fill="#38190c" stroke="#240e05" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M96 112 C110 104, 126 106, 134 114 C122 122, 104 122, 96 112 Z" fill="#c9935b" stroke="#6a411e" stroke-width="2.5"/>
+  <path d="M138 128 C150 122, 166 124, 172 132 C160 139, 146 138, 138 128 Z" fill="#c9935b" stroke="#6a411e" stroke-width="2.5"/>
+  <path d="M74 122 L124 146" fill="none" stroke="#8e583b" stroke-width="3" stroke-linecap="round" opacity="0.5"/>
+</svg>

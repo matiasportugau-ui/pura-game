@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="Traditional wheat empanada">
+  <defs>
+    <linearGradient id="empGold" x1="20%" y1="10%" x2="80%" y2="90%">
+      <stop offset="0%" stop-color="#f7c86c"/>
+      <stop offset="60%" stop-color="#d88f2d"/>
+      <stop offset="100%" stop-color="#9b5614"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="128" cy="198" rx="88" ry="16" fill="#3c1006" opacity="0.18"/>
+  <path d="M36 148 C44 84, 96 64, 144 68 C192 72, 222 108, 218 152 C202 182, 162 190, 120 186 C78 182, 46 170, 36 148 Z" fill="url(#empGold)" stroke="#6d3808" stroke-width="4"/>
+  <g fill="#f0b254" stroke="#6d3808" stroke-width="3">
+    <circle cx="48" cy="148" r="11"/>
+    <circle cx="64" cy="162" r="11"/>
+    <circle cx="84" cy="172" r="11"/>
+    <circle cx="106" cy="178" r="11"/>
+    <circle cx="130" cy="180" r="11"/>
+    <circle cx="154" cy="178" r="11"/>
+    <circle cx="176" cy="172" r="11"/>
+    <circle cx="196" cy="162" r="11"/>
+    <circle cx="210" cy="148" r="10"/>
+  </g>
+  <path d="M88 104 C112 90, 144 92, 166 106" fill="none" stroke="#ffdf9e" stroke-width="6" stroke-linecap="round" opacity="0.65"/>
+  <ellipse cx="116" cy="126" rx="14" ry="8" fill="#8f4a10" opacity="0.3"/>
+  <ellipse cx="152" cy="134" rx="10" ry="6" fill="#8f4a10" opacity="0.28"/>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="Snacks with conflicting information">
+  <defs>
+    <linearGradient id="snackBag" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f2b84b"/>
+      <stop offset="100%" stop-color="#c97918"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="128" cy="214" rx="70" ry="13" fill="#3c1006" opacity="0.18"/>
+  <path d="M62 56 L176 56 L168 74 L178 194 C178 202, 172 208, 164 208 L74 208 C66 208, 60 202, 60 194 L70 74 Z" fill="url(#snackBag)" stroke="#784208" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="80" y="96" width="78" height="62" rx="10" fill="#fffaf0" stroke="#784208" stroke-width="3"/>
+  <polygon points="104,142 119,112 134,142" fill="#f5b82e" stroke="#9e680c" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="186" cy="78" r="24" fill="#d9822b" stroke="#ffffff" stroke-width="4"/>
+  <line x1="186" y1="64" x2="186" y2="80" stroke="#ffffff" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="186" cy="90" r="3.5" fill="#ffffff"/>
+</svg>

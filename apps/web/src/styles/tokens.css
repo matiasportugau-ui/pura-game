@@ -1,0 +1,65 @@
+:root {
+  /* PURA Brand v2 Official Tokens (D-BRAND-28) */
+  --pura-canvas: #F8F8F8;
+  --pura-surface: #FFFFFF;
+  --pura-warm: #F8E8D8;
+  --pura-ink: #080808;
+  --pura-ink-strong: #1C100C;
+  --pura-ink-muted: #3F2922;
+  --pura-wine: #781808;
+  --pura-wine-dark: #5E1306;
+  --pura-logo-gold: #E8E898;
+
+  /* Semantic High-Contrast Status Tokens */
+  --status-safe-bg: #E6F4EC;
+  --status-safe-ink: #0D5332;
+  --status-safe-border: #146C43;
+
+  --status-gluten-bg: #FCE8E8;
+  --status-gluten-ink: #7F1212;
+  --status-gluten-border: #A61B1B;
+
+  --status-uncertain-bg: #FFF3DC;
+  --status-uncertain-ink: #6B3900;
+  --status-uncertain-border: #9E5A00;
+
+  --aura-high: #146C43;
+  --aura-mid: #9E5A00;
+  --aura-low: #A61B1B;
+
+  /* Glassmorphism (CAP-14) */
+  --glass-bg: rgba(255, 255, 255, 0.86);
+  --glass-bg-warm: rgba(248, 232, 216, 0.9);
+  --glass-border: rgba(120, 24, 8, 0.22);
+  --glass-shadow: 0 12px 32px rgba(8, 8, 8, 0.14);
+  --glass-blur: 14px;
+
+  /* Typography */
+  --font-display: 'Bodoni Moda', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Figtree', 'Noto Sans', 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif;
+
+  /* Radii & Spacing */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-pill: 999px;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+
+  /* Motion */
+  --motion-fast: 140ms;
+  --motion-normal: 240ms;
+  --ease-standard: cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* Z-index layers */
+  --z-canvas: 1;
+  --z-hud: 10;
+  --z-controls: 15;
+  --z-screen: 20;
+  --z-modal: 30;
+  --z-toast: 40;
+}

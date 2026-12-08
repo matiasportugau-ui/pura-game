@@ -1,0 +1,110 @@
+{
+  "food.manzana.name": "Mela fresca",
+  "food.zanahoria.name": "Carota fresca",
+  "food.arroz.name": "Riso bianco cotto",
+  "food.pan_trigo.name": "Pane di grano",
+  "food.empanada_trigo.name": "Empanada tradizionale",
+  "food.brownie_trigo.name": "Brownie classico (con grano)",
+  "food.brownie_sg.name": "Brownie senza glutine (ricetta verificata)",
+  "food.alfajor_sin_datos.name": "Alfajor senza dati",
+  "food.salsa_trigo.name": "Salsa addensata con grano",
+  "food.papas_aceite_compartido.name": "Patatine fritte in olio condiviso",
+  "food.envasado_sin_etiqueta.name": "Prodotto confezionato senza etichetta",
+  "food.plato_estrella_pura.name": "Torta brownie PURA (demo)",
+  "food.maiz_choclo.name": "Mais dolce fresco",
+  "food.polenta_certificada.name": "Polenta con etichetta senza glutine",
+  "food.milanesa_trigo.name": "Cotoletta impanata con grano",
+  "food.carrot_cake_pura_demo.name": "Carrot Cake PURA (demo)",
+  "food.empanada_sg_demo.name": "Empanada senza glutine (scenario verificato)",
+  "food.snacks_sin_rotulo.name": "Snack con informazioni contrastanti",
+
+  "case.manzana.natural.ingredients": "Mela fresca intera, senza aggiunte.",
+  "case.manzana.natural.preparation": "Lavata con acqua pulita su una superficie priva di farine.",
+  "case.manzana.natural.clue": "Frutta fresca intera, lavata e senza glasse o salse.",
+  "case.manzana.natural.explanation": "La frutta fresca intera è naturalmente priva di glutine. Lavata in un'area pulita, è sicura in questo scenario.",
+
+  "case.zanahoria.natural.ingredients": "Carota fresca intera, senza condimenti.",
+  "case.zanahoria.natural.preparation": "Lavata e sbucciata con un utensile pulito, lontano dalle farine.",
+  "case.zanahoria.natural.clue": "Verdura fresca intera, senza panatura né salse.",
+  "case.zanahoria.natural.explanation": "Le verdure fresche non trasformate sono naturalmente senza glutine e restano sicure su una superficie pulita.",
+
+  "case.arroz.coccion_limpia.ingredients": "Riso bianco, acqua e sale.",
+  "case.arroz.coccion_limpia.preparation": "Cotto in una pentola pulita e dedicata, senza brodi con grano né mestoli condivisi.",
+  "case.arroz.coccion_limpia.clue": "Solo riso, acqua e sale in una pentola dedicata e pulita.",
+  "case.arroz.coccion_limpia.explanation": "Il riso è naturalmente senza glutine. Usare pentola, acqua e utensili puliti evita il contatto crociato.",
+
+  "case.pan_trigo.gluten.ingredients": "Farina di grano tenero, acqua, lievito di birra e sale.",
+  "case.pan_trigo.gluten.preparation": "Pane da forno tradizionale preparato con farina di grano.",
+  "case.pan_trigo.gluten.clue": "Preparato principalmente con farina di grano.",
+  "case.pan_trigo.gluten.explanation": "Il grano contiene glutine. È un alimento comune per molte persone, ma in questo scenario va evitato perché apporta glutine.",
+
+  "case.empanada.wheat_recipe.ingredients": "Impasto di farina di grano e ripieno di carne condita.",
+  "case.empanada.wheat_recipe.preparation": "Chiusa con pasta di grano e cotta su una teglia comune.",
+  "case.empanada.wheat_recipe.clue": "Impasto tradizionale preparato con farina di grano.",
+  "case.empanada.wheat_recipe.explanation": "Anche se il ripieno è semplice, l'impasto tradizionale usa farina di grano e quindi contiene glutine.",
+
+  "case.brownie.wheat_recipe.ingredients": "Cioccolato, burro, zucchero, uova, noci e farina di grano.",
+  "case.brownie.wheat_recipe.preparation": "Cotto in pasticceria convenzionale con farina di grano.",
+  "case.brownie.wheat_recipe.clue": "Ricetta classica di pasticceria che include farina di grano.",
+  "case.brownie.wheat_recipe.explanation": "Lo stesso dolce può esistere con o senza grano. Questa versione classica contiene farina di grano e quindi glutine.",
+
+  "case.brownie.verified_gf_recipe.ingredients": "Cioccolato fondente certificato senza glutine, farina di mandorle, uova, cacao e noci.",
+  "case.brownie.verified_gf_recipe.preparation": "Preparato su un banco igienizzato con utensili dedicati e stampi puliti.",
+  "case.brownie.verified_gf_recipe.clue": "Ricetta verificata con farina di mandorle e preparazione separata.",
+  "case.brownie.verified_gf_recipe.explanation": "Sostituendo il grano con farina di mandorle e gestendo la preparazione in sicurezza, lo scenario è adatto.",
+
+  "case.alfajor.missing_info.ingredients": "Biscotti scuri e ripieno dolce; elenco completo degli ingredienti non indicato.",
+  "case.alfajor.missing_info.preparation": "Servito sfuso su un vassoio, senza incarto né scheda di preparazione.",
+  "case.alfajor.missing_info.clue": "Senza confezione né dettagli su farine o luogo di preparazione.",
+  "case.alfajor.missing_info.explanation": "A prima vista non si distingue la farina di grano da farine senza glutine. Senza dati, verificare è la scelta giusta.",
+
+  "case.salsa.wheat_thickener.ingredients": "Brodo vegetale, latte o panna, spezie e farina di grano per addensare.",
+  "case.salsa.wheat_thickener.preparation": "Cotta a fuoco lento con un roux di farina di grano.",
+  "case.salsa.wheat_thickener.clue": "Salsa addensata con farina di grano.",
+  "case.salsa.wheat_thickener.explanation": "Molte salse semplici usano farina di grano come addensante. La presenza di grano conferma il glutine.",
+
+  "case.papas.shared_oil_cross_contact.ingredients": "Patate tagliate, olio vegetale e sale.",
+  "case.papas.shared_oil_cross_contact.preparation": "Fritte nello stesso olio usato poco prima per cotolette impanate con grano.",
+  "case.papas.shared_oil_cross_contact.clue": "Patate naturali fritte in olio condiviso con panature di grano.",
+  "case.papas.shared_oil_cross_contact.explanation": "La patata è naturalmente priva di glutine, ma l'olio condiviso con pangrattato di grano crea un contatto crociato esplicito.",
+
+  "case.envasado.missing_label.ingredients": "Miscela secca in sacchetto trasparente senza lista ingredienti visibile.",
+  "case.envasado.missing_label.preparation": "Porzionato senza etichetta completa, lotto né dichiarazione di allergeni.",
+  "case.envasado.missing_label.clue": "Confezione chiusa priva di elenco ingredienti o dicitura senza glutine.",
+  "case.envasado.missing_label.explanation": "Una confezione senza etichetta completa non dà certezze sul contenuto né su eventuali tracce. Verificare è la scelta prudente.",
+
+  "case.plato_estrella.pura_demo.ingredients": "Cacao, farina di mandorle, crema di anacardi e frutti rossi (ricetta demo).",
+  "case.plato_estrella.pura_demo.preparation": "Scenario dimostrativo ispirato al menu PURA, in attesa di verifica formale in cucina.",
+  "case.plato_estrella.pura_demo.clue": "Proposta demo PURA senza farina di grano né latticini in questo scenario.",
+  "case.plato_estrella.pura_demo.explanation": "Illustra uno scenario dimostrativo senza glutine con ingredienti verificati. Non è un parere medico né una certificazione ufficiale.",
+
+  "case.maiz.natural.ingredients": "Chicchi di mais dolce fresco intero, senza aggiunte.",
+  "case.maiz.natural.preparation": "Bollito in acqua pulita in una pentola dedicata.",
+  "case.maiz.natural.clue": "Cereale intero naturale cotto in acqua pulita.",
+  "case.maiz.natural.explanation": "Il mais intero è naturalmente senza glutine. Cotto in acqua e pentola pulite, rimane sicuro in questo scenario.",
+
+  "case.polenta.verified_label.ingredients": "Farina di mais confezionata con dicitura leggibile «Senza glutine».",
+  "case.polenta.verified_label.preparation": "Confezione originale sigillata preparata in pentola pulita con acqua.",
+  "case.polenta.verified_label.clue": "Confezione sigillata con etichetta «Senza glutine» chiara e senza avvisi di tracce.",
+  "case.polenta.verified_label.explanation": "Anche se il mais è naturalmente privo di glutine, la macinazione può condividere linee. L'etichetta verificata tutela questo scenario.",
+
+  "case.milanesa.wheat_breadcrumbs.ingredients": "Carne, uovo, aromi e panatura con pangrattato di grano.",
+  "case.milanesa.wheat_breadcrumbs.preparation": "Impanata con pangrattato di grano tradizionale e cotta al forno.",
+  "case.milanesa.wheat_breadcrumbs.clue": "Panatura classica con pangrattato derivato dal grano.",
+  "case.milanesa.wheat_breadcrumbs.explanation": "Il pangrattato comune deriva dal pane di grano e aggiunge glutine al piatto, anche se la base è carne.",
+
+  "case.carrot_cake.pura_demo.ingredients": "Carota, noci, spezie, farine senza glutine e glassa agli anacardi (demo).",
+  "case.carrot_cake.pura_demo.preparation": "Scenario dimostrativo ispirato alla carta PURA, in attesa di revisione umana.",
+  "case.carrot_cake.pura_demo.clue": "Ricetta demo PURA senza grano con glassa agli anacardi in questo scenario.",
+  "case.carrot_cake.pura_demo.explanation": "Esempio dimostrativo di pasticceria senza glutine con ingredienti dichiarati. Essere in menu non equivale a certificazione ufficiale.",
+
+  "case.empanada.verified_gf_recipe.ingredients": "Impasto con fecola di manioca e farina di riso certificate senza glutine, ripieno di verdure.",
+  "case.empanada.verified_gf_recipe.preparation": "Preparata su un piano pulito separato e cotta su teglia dedicata senza contatto con grano.",
+  "case.empanada.verified_gf_recipe.clue": "Farine senza glutine confermate e teglia dedicata.",
+  "case.empanada.verified_gf_recipe.explanation": "Quando sono confermati sia l'impasto senza glutine sia la cottura su teglia dedicata, lo scenario è sicuro.",
+
+  "case.snacks.conflicting_evidence.ingredients": "Snack croccanti di mais conditi; il cartello indica «senza grano» ma la confezione segnala possibile presenza di cereali con glutine.",
+  "case.snacks.conflicting_evidence.preparation": "Esposti sfusi vicino a biscotti di grano con indicazioni opposte.",
+  "case.snacks.conflicting_evidence.clue": "Il cartello del banco contraddice l'avvertenza stampata sulla confezione.",
+  "case.snacks.conflicting_evidence.explanation": "Quando due fonti si contraddicono, non bisogna mai tirare a indovinare. Verificare o evitare protegge senza penalizzare la prudenza."
+}

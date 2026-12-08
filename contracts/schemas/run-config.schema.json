@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "RunConfig",
+  "type": "object",
+  "required": [
+    "rulesVersion", "contentVersion", "seed", "tickRateHz", "worldWidth",
+    "worldHeight", "laneCentersX", "avatarY", "durationActiveSeconds",
+    "stageDurationSeconds", "initialAura", "maxAura", "auraDrainPerSecond",
+    "slowMoMultiplier", "slowMoDurationSeconds", "deliveryDurationSeconds",
+    "allowQaEventTriggers", "experimental"
+  ],
+  "properties": {
+    "rulesVersion": { "type": "string" },
+    "contentVersion": { "type": "string" },
+    "seed": { "type": "integer" },
+    "tickRateHz": { "type": "integer", "const": 60 },
+    "worldWidth": { "type": "integer", "const": 540 },
+    "worldHeight": { "type": "integer", "const": 960 },
+    "laneCentersX": { "type": "array", "minItems": 3, "maxItems": 3, "items": { "type": "number" } },
+    "avatarY": { "type": "number" },
+    "durationActiveSeconds": { "type": "number", "minimum": 1 },
+    "stageDurationSeconds": { "type": "number", "minimum": 1 },
+    "initialAura": { "type": "number", "minimum": 1, "maximum": 100 },
+    "maxAura": { "type": "number", "const": 100 },
+    "auraDrainPerSecond": { "type": "number", "minimum": 0 },
+    "slowMoMultiplier": { "type": "number", "minimum": 0.1, "maximum": 1 },
+    "slowMoDurationSeconds": { "type": "number", "minimum": 1 },
+    "deliveryDurationSeconds": { "type": "number", "minimum": 1 },
+    "allowQaEventTriggers": { "type": "boolean" },
+    "openCourt": { "type": "boolean", "default": false },
+    "experimental": { "type": "boolean", "const": true }
+  }
+}

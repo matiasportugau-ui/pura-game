@@ -1,0 +1,110 @@
+{
+  "food.manzana.name": "Frischer Apfel",
+  "food.zanahoria.name": "Frische Karotte",
+  "food.arroz.name": "Gekochter weißer Reis",
+  "food.pan_trigo.name": "Weizenbrot",
+  "food.empanada_trigo.name": "Traditionelle Empanada",
+  "food.brownie_trigo.name": "Klassischer Brownie (mit Weizen)",
+  "food.brownie_sg.name": "Glutenfreier Brownie (geprüftes Rezept)",
+  "food.alfajor_sin_datos.name": "Alfajor ohne Angaben",
+  "food.salsa_trigo.name": "Mit Weizen angedickte Sauce",
+  "food.papas_aceite_compartido.name": "Pommes aus geteiltem Frittieröl",
+  "food.envasado_sin_etiqueta.name": "Verpacktes Produkt ohne Etikett",
+  "food.plato_estrella_pura.name": "PURA Brownie-Torte (Demo)",
+  "food.maiz_choclo.name": "Frischer Zuckermais",
+  "food.polenta_certificada.name": "Polenta mit Glutenfrei-Kennzeichnung",
+  "food.milanesa_trigo.name": "Schnitzel mit Weizenpanade",
+  "food.carrot_cake_pura_demo.name": "PURA Carrot Cake (Demo)",
+  "food.empanada_sg_demo.name": "Glutenfreie Empanada (geprüftes Szenario)",
+  "food.snacks_sin_rotulo.name": "Snacks mit widersprüchlichen Angaben",
+
+  "case.manzana.natural.ingredients": "Ganzer frischer Apfel ohne Zusätze.",
+  "case.manzana.natural.preparation": "Mit sauberem Wasser auf einer mehlfreien Arbeitsfläche gewaschen.",
+  "case.manzana.natural.clue": "Ganze frische Frucht, gewaschen und ohne Überzug.",
+  "case.manzana.natural.explanation": "Frisches ganzes Obst ist von Natur aus glutenfrei. Sauber gewaschen ist es in diesem Szenario sicher.",
+
+  "case.zanahoria.natural.ingredients": "Ganze frische Karotte ohne Dressing.",
+  "case.zanahoria.natural.preparation": "Mit sauberem Werkzeug fern von Mehl gewaschen und geschält.",
+  "case.zanahoria.natural.clue": "Ganzes frisches Gemüse ohne Panade oder Sauce.",
+  "case.zanahoria.natural.explanation": "Unverarbeitetes frisches Gemüse ist von Natur aus glutenfrei und bleibt auf einer sauberen Fläche sicher.",
+
+  "case.arroz.coccion_limpia.ingredients": "Weißer Reis, Wasser und Salz.",
+  "case.arroz.coccion_limpia.preparation": "In einem sauberen eigenen Topf ohne weizenhaltige Brühe oder geteilte Löffel gekocht.",
+  "case.arroz.coccion_limpia.clue": "Nur Reis, Wasser und Salz in einem eigenen sauberen Topf.",
+  "case.arroz.coccion_limpia.explanation": "Reis ist von Natur aus glutenfrei. Ein eigener sauberer Topf und sauberes Wasser verhindern Kreuzkontakt.",
+
+  "case.pan_trigo.gluten.ingredients": "Weizenmehl, Wasser, Backhefe und Salz.",
+  "case.pan_trigo.gluten.preparation": "Traditionelles Bäckereibrot aus Weizenmehl.",
+  "case.pan_trigo.gluten.clue": "Hauptsächlich aus Weizenmehl gebacken.",
+  "case.pan_trigo.gluten.explanation": "Weizen enthält Gluten. Für viele Menschen ist es ein alltägliches Lebensmittel, in diesem Szenario sollte man es wegen des Glutens meiden.",
+
+  "case.empanada.wheat_recipe.ingredients": "Teig aus Weizenmehl und gewürzte Rindfleischfüllung.",
+  "case.empanada.wheat_recipe.preparation": "In Weizenteig eingeschlagen und auf einem gemeinsamen Blech gebacken.",
+  "case.empanada.wheat_recipe.clue": "Traditioneller Teig aus Weizenmehl.",
+  "case.empanada.wheat_recipe.explanation": "Auch bei schlichter Füllung enthält der klassische Teig Weizenmehl und somit Gluten.",
+
+  "case.brownie.wheat_recipe.ingredients": "Schokolade, Butter, Zucker, Eier, Walnüsse und Weizenmehl.",
+  "case.brownie.wheat_recipe.preparation": "In einer herkömmlichen Backstube mit Weizenmehl gebacken.",
+  "case.brownie.wheat_recipe.clue": "Klassisches Gebäckrezept mit Weizenmehl.",
+  "case.brownie.wheat_recipe.explanation": "Dasselbe Gebäck kann mit oder ohne Weizen entstehen. Diese klassische Variante nutzt Weizenmehl und enthält Gluten.",
+
+  "case.brownie.verified_gf_recipe.ingredients": "Zertifizierte glutenfreie Zartbitterschokolade, Mandelmehl, Eier, Kakao und Walnüsse.",
+  "case.brownie.verified_gf_recipe.preparation": "Auf gereinigter Arbeitsfläche mit eigenen Utensilien und sauberen Formen zubereitet.",
+  "case.brownie.verified_gf_recipe.clue": "Geprüftes Rezept mit Mandelmehl und getrennter sauberer Zubereitung.",
+  "case.brownie.verified_gf_recipe.explanation": "Durch den Ersatz von Weizen durch Mandelmehl und saubere Zubereitung ist dieses Szenario sicher.",
+
+  "case.alfajor.missing_info.ingredients": "Dunkle Keksschichten und süße Füllung; vollständige Zutatenliste nicht angegeben.",
+  "case.alfajor.missing_info.preparation": "Lose auf einem Tablett serviert, ohne Verpackung oder Zutatenkarte.",
+  "case.alfajor.missing_info.clue": "Keine Verpackung und keine Angaben zu Mehlen oder Zubereitungsort.",
+  "case.alfajor.missing_info.explanation": "Optisch lässt sich Weizenmehl nicht von glutenfreiem Mehl unterscheiden. Ohne Angaben ist Prüfen die richtige Wahl.",
+
+  "case.salsa.wheat_thickener.ingredients": "Gemüsebrühe, Milch oder Sahne, Gewürze und Weizenmehl zum Binden.",
+  "case.salsa.wheat_thickener.preparation": "Mit einer Mehlschwitze aus Weizenmehl geköchelt.",
+  "case.salsa.wheat_thickener.clue": "Mit Weizenmehl gebundene Sauce.",
+  "case.salsa.wheat_thickener.explanation": "Viele schlicht wirkende Saucen werden mit Weizenmehl gebunden. Der Einsatz von Weizen bestätigt Gluten.",
+
+  "case.papas.shared_oil_cross_contact.ingredients": "Geschnittene Kartoffeln, Pflanzenöl und Salz.",
+  "case.papas.shared_oil_cross_contact.preparation": "Im selben Öl frittiert, in dem kurz zuvor Schnitzel mit Weizenpanade lagen.",
+  "case.papas.shared_oil_cross_contact.clue": "Kartoffeln aus einem Ölbad, das mit Weizenpanade geteilt wird.",
+  "case.papas.shared_oil_cross_contact.explanation": "Kartoffeln sind von Natur aus glutenfrei, doch geteiltes Frittieröl mit Weizenpaniermehl führt zu eindeutigem Kreuzkontakt.",
+
+  "case.envasado.missing_label.ingredients": "Trockenmischung in Klarsichtbeutel ohne sichtbare Zutatenliste.",
+  "case.envasado.missing_label.preparation": "Abgepackt ohne vollständiges Etikett, Chargennummer oder Allergenhinweis.",
+  "case.envasado.missing_label.clue": "Verschlossener Beutel ohne Zutatenliste oder Glutenfrei-Hinweis.",
+  "case.envasado.missing_label.explanation": "Eine Packung ohne vollständiges Etikett liefert keine verlässliche Aussage über Zutaten oder Spuren. Prüfen ist sinnvoll.",
+
+  "case.plato_estrella.pura_demo.ingredients": "Kakao, Mandelmehl, Cashewcreme und rote Beeren (Demo-Rezept).",
+  "case.plato_estrella.pura_demo.preparation": "An die PURA-Karte angelehntes Demo-Szenario, vorbehaltlich formaler Küchenprüfung.",
+  "case.plato_estrella.pura_demo.clue": "PURA-Demo-Vorschlag ohne Weizenmehl und Milchprodukte in diesem Szenario.",
+  "case.plato_estrella.pura_demo.explanation": "Zeigt ein glutenfreies Demo-Szenario mit geprüften Zutaten. Dies ist weder medizinischer Rat noch eine offizielle Zertifizierung.",
+
+  "case.maiz.natural.ingredients": "Ganze frische Maiskörner ohne Zusätze.",
+  "case.maiz.natural.preparation": "In sauberem Wasser in einem eigenen Topf gekocht.",
+  "case.maiz.natural.clue": "Natürliches Vollkorn, in sauberem Wasser gekocht.",
+  "case.maiz.natural.explanation": "Ganzer Mais ist von Natur aus glutenfrei. In sauberem Wasser und Topf gekocht bleibt er hier sicher.",
+
+  "case.polenta.verified_label.ingredients": "Abgepacktes Maismehl mit gut lesbarem Hinweis «Glutenfrei».",
+  "case.polenta.verified_label.preparation": "Originalverschlossene Packung, in einem sauberen Topf mit Wasser zubereitet.",
+  "case.polenta.verified_label.clue": "Versiegelte Packung mit klarem Glutenfrei-Etikett und ohne Spurenhinweis.",
+  "case.polenta.verified_label.explanation": "Obwohl Mais von Natur aus glutenfrei ist, können Mühlen Linien teilen. Das geprüfte Etikett stützt dieses Szenario.",
+
+  "case.milanesa.wheat_breadcrumbs.ingredients": "Fleisch, Ei, Gewürze und Panade aus Weizenpaniermehl.",
+  "case.milanesa.wheat_breadcrumbs.preparation": "Mit klassischem Weizenpaniermehl paniert und gebacken.",
+  "case.milanesa.wheat_breadcrumbs.clue": "Klassische Panade aus Weizenpaniermehl.",
+  "case.milanesa.wheat_breadcrumbs.explanation": "Herkömmliches Paniermehl stammt aus Weizenbrot und bringt Gluten ins Gericht, auch wenn der Kern Fleisch ist.",
+
+  "case.carrot_cake.pura_demo.ingredients": "Karotte, Walnüsse, Gewürze, glutenfreie Mehle und Cashew-Frosting (Demo).",
+  "case.carrot_cake.pura_demo.preparation": "Demo-Szenario nach der PURA-Karte, menschliche Prüfung steht noch aus.",
+  "case.carrot_cake.pura_demo.clue": "PURA-Demo-Rezept ohne Weizen mit Cashew-Frosting in diesem Szenario.",
+  "case.carrot_cake.pura_demo.explanation": "Demo-Beispiel für glutenfreies Gebäck mit deklarierten Zutaten. Ein Eintrag auf der Karte ersetzt keine offizielle Zertifizierung.",
+
+  "case.empanada.verified_gf_recipe.ingredients": "Teig aus zertifiziert glutenfreier Maniokstärke und Reismehl, gefüllt mit Gemüse.",
+  "case.empanada.verified_gf_recipe.preparation": "Auf separater sauberer Fläche geformt und auf eigenem Backblech ohne Weizenkontakt gebacken.",
+  "case.empanada.verified_gf_recipe.clue": "Bestätigte glutenfreie Mehle und eigenes Backblech.",
+  "case.empanada.verified_gf_recipe.explanation": "Sind sowohl die glutenfreie Rezeptur als auch das separate saubere Backblech bestätigt, ist das Szenario sicher.",
+
+  "case.snacks.conflicting_evidence.ingredients": "Knusprige gewürzte Maissnacks; das Thekenschild nennt «ohne Weizen», die Tüte erwähnt mögliche glutenhaltige Getreide.",
+  "case.snacks.conflicting_evidence.preparation": "Offen neben Weizenkeksen mit widersprüchlichen Angaben ausgelegt.",
+  "case.snacks.conflicting_evidence.clue": "Das Thekenschild widerspricht dem Aufdruck auf der Verpackung.",
+  "case.snacks.conflicting_evidence.explanation": "Widersprechen sich zwei Quellen, darf man nie raten. Prüfen oder Auslassen schützt, ohne Vorsicht zu bestrafen."
+}

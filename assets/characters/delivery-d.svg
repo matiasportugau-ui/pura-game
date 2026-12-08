@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" width="320" height="200">
+  <ellipse cx="160" cy="182" rx="116" ry="10" fill="#300A03" fill-opacity="0.16"/>
+  <!-- Speed lines -->
+  <g stroke="#3D6B5E" stroke-width="3" stroke-linecap="round" stroke-opacity="0.6">
+    <line x1="20" y1="96" x2="54" y2="96"/>
+    <line x1="12" y1="118" x2="46" y2="118"/>
+    <line x1="28" y1="138" x2="58" y2="138"/>
+  </g>
+  <g stroke="#080808" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Wheels -->
+    <circle cx="98" cy="154" r="24" fill="#2E2623"/>
+    <circle cx="98" cy="154" r="11" fill="#E2DCD8"/>
+    <circle cx="236" cy="154" r="24" fill="#2E2623"/>
+    <circle cx="236" cy="154" r="11" fill="#E2DCD8"/>
+    <!-- Delivery box (Fictional mint/sage + cream, simple D emblem) -->
+    <rect x="64" y="64" width="66" height="54" rx="10" fill="#3D6B5E"/>
+    <rect x="74" y="74" width="46" height="34" rx="6" fill="#F8E8D8"/>
+    <path d="M90 81 L98 81 C106 81 109 85 109 91 C109 97 106 101 98 101 L90 101 Z" fill="none" stroke="#3D6B5E" stroke-width="4"/>
+    <!-- Scooter body -->
+    <path d="M78 124 Q112 114 156 124 L188 124 L208 88 L228 88 L244 136 Q220 150 180 148 L96 148 Q74 146 78 124 Z" fill="#F8E8D8"/>
+    <path d="M128 118 L174 118 L168 128 L128 128 Z" fill="#3D6B5E"/>
+    <!-- Handlebar & headlight -->
+    <path d="M204 78 L226 78" stroke="#080808" stroke-width="5"/>
+    <circle cx="234" cy="96" r="8" fill="#FFFFFF"/>
+    <!-- Neutral courier rider -->
+    <path d="M144 68 Q166 64 176 82 L172 116 L142 116 Z" fill="#3D6B5E"/>
+    <path d="M170 82 L204 82" stroke="#F8E8D8" stroke-width="11"/>
+    <path d="M170 82 L204 82" stroke="#080808" stroke-width="3"/>
+    <!-- Helmet -->
+    <circle cx="164" cy="48" r="22" fill="#F8F8F8"/>
+    <path d="M168 38 L186 42 L184 56 L166 56 Z" fill="#2E2623"/>
+  </g>
+</svg>

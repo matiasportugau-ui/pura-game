@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="Wheat bread loaf">
+  <defs>
+    <linearGradient id="breadCrust" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e39d45"/>
+      <stop offset="60%" stop-color="#c27124"/>
+      <stop offset="100%" stop-color="#8b4712"/>
+    </linearGradient>
+    <linearGradient id="breadCrumb" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff0cd"/>
+      <stop offset="100%" stop-color="#e8c382"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="128" cy="202" rx="92" ry="16" fill="#3c1006" opacity="0.18"/>
+  <path d="M36 138 C36 86, 84 68, 134 68 C184 68, 222 92, 222 140 C222 172, 198 186, 168 186 L66 186 C46 186, 36 168, 36 138 Z" fill="url(#breadCrust)" stroke="#633008" stroke-width="4"/>
+  <path d="M74 88 C92 78, 108 82, 116 98" fill="none" stroke="#f7cb7b" stroke-width="7" stroke-linecap="round"/>
+  <path d="M122 84 C140 76, 156 80, 164 96" fill="none" stroke="#f7cb7b" stroke-width="7" stroke-linecap="round"/>
+  <path d="M168 92 C182 88, 194 94, 200 108" fill="none" stroke="#f7cb7b" stroke-width="6" stroke-linecap="round"/>
+  <path d="M148 118 C154 96, 182 94, 198 106 C214 118, 218 148, 206 172 C196 188, 174 194, 154 190 C138 186, 140 144, 148 118 Z" fill="url(#breadCrumb)" stroke="#8b4712" stroke-width="4"/>
+  <circle cx="168" cy="142" r="4" fill="#c7954b" opacity="0.5"/>
+  <circle cx="186" cy="156" r="3" fill="#c7954b" opacity="0.5"/>
+  <circle cx="176" cy="126" r="3.5" fill="#c7954b" opacity="0.45"/>
+</svg>

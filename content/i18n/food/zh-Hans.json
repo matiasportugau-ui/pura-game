@@ -1,0 +1,110 @@
+{
+  "food.manzana.name": "新鲜苹果",
+  "food.zanahoria.name": "新鲜胡萝卜",
+  "food.arroz.name": "清煮白米饭",
+  "food.pan_trigo.name": "小麦面包",
+  "food.empanada_trigo.name": "传统小麦馅饼",
+  "food.brownie_trigo.name": "经典布朗尼（含小麦）",
+  "food.brownie_sg.name": "无麸质布朗尼（已核验配方）",
+  "food.alfajor_sin_datos.name": "无成分信息的夹心饼",
+  "food.salsa_trigo.name": "小麦面粉勾芡酱汁",
+  "food.papas_aceite_compartido.name": "共用油锅炸薯条",
+  "food.envasado_sin_etiqueta.name": "无标签包装食品",
+  "food.plato_estrella_pura.name": "PURA 布朗尼蛋糕（演示）",
+  "food.maiz_choclo.name": "新鲜甜玉米",
+  "food.polenta_certificada.name": "标有无麸质标签的玉米粉",
+  "food.milanesa_trigo.name": "小麦面包糠炸肉排",
+  "food.carrot_cake_pura_demo.name": "PURA 胡萝卜蛋糕（演示）",
+  "food.empanada_sg_demo.name": "无麸质馅饼（已核验场景）",
+  "food.snacks_sin_rotulo.name": "信息矛盾的零食",
+
+  "case.manzana.natural.ingredients": "整颗新鲜苹果，无额外添加物。",
+  "case.manzana.natural.preparation": "在无面粉接触的操作台上用清水洗净。",
+  "case.manzana.natural.clue": "洗净的整颗新鲜水果，无酱料或糖衣。",
+  "case.manzana.natural.explanation": "整颗新鲜水果天然不含麸质。在干净区域清洗后，在本场景中可安全选择。",
+
+  "case.zanahoria.natural.ingredients": "整根新鲜胡萝卜，无调味酱。",
+  "case.zanahoria.natural.preparation": "远离面粉，用洁净器具洗净去皮。",
+  "case.zanahoria.natural.clue": "整根新鲜蔬菜，无裹粉或酱汁。",
+  "case.zanahoria.natural.explanation": "未加工的新鲜蔬菜天然不含麸质，在洁净台面处理可保持安全。",
+
+  "case.arroz.coccion_limpia.ingredients": "白米、清水和食盐。",
+  "case.arroz.coccion_limpia.preparation": "使用专用的洁净锅具烹煮，不添加含小麦高汤或共用勺具。",
+  "case.arroz.coccion_limpia.clue": "仅含米、水与盐，使用专用洁净锅具。",
+  "case.arroz.coccion_limpia.explanation": "大米天然不含麸质。使用专用锅具、清水和洁净勺具可避免交叉接触。",
+
+  "case.pan_trigo.gluten.ingredients": "小麦面粉、水、酵母和食盐。",
+  "case.pan_trigo.gluten.preparation": "使用小麦面粉制作的传统烘焙面包。",
+  "case.pan_trigo.gluten.clue": "主要原料为小麦面粉。",
+  "case.pan_trigo.gluten.explanation": "小麦含有麸质。它对许多人来说是常见食物，但在本场景中因含麸质需要避开。",
+
+  "case.empanada.wheat_recipe.ingredients": "小麦面粉饼皮与调味牛肉馅。",
+  "case.empanada.wheat_recipe.preparation": "以小麦面皮包制并在通用烤盘上烘烤。",
+  "case.empanada.wheat_recipe.clue": "采用小麦面粉制作的传统饼皮。",
+  "case.empanada.wheat_recipe.explanation": "即使馅料本身简单，传统馅饼皮含有小麦面粉，因此含有麸质。",
+
+  "case.brownie.wheat_recipe.ingredients": "巧克力、黄油、糖、鸡蛋、核桃与小麦面粉。",
+  "case.brownie.wheat_recipe.preparation": "在常规烘焙坊中使用小麦面粉烤制。",
+  "case.brownie.wheat_recipe.clue": "包含小麦面粉的经典糕点配方。",
+  "case.brownie.wheat_recipe.explanation": "同一种甜点既可以用小麦也可以不用小麦制作。此经典版本含小麦面粉，因此含麸质。",
+
+  "case.brownie.verified_gf_recipe.ingredients": "认证无麸质黑巧克力、杏仁粉、鸡蛋、可可粉与核桃。",
+  "case.brownie.verified_gf_recipe.preparation": "在消毒台面上使用专用器具和洁净模具制作。",
+  "case.brownie.verified_gf_recipe.clue": "使用杏仁粉并严格洁净操作台的已核验配方。",
+  "case.brownie.verified_gf_recipe.explanation": "用杏仁粉替代小麦并采用认证原料与洁净操作台，使本场景安全可控。",
+
+  "case.alfajor.missing_info.ingredients": "深色饼干片与甜馅料；未提供完整配料表。",
+  "case.alfajor.missing_info.preparation": "散装摆放在托盘上，无包装或制作说明卡。",
+  "case.alfajor.missing_info.clue": "无包装，且缺少面粉种类或制作环境说明。",
+  "case.alfajor.missing_info.explanation": "仅凭外观无法分辨是否使用小麦面粉。信息缺失时，先核查再决定才是正确做法。",
+
+  "case.salsa.wheat_thickener.ingredients": "蔬菜高汤、牛奶或奶油、香料及用于勾芡的小麦面粉。",
+  "case.salsa.wheat_thickener.preparation": "以小麦面粉糊小火熬煮增稠。",
+  "case.salsa.wheat_thickener.clue": "使用小麦面粉勾芡的酱汁。",
+  "case.salsa.wheat_thickener.explanation": "许多看似简单的酱汁会用小麦面粉增加浓稠度。小麦成分确认其含有麸质。",
+
+  "case.papas.shared_oil_cross_contact.ingredients": "切块马铃薯、植物油与食盐。",
+  "case.papas.shared_oil_cross_contact.preparation": "与刚炸过小麦面包糠肉排的油共用同一油锅。",
+  "case.papas.shared_oil_cross_contact.clue": "普通马铃薯与小麦裹粉食物共用炸油。",
+  "case.papas.shared_oil_cross_contact.explanation": "马铃薯本身不含麸质，但与小麦面包糠共用煎炸油会造成明确的交叉接触。",
+
+  "case.envasado.missing_label.ingredients": "透明袋装干粉混合物，无可见配料表。",
+  "case.envasado.missing_label.preparation": "分装后缺少完整标签、批次号及过敏原声明。",
+  "case.envasado.missing_label.clue": "密封袋上没有配料表或无麸质标识。",
+  "case.envasado.missing_label.explanation": "缺少完整标签的包装无法证实内容物及潜在微量残留。谨慎核查是稳妥选择。",
+
+  "case.plato_estrella.pura_demo.ingredients": "可可、杏仁粉、腰果奶油与浆果（演示配方）。",
+  "case.plato_estrella.pura_demo.preparation": "参考 PURA 菜单设计的演示场景，待厨房正式审核。",
+  "case.plato_estrella.pura_demo.clue": "本演示场景中的 PURA 配方不含小麦面粉与乳制品。",
+  "case.plato_estrella.pura_demo.explanation": "用于展示成分明确的演示场景，并非医疗建议，也不能替代门店现场核验。",
+
+  "case.maiz.natural.ingredients": "整颗新鲜玉米粒，无添加物。",
+  "case.maiz.natural.preparation": "在专用洁净锅中用清水煮熟。",
+  "case.maiz.natural.clue": "用清水烹煮的天然全谷物。",
+  "case.maiz.natural.explanation": "完整玉米天然不含麸质。在洁净锅具与清水中烹煮后，在本场景中保持安全。",
+
+  "case.polenta.verified_label.ingredients": "包装玉米粉，标签上清晰印有「无麸质」声明。",
+  "case.polenta.verified_label.preparation": "原厂密封包装，在洁净锅中加水煮制。",
+  "case.polenta.verified_label.clue": "密封包装带有清晰的无麸质标签且无混线警示。",
+  "case.polenta.verified_label.explanation": "尽管玉米天然不含麸质，碾磨产线可能共用。原厂密封包上的核验标签支持本场景安全。",
+
+  "case.milanesa.wheat_breadcrumbs.ingredients": "肉类、鸡蛋、调味料与小麦面包糠外衣。",
+  "case.milanesa.wheat_breadcrumbs.preparation": "裹上传统小麦面包糠后烘烤。",
+  "case.milanesa.wheat_breadcrumbs.clue": "采用小麦面包糠的经典裹粉。",
+  "case.milanesa.wheat_breadcrumbs.explanation": "常规面包糠来自小麦面包，即使内部是纯肉，也会为整道菜带来麸质。",
+
+  "case.carrot_cake.pura_demo.ingredients": "胡萝卜、核桃、香料、无麸质粉与腰果糖霜（演示）。",
+  "case.carrot_cake.pura_demo.preparation": "参考 PURA 菜单设计的演示场景，等待人工审核。",
+  "case.carrot_cake.pura_demo.clue": "本场景中的 PURA 演示配方不含小麦且搭配腰果糖霜。",
+  "case.carrot_cake.pura_demo.explanation": "展示声明成分的无麸质烘焙演示案例。出现在菜单中并不等同于官方认证。",
+
+  "case.empanada.verified_gf_recipe.ingredients": "采用认证无麸质木薯淀粉与米粉制皮，内馅为蔬菜。",
+  "case.empanada.verified_gf_recipe.preparation": "在独立洁净台面成型，并使用专用烤盘烘烤，避免接触小麦。",
+  "case.empanada.verified_gf_recipe.clue": "已确认无麸质粉料与专用烤盘。",
+  "case.empanada.verified_gf_recipe.explanation": "当无麸质配方与专用洁净烤盘均得到确认时，该场景是安全的。",
+
+  "case.snacks.conflicting_evidence.ingredients": "调味脆玉米零食；柜台标牌写着「不含小麦」，但包装袋提示可能含麸质谷物。",
+  "case.snacks.conflicting_evidence.preparation": "散装或邻近小麦饼干摆放，且说明相互矛盾。",
+  "case.snacks.conflicting_evidence.clue": "柜台标牌与包装袋印刷警示相互矛盾。",
+  "case.snacks.conflicting_evidence.explanation": "当两项信息来源互相冲突时切勿盲猜。选择核查或避开可保护安全且不惩罚谨慎。"
+}

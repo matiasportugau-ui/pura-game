@@ -1,0 +1,26 @@
+{
+  "name": "PURA GAME — Arcade sin gluten",
+  "short_name": "PURA GAME",
+  "description": "Arcade vertical educativo sin gluten de PURA (E1 práctica local y offline).",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F8E8D8",
+  "theme_color": "#781808",
+  "lang": "es-UY",
+  "icons": [
+    {
+      "src": "./assets/brand/logo-pura-placeholder.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "./assets/brand/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

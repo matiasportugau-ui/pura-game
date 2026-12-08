@@ -1,0 +1,183 @@
+{
+  "locale": "de",
+  "version": "1.0.0",
+  "groups": {
+    "streak.3": [
+      "Stark gemacht!",
+      "Toller Auftakt!",
+      "Weiter so!",
+      "Was für ein Rhythmus!"
+    ],
+    "streak.5": [
+      "Pure Kombination!",
+      "Was für eine Serie!",
+      "Das sieht richtig gut aus!",
+      "Unaufhaltsam!"
+    ],
+    "streak.10": [
+      "Großes Aura-Farming läuft!",
+      "Aura auf Maximum!",
+      "Zehn von zehn!",
+      "Die Aura schießt durch die Decke!",
+      "Was für ein Spielniveau!",
+      "Legendenmodus im Anmarsch!"
+    ],
+    "streak.15": [
+      "Volle Kontrolle!",
+      "Nächstes Level erreicht!",
+      "Präzision pur!",
+      "Glutenfrei-Profi am Werk!",
+      "Jetzt wird es richtig stark!"
+    ],
+    "streak.20": [
+      "PURA-Legende!",
+      "Endlose Aura-Energie!",
+      "Legendärer Lauf!",
+      "Eine wahnsinnige Runde!",
+      "Für die Geschichtsbücher!",
+      "Einfach episch!"
+    ],
+    "capture.correct": [
+      "Gut erkannt!",
+      "Ausgezeichnete Wahl!",
+      "So wird gespielt!",
+      "Punkt gesichert!"
+    ],
+    "capture.error": [
+      "Hoppla!",
+      "Aufgepasst!",
+      "Knapp daneben!",
+      "Jetzt die Serie neu aufbauen!"
+    ],
+    "avoid.gluten": [
+      "Kluge Entscheidung!",
+      "Gluten ausgewichen!",
+      "Blitzschnelle Reflexe!",
+      "Genau rechtzeitig!"
+    ],
+    "aura.low": [
+      "Wir brauchen Verstärkung!",
+      "Noch ist Zeit!",
+      "Holen wir uns Aura zurück!",
+      "Die Aura braucht Nachschub!"
+    ],
+    "aura.recovered": [
+      "Aura wiederhergestellt!",
+      "Zurück im Spiel!",
+      "Was für ein Comeback!",
+      "Mehr Aura, mehr Spiel!"
+    ],
+    "food.pura": [
+      "Purer Genuss!",
+      "Direkt aus unserer Küche!",
+      "Besonderer Bonus!",
+      "Spitzenfang!"
+    ],
+    "food.uncertain": [
+      "Lieber genau prüfen.",
+      "Der erste Blick reicht nicht.",
+      "Zutaten ansehen!",
+      "Hier fehlten Angaben."
+    ],
+    "verify.correct": [
+      "Rätsel gelöst!",
+      "Starke Schlussfolgerung!",
+      "Wissen freigeschaltet!",
+      "Hinweis perfekt gedeutet!"
+    ],
+    "verify.incorrect": [
+      "Schauen wir den Hinweis noch einmal an.",
+      "Blick auf die Zubereitung!",
+      "Prüfen wir die vorhandenen Daten.",
+      "Der Schlüssel steckt in den Details."
+    ],
+    "power.pura": [
+      "PURA-Kraft aktiviert!",
+      "Volle Kontrolle übernehmen!",
+      "Zeit auf deiner Seite!",
+      "PURA-Modus aktiv!"
+    ],
+    "martin.trip": [
+      "Alles unter Kontrolle! Na ja… fast.",
+      "Das stand nicht auf der Karte!",
+      "Ärger mit dem Tablett!",
+      "Die Schwerkraft schlägt wieder zu!",
+      "Martíns Luftpost-Service!",
+      "Rettet die Teller!"
+    ],
+    "caroina.warning": [
+      "Zutaten schon geprüft?",
+      "Moment mal… schauen wir genauer hin.",
+      "Der Schein trügt.",
+      "Das Rezept zählt – die Küche auch!",
+      "Eine Sekunde… hier stimmt etwas nicht.",
+      "Weniger Eile, mehr Sorgfalt."
+    ],
+    "caroina.call": [
+      "Diego, wir haben einen Küchen-Notfall!",
+      "Diego! Wir brauchen Verstärkung!",
+      "PURA-Protokoll wird aktiviert!",
+      "Diego, rette die Runde!",
+      "Schick das Signature-Gericht raus!"
+    ],
+    "diego.rescue": [
+      "Die Küche eilt zur Rettung!",
+      "Ein Spezialgericht kommt sofort!",
+      "Frische Verstärkung angerichtet!",
+      "Die Runde geht weiter!",
+      "Spezialität des Hauses!",
+      "Das ist noch lange nicht vorbei!"
+    ],
+    "emma.miracle": [
+      "Emmas Wunder!",
+      "Regen voller Freude!",
+      "Goldene Magie!",
+      "Eine goldene Überraschung!",
+      "Magischer Moment!",
+      "Emma bringt Glück!"
+    ],
+    "delivery.start": [
+      "Der Lieferdienst ist da!",
+      "Bestellungs-Ansturm!",
+      "Hochbetrieb in der Küche!",
+      "Bestellungen von überall!",
+      "Kein Gericht entkommen lassen!"
+    ],
+    "delivery.end": [
+      "Bestellungen unterwegs!",
+      "Service abgeschlossen!",
+      "Was für ein Trubel!",
+      "Zurück in die Küche!"
+    ],
+    "round.new_record": [
+      "Rekord gebrochen!",
+      "Neue Bestmarke!",
+      "Geschichte geschrieben!",
+      "Was für ein Rekord!"
+    ],
+    "round.complete": [
+      "Purer Ruhm!",
+      "Was für eine Runde!",
+      "Ziel erreicht!",
+      "Eine spektakuläre Leistung!"
+    ],
+    "round.end_aura": [
+      "Auf zur nächsten Runde!",
+      "Zeit für eine Revanche!",
+      "Es gibt noch viel Aura zu sammeln!",
+      "Neue Chance, neuer Rekord!"
+    ],
+    "progress.unlock": [
+      "Überraschung freigeschaltet!",
+      "Neue Belohnung!",
+      "Etwas Neues für die Sammlung!",
+      "Die Sammlung wächst!"
+    ],
+    "session.return": [
+      "Schön, wieder hier zu sein!",
+      "Zurück in die Action!",
+      "Die Küche wartet!",
+      "Noch eine Runde PURA!"
+    ]
+  }
+}
